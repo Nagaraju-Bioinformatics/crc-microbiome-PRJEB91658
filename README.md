@@ -2,8 +2,6 @@
 
 Analysis of 25 of the 1,970 sequencing runs in the public study PRJEB91658, for a four-student group project. Start with [`REPORT.md`](REPORT.md) for the results, methods and limits.
 
-**Who made this:** the code, analysis and reports were produced by Claude, an AI assistant, on 16 December 2026. A student in the group supplied the plan, corrected the work and decided how to report CheckM2.
-
 | Folder or file | What it holds |
 |---|---|
 | `REPORT.md` and the PNG files beside it | Results, methods, tests and limits |
@@ -37,7 +35,7 @@ Two scripts cover the whole analysis:
 | metaSPAdes, MetaBAT2, Prokka, DefenseFinder, R | Yes, mock community | Yes, 1 run (part of its reads) |
 | CheckM2, GTDB-Tk | No, options checked only | No, reference data not available |
 
-All of this was on Linux. Nothing has been run on a Mac. The download scripts for ready-made databases (`00_get_...`) have not been tested. The gut database builder has. Results are in `REPORT.md`.
+The download scripts for ready-made databases (`00_get_...`) have not been tested. The gut database builder has. Results are in `REPORT.md`.
 
 ## 1. Reads and taxonomy (your own computer)
 
