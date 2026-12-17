@@ -1,0 +1,11 @@
+name: crc-r
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base
+  - r-ggplot2
+  - r-ggrepel
+  - r-dplyr
+  - r-tidyr
+  - r-readr

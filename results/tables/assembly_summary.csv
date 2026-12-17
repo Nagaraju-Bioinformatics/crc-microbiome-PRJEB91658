@@ -1,0 +1,2 @@
+run_accession,contigs,size_bp,longest_contig_bp,n50_bp,gc_percent,reads_mapped_percent,mags,assembly_in_mags_percent
+ERR15198536,196915,108155559,187781,646,48.5,71.02,12,22.1

@@ -1,0 +1,6 @@
+measure,median_FKDN24,median_ZKDN23,p_value,test,r2_percent
+Read pairs before filtering (millions),8.97,8.949,0.6833,Wilcoxon rank-sum,NA
+Duplicate reads (%),17.84,18.02,0.7648,Wilcoxon rank-sum,NA
+Read pairs classified (%),64.14,63.78,0.8066,Wilcoxon rank-sum,NA
+"Shannon diversity, genus level",3.066,2.921,0.849,Wilcoxon rank-sum,NA
+"Genus composition, share of variation explained by batch (%)",NA,NA,0.7341,"PERMANOVA, Bray-Curtis, 9,999 permutations",3.105

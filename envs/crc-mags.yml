@@ -1,0 +1,11 @@
+name: crc-mags
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - spades=4.3.0
+  - bowtie2=2.5.5
+  - samtools=1.24
+  - metabat2=2.18
+  - seqkit=2.14.0
+  - skani=0.4.0

@@ -1,0 +1,8 @@
+name: crc-defense
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - defense-finder=3.0.0
+  - macsyfinder=2.1.4

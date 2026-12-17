@@ -1,0 +1,6 @@
+name: crc-gtdbtk
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - gtdbtk=2.9.0

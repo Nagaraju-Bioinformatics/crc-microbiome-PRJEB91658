@@ -1,0 +1,13 @@
+run_accession,mag,size_bp,gtdb_taxonomy,gtdb_species,ncbi_name,gtdb_release,representative,ani_percent,bin_aligned_percent,representative_aligned_percent,status,method
+ERR15198536,ERR15198536.bin.1,3097410,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Rikenellaceae;g__Alistipes;s__Alistipes onderdonkii,Alistipes onderdonkii,Alistipes onderdonkii,R232,GCA_025145285.1,97.56,87.2,69.8,species match,skani against listed GTDB representatives (not GTDB-Tk)
+ERR15198536,ERR15198536.bin.2,514381,,,,,,,,,no match in the list,skani against listed GTDB representatives (not GTDB-Tk)
+ERR15198536,ERR15198536.bin.3,516191,,,,,,,,,no match in the list,skani against listed GTDB representatives (not GTDB-Tk)
+ERR15198536,ERR15198536.bin.4,4482066,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Phocaeicola;s__Phocaeicola vulgatus,Phocaeicola vulgatus,Phocaeicola vulgatus,R232,GCA_964248265.1,99.04,64.15,54.01,"main species, but the bin is mixed",skani against listed GTDB representatives (not GTDB-Tk)
+ERR15198536,ERR15198536.bin.5,234890,,,,,,,,,no match in the list,skani against listed GTDB representatives (not GTDB-Tk)
+ERR15198536,ERR15198536.bin.6,5429328,,,,,,,,,no name: the bin is mixed,skani against listed GTDB representatives (not GTDB-Tk)
+ERR15198536,ERR15198536.bin.7,252139,,,,,,,,,no name: the bin is mixed,skani against listed GTDB representatives (not GTDB-Tk)
+ERR15198536,ERR15198536.bin.8,2916932,d__Bacteria;p__Bacillota;c__Clostridia;o__Lachnospirales;f__Lachnospiraceae;g__Roseburia;s__Roseburia rectalis,Roseburia rectalis,Agathobacter rectalis,R232,GCA_000020605.1,98.16,81.35,68.79,species match,skani against listed GTDB representatives (not GTDB-Tk)
+ERR15198536,ERR15198536.bin.9,290996,,,,,,,,,no match in the list,skani against listed GTDB representatives (not GTDB-Tk)
+ERR15198536,ERR15198536.bin.10,2056798,d__Bacteria;p__Bacillota;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__Ruminococcoides;s__Ruminococcoides intestinale,Ruminococcoides intestinale,Ruminococcoides intestinale,R232,GCA_040096305.1,97.83,80.78,71.71,species match,skani against listed GTDB representatives (not GTDB-Tk)
+ERR15198536,ERR15198536.bin.11,3847023,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;s__Bacteroides eggerthii,Bacteroides eggerthii,Bacteroides eggerthii,R232,GCA_025146565.1,99.12,83.43,76.3,species match,skani against listed GTDB representatives (not GTDB-Tk)
+ERR15198536,ERR15198536.bin.12,216521,,,,,,,,,no name: the bin is mixed,skani against listed GTDB representatives (not GTDB-Tk)

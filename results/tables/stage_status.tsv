@@ -1,0 +1,9 @@
+run_accession	stage	status	detail
+ERR15198536	metaSPAdes	done	196915 contigs; read pairs assembled: 2000000; error correction: no
+ERR15198536	MetaBAT2	done	12 bins
+ERR15198536	CheckM2	not run	CHECKM2_DB is not set
+ERR15198536	GTDB-Tk	not run	GTDBTK_DATA is not set
+ERR15198536	skani species names	done	999 reference genomes
+ERR15198536	contig check (mixed bins)	done	gut_999_genomes_20261216
+ERR15198536	Prokka	done	12 genomes
+ERR15198536	DefenseFinder	done	12 genomes

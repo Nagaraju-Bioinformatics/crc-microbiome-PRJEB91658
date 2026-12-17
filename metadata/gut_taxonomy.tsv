@@ -1,0 +1,1383 @@
+tax_id	parent	rank	name
+1	1	no rank	root
+2	131567	domain	Bacteria
+29	32015	order	Myxococcales
+31	80811	family	Myxococcaceae
+32	31	genus	Myxococcus
+59	481	genus	Vitreoscilla
+133	31993	genus	Methylocystis
+157	2845253	genus	Treponema
+166	2638727	species	Treponema sp.
+167	157	species	Treponema succinifaciens
+194	72294	genus	Campylobacter
+195	194	species	Campylobacter coli
+196	194	species	Campylobacter fetus
+197	194	species	Campylobacter jejuni
+198	194	species	Campylobacter hyointestinalis
+199	194	species	Campylobacter concisus
+200	194	species	Campylobacter curvus
+201	194	species	Campylobacter lari
+209	72293	genus	Helicobacter
+210	209	species	Helicobacter pylori
+213	209	species	Helicobacter cinaedi
+222	506	genus	Achromobacter
+234	2826938	genus	Brucella
+265	31989	genus	Paracoccus
+283	80864	genus	Comamonas
+285	283	species	Comamonas testosteroni
+286	135621	genus	Pseudomonas
+287	136841	species	Pseudomonas aeruginosa
+303	136845	species	Pseudomonas putida
+356	28211	order	Hyphomicrobiales
+468	2887326	family	Moraxellaceae
+469	468	genus	Acinetobacter
+470	909768	species	Acinetobacter baumannii
+481	206351	family	Neisseriaceae
+482	481	genus	Neisseria
+485	482	species	Neisseria gonorrhoeae
+506	80840	family	Alcaligenaceae
+517	506	genus	Bordetella
+529	234	species	Brucella anthropi
+543	91347	family	Enterobacteriaceae
+544	543	genus	Citrobacter
+545	544	species	Citrobacter koseri
+546	1344959	species	Citrobacter freundii
+547	543	genus	Enterobacter
+548	570	species	Klebsiella aerogenes
+550	354276	species	Enterobacter cloacae
+561	543	genus	Escherichia
+562	561	species	Escherichia coli
+564	561	species	Escherichia fergusonii
+568	1903412	genus	Hafnia
+569	568	species	Hafnia alvei
+570	543	genus	Klebsiella
+571	570	species	Klebsiella oxytoca
+573	3390273	species	Klebsiella pneumoniae
+575	570	species	Klebsiella planticola
+581	1903414	genus	Morganella
+582	581	species	Morganella morganii
+583	1903414	genus	Proteus
+584	583	species	Proteus mirabilis
+585	583	species	Proteus vulgaris
+586	1903414	genus	Providencia
+588	586	species	Providencia stuartii
+590	543	genus	Salmonella
+613	1903411	genus	Serratia
+615	613	species	Serratia marcescens
+629	1903411	genus	Yersinia
+630	629	species	Yersinia enterocolitica
+633	1649845	species	Yersinia pseudotuberculosis
+635	1903412	genus	Edwardsiella
+636	635	species	Edwardsiella tarda
+641	135623	family	Vibrionaceae
+642	84642	genus	Aeromonas
+644	642	species	Aeromonas hydrophila
+648	642	species	Aeromonas caviae
+650	642	species	Aeromonas jandaei
+654	642	species	Aeromonas veronii
+662	641	genus	Vibrio
+666	662	species	Vibrio cholerae
+670	717610	species	Vibrio parahaemolyticus
+676	662	species	Vibrio fluvialis
+702	543	genus	Plesiomonas
+703	702	species	Plesiomonas shigelloides
+815	171549	family	Bacteroidaceae
+816	815	genus	Bacteroides
+817	816	species	Bacteroides fragilis
+818	816	species	Bacteroides thetaiotaomicron
+820	816	species	Bacteroides uniformis
+821	909656	species	Phocaeicola vulgatus
+823	375288	species	Parabacteroides distasonis
+830	186803	genus	Butyrivibrio
+831	830	species	Butyrivibrio fibrisolvens
+836	171551	genus	Porphyromonas
+838	171552	genus	Prevotella
+839	558436	species	Xylanibacter ruminicola
+841	186803	genus	Roseburia
+846	75682	genus	Oxalobacter
+847	846	species	Oxalobacter formigenes
+848	203492	genus	Fusobacterium
+849	848	species	Fusobacterium gonidiaformans
+850	848	species	Fusobacterium mortiferum
+851	848	species	Fusobacterium nucleatum
+852	848	species	Fusobacterium perfoetens
+853	216851	species	Faecalibacterium prausnitzii
+856	848	species	Fusobacterium varium
+859	848	species	Fusobacterium necrophorum
+860	848	species	Fusobacterium periodonticum
+861	848	species	Fusobacterium ulcerans
+872	194924	genus	Desulfovibrio
+876	872	species	Desulfovibrio desulfuricans
+901	872	species	Desulfovibrio piger
+904	909930	genus	Acidaminococcus
+905	904	species	Acidaminococcus fermentans
+906	31977	genus	Megasphaera
+907	906	species	Megasphaera elsdenii
+976	68336	phylum	Bacteroidota
+1224	3379134	phylum	Pseudomonadota
+1236	1224	class	Gammaproteobacteria
+1239	1783272	phylum	Bacillota
+1243	33958	genus	Leuconostoc
+1245	1243	species	Leuconostoc mesenteroides
+1253	33958	genus	Pediococcus
+1254	1670797	species	Pediococcus acidilactici
+1255	1253	species	Pediococcus pentosaceus
+1257	186804	genus	Peptostreptococcus
+1260	150022	species	Finegoldia magna
+1261	1257	species	Peptostreptococcus anaerobius
+1263	216572	genus	Ruminococcus
+1264	2981634	species	Hominimerdicola alba
+1268	85006	family	Micrococcaceae
+1279	90964	genus	Staphylococcus
+1280	1279	species	Staphylococcus aureus
+1300	186826	family	Streptococcaceae
+1301	1300	genus	Streptococcus
+1304	1301	species	Streptococcus salivarius
+1307	1301	species	Streptococcus suis
+1322	572511	species	Blautia hansenii
+1328	671232	species	Streptococcus anginosus
+1335	1301	species	Streptococcus equinus
+1350	81852	genus	Enterococcus
+1351	1350	species	Enterococcus faecalis
+1352	1350	species	Enterococcus faecium
+1353	1350	species	Enterococcus gallinarum
+1354	1350	species	Enterococcus hirae
+1357	1300	genus	Lactococcus
+1358	1357	species	Lactococcus lactis
+1363	1357	species	Lactococcus garvieae
+1372	186818	genus	Planococcus
+1380	1643824	genus	Atopobium
+1381	1380	species	Atopobium minutum
+1382	2767353	species	Lancefieldella parvula
+1385	91061	order	Caryophanales
+1386	186817	genus	Bacillus
+1396	86661	species	Bacillus cereus
+1398	2837504	species	Heyndrickxia coagulans
+1402	653685	species	Bacillus licheniformis
+1408	1386	species	Bacillus pumilus
+1423	653685	species	Bacillus subtilis
+1485	31979	genus	Clostridium
+1490	1849822	species	Paraclostridium bifermentans
+1491	3691983	species	Clostridium botulinum
+1492	1485	species	Clostridium butyricum
+1496	1870884	species	Clostridioides difficile
+1502	1485	species	Clostridium perfringens
+1505	1849822	species	Paraclostridium sordellii
+1506	2614128	species	Clostridium sp.
+1510	2304691	species	Thermoclostridium stercorarium
+1512	2941495	species	[Clostridium] symbiosum
+1521	1508657	species	Ruminiclostridium cellulolyticum
+1522	1485	species	[Clostridium] innocuum
+1529	1485	species	Clostridium cadaveris
+1531	2719313	species	Enterocloster clostridioformis
+1541	1505652	species	Terrisporobacter mayombei
+1547	3025755	species	Thomasclavelia ramosa
+1559	1485	species	Clostridium tertium
+1561	1485	species	Clostridium baratii
+1578	33958	genus	Lactobacillus
+1579	1578	species	Lactobacillus acidophilus
+1580	2767886	species	Levilactobacillus brevis
+1584	1578	species	Lactobacillus delbrueckii
+1587	1578	species	Lactobacillus helveticus
+1589	2767842	species	Lactiplantibacillus pentosus
+1590	2767842	species	Lactiplantibacillus plantarum
+1596	1578	species	Lactobacillus gasseri
+1597	2759736	species	Lacticaseibacillus paracasei
+1598	2742598	species	Limosilactobacillus reuteri
+1599	2767885	species	Latilactobacillus sakei
+1613	2742598	species	Limosilactobacillus fermentum
+1624	2767887	species	Ligilactobacillus salivarius
+1629	46255	species	Weissella viridescens
+1637	186820	genus	Listeria
+1639	1637	species	Listeria monocytogenes
+1642	1637	species	Listeria innocua
+1647	128827	genus	Erysipelothrix
+1648	1647	species	Erysipelothrix rhusiopathiae
+1653	85007	family	Corynebacteriaceae
+1660	2529408	species	Schaalia odontolytica
+1663	1268	genus	Arthrobacter
+1678	31953	genus	Bifidobacterium
+1680	1678	species	Bifidobacterium adolescentis
+1681	1678	species	Bifidobacterium bifidum
+1683	1678	species	Bifidobacterium angulatum
+1684	1678	species	Bifidobacterium asteroides
+1685	1678	species	Bifidobacterium breve
+1686	1678	species	Bifidobacterium catenulatum
+1687	1678	species	Bifidobacterium coryneforme
+1689	1678	species	Bifidobacterium dentium
+1694	1678	species	Bifidobacterium pseudolongum
+1697	1716	species	Corynebacterium ammoniagenes
+1707	85016	genus	Cellulomonas
+1716	1653	genus	Corynebacterium
+1730	186806	genus	Eubacterium
+1735	1573535	species	Holdemanella biformis
+1736	1730	species	Eubacterium limosum
+1737	1849822	species	Paraclostridium tenue
+1743	31957	genus	Propionibacterium
+1744	1743	species	Propionibacterium freudenreichii
+1747	1912216	species	Cutibacterium acnes
+1760	201174	class	Actinomycetes
+1762	85007	family	Mycobacteriaceae
+1763	1762	genus	Mycobacterium
+1773	77643	species	Mycobacterium tuberculosis
+1795	1866885	species	Mycolicibacterium neoaurum
+2037	1760	order	Actinomycetales
+2040	85015	genus	Aeromicrobium
+2049	2037	family	Actinomycetaceae
+2157	131567	domain	Archaea
+2158	183925	order	Methanobacteriales
+2159	2158	family	Methanobacteriaceae
+2172	2159	genus	Methanobrevibacter
+2173	2172	species	Methanobrevibacter smithii
+2316	2159	genus	Methanosphaera
+2317	2316	species	Methanosphaera stadtmanae
+2701	31953	genus	Gardnerella
+2702	2701	species	Gardnerella vaginalis
+28025	1678	species	Bifidobacterium animalis
+28026	1678	species	Bifidobacterium pseudocatenulatum
+28038	2767885	species	Latilactobacillus curvatus
+28050	186803	genus	Lachnospira
+28080	194	species	Campylobacter upsaliensis
+28111	816	species	Bacteroides eggerthii
+28112	195950	species	Tannerella forsythia
+28113	838	species	Prevotella heparinolytica
+28116	816	species	Bacteroides ovatus
+28117	239759	species	Alistipes putredinis
+28118	283168	species	Odoribacter splanchnicus
+28119	816	species	Bacteroides zoogleoformans
+28123	836	species	Porphyromonas asaccharolytica
+28125	838	species	Prevotella bivia
+28126	2974251	species	Segatella buccae
+28127	2974257	species	Hoylesella buccalis
+28128	838	species	Prevotella corporis
+28129	838	species	Prevotella denticola
+28131	838	species	Prevotella intermedia
+28132	838	species	Prevotella melaninogenica
+28133	838	species	Prevotella nigrescens
+28134	2974257	species	Hoylesella oralis
+28135	2974251	species	Segatella oris
+28136	2974251	species	Segatella oulorum
+28137	838	species	Prevotella veroralis
+28138	171550	genus	Rikenella
+28139	28138	species	Rikenella microfusus
+28141	413496	species	Cronobacter sakazakii
+28197	2321111	species	Aliarcobacter butzleri
+28198	2321111	species	Aliarcobacter cryaerophilus
+28211	1224	class	Alphaproteobacteria
+28216	1224	class	Betaproteobacteria
+28890	3366610	phylum	Methanobacteriota
+28901	590	species	Salmonella enterica
+29343	1508657	species	[Clostridium] cellulosi
+29347	1506553	species	[Clostridium] scindens
+29348	3025755	species	Thomasclavelia spiroformis
+29358	1849822	species	Paraclostridium ghonii
+29361	2005355	species	Faecalimonas nexilis
+29362	1508657	species	Ruminiclostridium papyrosolvens
+29370	2719231	species	Lacrimispora sphenoides
+29419	209	species	Helicobacter canis
+29465	31977	genus	Veillonella
+29466	29465	species	Veillonella parvula
+29494	662	species	Vibrio furnissii
+29547	3379134	phylum	Campylobacterota
+31953	85004	family	Bifidobacteriaceae
+31957	85009	family	Propionibacteriaceae
+31969	544448	class	Mollicutes
+31971	2749846	species	Amedibacillus dolichus
+31977	1843489	family	Veillonellaceae
+31979	186802	family	Clostridiaceae
+31983	1570339	genus	Helcococcus
+31989	204455	family	Paracoccaceae
+31993	356	family	Methylocystaceae
+32015	2818505	class	Myxococcia
+32033	135614	family	Lysobacteraceae
+32066	3384189	phylum	Fusobacteriota
+33010	1912216	species	Cutibacterium avidum
+33024	909930	genus	Phascolarctobacterium
+33025	33024	species	Phascolarctobacterium faecium
+33030	162289	species	Peptoniphilus indolicus
+33031	162289	species	Peptoniphilus lacrimalis
+33033	543311	species	Parvimonas micra
+33034	165779	species	Anaerococcus prevotii
+33035	572511	species	Blautia producta
+33037	165779	species	Anaerococcus vaginalis
+33038	2316020	species	Mediterraneibacter gnavus
+33039	2316020	species	Mediterraneibacter torques
+33042	186803	genus	Coprococcus
+33043	33042	species	Coprococcus eutactus
+33905	1678	species	Bifidobacterium thermophilum
+33945	1350	species	Enterococcus avium
+33951	186806	genus	Acetobacterium
+33952	33951	species	Acetobacterium woodii
+33958	186826	family	Lactobacillaceae
+33959	1578	species	Lactobacillus johnsonii
+34004	265	species	Paracoccus aminovorans
+35703	544	species	Citrobacter amalonaticus
+35832	194924	genus	Bilophila
+35833	35832	species	Bilophila wadsworthia
+36739	85020	genus	Dermabacter
+36835	1506577	species	[Clostridium] colinum
+36841	1505652	species	Terrisporobacter glycolicus
+37734	1350	species	Enterococcus casseliflavus
+39483	1573534	species	Faecalitalea cylindroides
+39484	2048137	species	Agathobaculum desmolans
+39485	28050	species	Lachnospira eligens
+39486	189330	species	Dorea formicigenerans
+39488	2569097	species	Anaerobutyricum hallii
+39490	1730	species	Eubacterium ramulus
+39491	1766253	species	Agathobacter rectalis
+39492	552397	species	[Eubacterium] siraeum
+39496	1730	species	Eubacterium ventriosum
+39777	29465	species	Veillonella atypica
+39778	29465	species	Veillonella dispar
+39779	186802	no rank	unclassified Eubacteriales
+39948	31977	genus	Dialister
+39950	39948	species	Dialister pneumosintes
+40091	31983	species	Helcococcus kunzii
+40215	469	species	Acinetobacter junii
+40216	469	species	Acinetobacter radioresistens
+40323	32033	genus	Stenotrophomonas
+40324	995085	species	Stenotrophomonas maltophilia
+40519	1263	species	Ruminococcus callidus
+40520	572511	species	Blautia obeum
+40544	995019	genus	Sutterella
+40545	40544	species	Sutterella wadsworthensis
+41978	2608920	species	Ruminococcus sp.
+43263	3236652	species	Aquipseudomonas alcaligenes
+43305	830	species	Butyrivibrio proteoclasticus
+44249	186822	genus	Paenibacillus
+45851	3342669	species	Eshraghiella crossota
+46228	2316020	species	[Ruminococcus] lactaris
+46255	33958	genus	Weissella
+46503	375288	species	Parabacteroides merdae
+46506	816	species	Bacteroides stercoris
+47678	816	species	Bacteroides caccae
+47715	2759736	species	Lacticaseibacillus rhamnosus
+47770	1578	species	Lactobacillus crispatus
+47925	28211	no rank	environmental samples
+48461	203494	order	Verrucomicrobiales
+49283	44249	species	Paenibacillus thiaminolyticus
+52227	838	species	Prevotella dentalis
+52228	171552	genus	Hallella
+52690	33951	species	Acetobacterium carbinolicum
+52692	33951	species	Acetobacterium malicum
+52694	33951	species	Acetobacterium wieringae
+53346	1350	species	Enterococcus mundtii
+53442	1730	species	Eubacterium callanderi
+53443	572511	species	Blautia hydrogenotrophica
+54005	162289	species	Peptoniphilus harei
+54006	2981628	species	Aedoeadaptatus ivorii
+54007	165779	species	Anaerococcus octavius
+54291	570	species	Klebsiella ornithinolytica
+57493	1268	genus	Kocuria
+57706	1344959	species	Citrobacter braakii
+59619	1485	no rank	environmental samples
+59620	59619	species	uncultured Clostridium sp.
+60133	838	species	Prevotella pallens
+61170	128827	genus	Holdemania
+61645	354276	species	Enterobacter asburiae
+61647	1330546	species	Pluralibacter gergoviae
+66219	1506553	species	Lachnoclostridium phytofermentans
+67824	544	species	Citrobacter farmeri
+67827	1344959	species	Citrobacter werkmanii
+68336	1783270	clade	Bacteroidota/Chlorobiota group
+69825	2719231	species	Lacrimispora indolis
+70346	469	species	Acinetobacter variabilis
+71452	1350	species	Enterococcus raffinosus
+72274	1236	order	Pseudomonadales
+72293	213849	family	Helicobacteraceae
+72294	213849	family	Campylobacteraceae
+74201	1783257	phylum	Verrucomicrobiota
+74426	102106	species	Collinsella aerofaciens
+75658	194	species	Campylobacter lanienae
+75682	80840	family	Oxalobacteraceae
+76122	1283313	species	Alloprevotella tannerae
+76123	2974257	species	Hoylesella enoeca
+76759	136845	species	Pseudomonas monteilii
+76857	848	species	Fusobacterium polymorphum
+76859	848	species	Fusobacterium animalis
+77635	1678	species	Bifidobacterium subtile
+77643	1763	species group	Mycobacterium tuberculosis complex
+78119	909930	genus	Succinispira
+78120	78119	species	Succinispira mobilis
+78258	196082	species	Parascardovia denticolens
+78259	196081	species	Scardovia inopinata
+79880	2893057	species	Shouchella clausii
+80811	29	suborder	Cystobacterineae
+80840	28216	order	Burkholderiales
+80864	80840	family	Comamonadaceae
+81852	186826	family	Enterococcaceae
+82135	2767327	species	Fannyhessea vaginae
+82980	1903416	genus	Leminorella
+83654	543	genus	Leclercia
+83655	83654	species	Leclercia adecarboxylata
+84026	552397	species	[Clostridium] methylpentosum
+84030	2719231	species	Lacrimispora saccharolytica
+84107	84999	family	Coriobacteriaceae
+84108	1643826	genus	Slackia
+84109	84108	species	Slackia exigua
+84110	84108	species	Slackia heliotrinireducens
+84111	1643826	genus	Eggerthella
+84112	84111	species	Eggerthella lenta
+84162	1643826	genus	Cryptobacterium
+84163	84162	species	Cryptobacterium curtum
+84642	135624	family	Aeromonadaceae
+84998	201174	class	Coriobacteriia
+84999	84998	order	Coriobacteriales
+85004	1760	order	Bifidobacteriales
+85006	1760	order	Micrococcales
+85007	1760	order	Mycobacteriales
+85009	1760	order	Propionibacteriales
+85015	85009	family	Nocardioidaceae
+85016	85006	family	Cellulomonadaceae
+85020	85006	family	Dermabacteraceae
+86661	1386	species group	Bacillus cereus group
+88431	189330	species	Dorea longicatena
+89014	572511	species	Blautia luti
+89152	2743582	species	Peptacetobacter hiranonis
+89153	1506553	species	[Clostridium] hylemonae
+90964	1385	family	Staphylococcaceae
+91061	1239	class	Bacilli
+91347	1236	order	Enterobacterales
+91750	47925	species	uncultured Alphaproteobacteria bacterium
+97478	2742598	species	Limosilactobacillus mucosae
+100883	2810280	genus	Coprobacillus
+100884	100883	species	Coprobacillus cateniformis
+100886	135858	species	Catenibacterium mitsuokai
+102106	84107	genus	Collinsella
+102148	123375	species	Solobacterium moorei
+105841	207244	species	Anaerostipes caccae
+105843	2569097	species	Anaerobutyricum soehngenii
+108980	469	species	Acinetobacter ursingii
+109790	1578	species	Lactobacillus jensenii
+113286	186806	genus	Pseudoramibacter
+113287	113286	species	Pseudoramibacter alactolyticus
+116085	3570277	species	Pseudocoprococcus catus
+118747	128827	genus	Bulleidia
+118882	356	family	Brucellaceae
+123375	128827	genus	Solobacterium
+123841	209	species	Helicobacter canadensis
+123899	517	species	Bordetella trematum
+126385	586	species	Providencia alcalifaciens
+128780	40323	species	Stenotrophomonas acidaminiphila
+128827	526525	family	Erysipelotrichaceae
+131567	1	cellular root	cellular organisms
+133448	1344959	species	Citrobacter youngae
+133925	1643824	genus	Olsenella
+133926	133925	species	Olsenella uli
+135614	1236	order	Lysobacterales
+135621	72274	family	Pseudomonadaceae
+135623	1236	order	Vibrionales
+135624	1236	order	Aeromonadales
+135858	2810280	genus	Catenibacterium
+136841	286	species group	Pseudomonas aeruginosa group
+136845	286	species group	Pseudomonas putida group
+147206	102106	species	Collinsella stercoris
+147207	102106	species	Collinsella intestinalis
+150022	1570339	genus	Finegoldia
+150055	1301	species	Streptococcus lutetiensis
+151754	80864	genus	Xenophilus
+154046	1649459	species	Hungatella hathewayi
+154288	191303	species	Turicibacter sanguinis
+155865	1730	species	Eubacterium pyruvativorans
+157268	209	species	Helicobacter winghamensis
+158483	543	genus	Cedecea
+158484	158483	species	Cedecea davisae
+158787	1678	species	Bifidobacterium scardovii
+158836	354276	species	Enterobacter hormaechei
+158841	82980	species	Leminorella richardii
+158846	1843491	genus	Megamonas
+158850	586	species	Providencia rustigianii
+158876	543	genus	Yokenella
+158877	158876	species	Yokenella regensburgei
+162289	1570339	genus	Peptoniphilus
+165179	2974251	species	Segatella copri
+165779	1570339	genus	Anaerococcus
+166486	841	species	Roseburia intestinalis
+167639	203492	genus	Ilyobacter
+167642	167639	species	Ilyobacter polytropus
+168384	248744	species	Marvinbryantia formatexigens
+168470	2897176	genus	Laribacter
+168471	168470	species	Laribacter hongkongensis
+169435	244127	species	Anaerotruncus colihominis
+171549	200643	order	Bacteroidales
+171550	171549	family	Rikenellaceae
+171551	171549	family	Porphyromonadaceae
+171552	171549	family	Prevotellaceae
+174708	128827	genus	Allobaculum
+174709	174708	species	Allobaculum stercoricanis
+177971	186803	genus	Shuttleworthella
+177972	177971	species	Shuttleworthella satelles
+180162	203492	genus	Cetobacterium
+180164	572511	species	Blautia schinkii
+183925	2283794	class	Methanobacteria
+183967	2283796	class	Thermoplasmata
+185291	171549	no rank	unclassified Bacteroidales
+185293	558436	species	Xylanibacter oryzae
+186801	1239	class	Clostridia
+186802	186801	order	Eubacteriales
+186803	3085636	family	Lachnospiraceae
+186804	3082720	family	Peptostreptococcaceae
+186806	186802	family	Eubacteriaceae
+186817	1385	family	Bacillaceae
+186818	1385	family	Caryophanaceae
+186820	1385	family	Listeriaceae
+186822	1385	family	Paenibacillaceae
+186826	91061	order	Lactobacillales
+186928	186803	no rank	unclassified Lachnospiraceae
+187327	904	species	Acidaminococcus intestini
+188913	180162	species	Cetobacterium somerae
+189330	186803	genus	Dorea
+189426	44249	species	Paenibacillus odorifer
+189722	2974257	species	Hoylesella marshii
+191303	2810281	genus	Turicibacter
+194924	213115	family	Desulfovibrionaceae
+195950	2005525	genus	Tannerella
+196081	31953	genus	Scardovia
+196082	31953	genus	Parascardovia
+197614	1301	species	Streptococcus pasteurianus
+199136	1663	species	Arthrobacter koreensis
+200643	976	class	Bacteroidia
+200940	3379134	phylum	Thermodesulfobacteriota
+201174	1783272	phylum	Actinomycetota
+203490	32066	class	Fusobacteriia
+203491	203490	order	Fusobacteriales
+203492	203491	family	Fusobacteriaceae
+203494	74201	class	Verrucomicrobiia
+203691	3379134	phylum	Spirochaetota
+203692	203691	class	Spirochaetia
+204455	28211	order	Rhodobacterales
+204475	216572	genus	Gemmiger
+204516	909656	species	Phocaeicola massiliensis
+206351	28216	order	Neisseriales
+207244	186803	genus	Anaerostipes
+207769	186806	no rank	unclassified Eubacteriaceae
+208224	354276	species	Enterobacter kobei
+208479	2719313	species	Enterocloster bolteae
+208962	561	species	Escherichia albertii
+209880	39948	species	Dialister histaminiformans
+212365	1678	species	Bifidobacterium porcinum
+213115	3031449	order	Desulfovibrionales
+213849	3031852	order	Campylobacterales
+214851	292632	species	Subdoligranulum variabile
+214853	264995	species	Anaerofustis stercorihominis
+214856	239759	species	Alistipes finegoldii
+214904	186804	genus	Tepidibacter
+216572	186802	family	Oscillospiraceae
+216816	1678	species	Bifidobacterium longum
+216851	216572	genus	Faecalibacterium
+218538	39948	species	Dialister invisus
+218638	186801	no rank	environmental samples
+220136	31969	no rank	environmental samples
+220137	220136	species	uncultured Mollicutes bacterium
+225084	1647	species	Erysipelothrix inopinata
+225992	283	species	Comamonas kerstersii
+227945	1578	species	Lactobacillus ultunensis
+228604	2974251	species	Segatella salivae
+230143	196081	species	Scardovia wiggsiae
+230658	651554	species	Paraeggerthella hongkongensis
+236752	216572	genus	Fastidiosipila
+236753	236752	species	Fastidiosipila sanguinis
+239759	171550	genus	Alistipes
+239934	1647988	genus	Akkermansia
+239935	239934	species	Akkermansia muciniphila
+244127	216572	genus	Anaerotruncus
+244328	218638	species	uncultured Clostridia bacterium
+244366	3390273	species	Klebsiella variicola
+246787	816	species	Bacteroides cellulosilyticus
+248315	29465	species	Veillonella rodentium
+248744	186803	genus	Marvinbryantia
+253238	216572	genus	Ethanoligenens
+253239	253238	species	Ethanoligenens harbinense
+255723	84108	species	Slackia faecicanis
+256845	1783257	phylum	Lentisphaerota
+261299	1505657	species	Intestinibacter bartlettii
+263819	629	species	Yersinia aleksiciae
+264995	186806	genus	Anaerofustis
+265178	1854458	species	Breznakia pachnodae
+265975	186803	genus	Oribacterium
+271091	623282	species	Psychrilyobacter atlanticus
+274470	186806	genus	Alkalibacter
+280145	469	species	Acinetobacter colistiniresistens
+282402	838	species	Prevotella multiformis
+283168	1853231	genus	Odoribacter
+285729	848	species	Fusobacterium canifelinum
+291644	816	species	Bacteroides salyersiae
+291645	816	species	Bacteroides nordii
+292632	216572	genus	Subdoligranulum
+292800	946234	species	Flavonifractor plautii
+299767	354276	species	Enterobacter ludwigii
+301301	841	species	Roseburia hominis
+301302	841	species	Roseburia faecis
+305719	2974251	species	Segatella baroniae
+309120	39948	species	Dialister micraerophilus
+310297	909656	species	Phocaeicola plebeius
+310298	909656	species	Phocaeicola coprocola
+310300	816	species	Bacteroides pyogenes
+310514	52228	species	Hallella multisaccharivorax
+327277	1678	species	Bifidobacterium crudilactis
+328812	375288	species	Parabacteroides goldsteinii
+328813	239759	species	Alistipes onderdonkii
+328814	239759	species	Alistipes shahii
+329854	816	species	Bacteroides intestinalis
+333367	2719313	species	Enterocloster asparagiformis
+338188	816	species	Bacteroides finegoldii
+341220	420345	species	Lactonifactor longoviformis
+342942	2316020	species	Mediterraneibacter glycyrrhizinilyticus
+348841	186801	no rank	unclassified Clostridia
+349094	906	species	Megasphaera sueciensis
+351091	459786	species	Oscillibacter valericigenes
+354276	547	species group	Enterobacter cloacae complex
+357276	909656	species	Phocaeicola dorei
+358743	2719313	species	Enterocloster citroniae
+361210	171551	no rank	unclassified Porphyromonadaceae
+371601	816	species	Bacteroides xylanisolvens
+375288	2005525	genus	Parabacteroides
+387090	909656	species	Phocaeicola coprophilus
+387661	375288	species	Parabacteroides johnsonii
+397287	186928	species	Lachnospiraceae bacterium 28-4
+397864	2005519	genus	Barnesiella
+397865	397864	species	Barnesiella viscericola
+410072	3569723	species	Allocoprococcus comes
+411483	216851	species	Faecalibacterium duncaniae
+413496	543	genus	Cronobacter
+413503	413496	species	Cronobacter malonaticus
+414999	74201	class	Opitutia
+418240	572511	species	Blautia wexlerae
+420345	31979	genus	Lactonifactor
+423477	29465	species	Veillonella rogosae
+433286	1843210	species	Anaerocolumna cellulosilytica
+437897	158846	species	Megamonas funiformis
+438033	1263	species	Ruminococcus gauvreauii
+446660	447020	species	Adlercreutzia equolifaciens
+447020	1643826	genus	Adlercreutzia
+447792	543	genus	Phytobacter
+452922	151754	species	Xenophilus aerolatus
+454154	577309	species	Paraprevotella clara
+454155	577309	species	Paraprevotella xylaniphila
+459786	216572	genus	Oscillibacter
+460384	2719313	species	Enterocloster lavalensis
+467210	1164882	species	Lachnoanaerobaculum saburreum
+470565	838	species	Prevotella histicola
+471189	644652	species	Gordonibacter pamelaeae
+473772	216572	no rank	unclassified Oscillospiraceae
+477666	816	species	Bacteroides graminisolvens
+485880	286	species	Pseudomonas kurunegalensis
+487173	39948	species	Dialister succinatiphilus
+487174	397864	species	Barnesiella intestinihominis
+487316	469	species	Acinetobacter soli
+492670	1938374	species	Bacillus velezensis
+501571	580596	species	Butyricicoccus pullicaecorum
+502558	2648737	species	Eggerthella sp. YY7918
+503183	414999	no rank	unclassified Opitutia
+507750	162289	species	Peptoniphilus duerdenii
+526524	1239	class	Erysipelotrichia
+526525	526524	order	Erysipelotrichales
+538948	239759	no rank	environmental samples
+538949	538948	species	uncultured Alistipes sp.
+538999	186802	no rank	Eubacteriales incertae sedis
+539813	547	species	Enterobacter mori
+543311	1570339	genus	Parvimonas
+543314	3082720	family	Anaerovoracaceae
+544447	128827	no rank	unclassified Erysipelotrichaceae
+544448	1783272	phylum	Mycoplasmatota
+544644	574697	species	Butyricimonas synergistica
+544645	574697	species	Butyricimonas virosa
+546367	568	species	Hafnia paralvei
+552397	216572	no rank	Oscillospiraceae incertae sedis
+558436	171552	genus	Xylanibacter
+572511	186803	genus	Blautia
+574697	1853231	genus	Butyricimonas
+574930	375288	species	Parabacteroides gordonii
+577309	171552	genus	Paraprevotella
+577310	995019	genus	Parasutterella
+580596	3085642	genus	Butyricicoccus
+589436	838	species	Prevotella fusca
+589437	838	species	Prevotella scopos
+592978	2316020	species	Mediterraneibacter faecis
+604330	2847312	species	Parafannyhessea umbonata
+617123	1164882	species	Lachnoanaerobaculum umeaense
+623282	203492	genus	Psychrilyobacter
+626931	816	species	Bacteroides oleiciplenus
+626932	239759	species	Alistipes indistinctus
+626933	283168	species	Odoribacter laneus
+626934	84108	species	Slackia piriformis
+626935	102106	species	Collinsella tanakaei
+626937	990721	species	Christensenella minuta
+626940	33024	species	Phascolarctobacterium succinatutens
+626947	577310	species	Parasutterella secunda
+633701	2974257	species	Hoylesella saccharolytica
+638619	1678	species	Bifidobacterium actinocoloniiforme
+644652	1643826	genus	Gordonibacter
+649756	207244	species	Anaerostipes hadrus
+651554	1643826	genus	Paraeggerthella
+653685	1386	species group	Bacillus subtilis group
+658086	186928	species	Lachnospiraceae bacterium 3_1_57FAA_CT1
+665913	2100764	species	Mixta calida
+671232	1301	species group	Streptococcus anginosus group
+671266	447020	species	Adlercreutzia caecimuris
+671267	909656	species	Phocaeicola sartorii
+674529	816	species	Bacteroides faecis
+698776	3018741	genus	Cellulosilyticum
+699240	3397567	species	Candidatus Lachnocurva vaginae
+712710	195950	species	Tannerella serpentiformis
+712982	186928	species	Lachnospiraceae bacterium oral taxon 096
+712991	186928	species	Lachnospiraceae bacterium oral taxon 500
+717610	662	species group	Vibrio harveyi group
+732242	909656	species	Phocaeicola paurosaccharolyticus
+742723	186928	species	Lachnospiraceae bacterium 2_1_46FAA
+762210	1678	species	Bifidobacterium saguini
+871665	572511	species	Blautia faecis
+884684	1637257	species	Mageeibacillus indolicus
+909656	815	genus	Phocaeicola
+909768	469	species group	Acinetobacter calcoaceticus/baumannii complex
+909928	31977	genus	Negativicoccus
+909929	909932	order	Selenomonadales
+909930	1843488	family	Acidaminococcaceae
+909932	1239	class	Negativicutes
+946234	216572	genus	Flavonifractor
+979627	1164882	species	Lachnoanaerobaculum orale
+985002	1279	species	Staphylococcus argenteus
+990719	3082768	family	Christensenellaceae
+990721	990719	genus	Christensenella
+995019	80840	family	Sutterellaceae
+995085	40323	species group	Stenotrophomonas maltophilia group
+1017280	216572	genus	Pseudoflavonifractor
+1033734	1386	species	Bacillus timonensis
+1034346	1472649	species	Dielma fastidiosa
+1042156	2614128	species	Clostridium sp. SY8519
+1080709	1577788	genus	Methanomassiliicoccus
+1099853	1348911	species	Coprobacter fastidiosus
+1133319	816	species	Bacteroides reticulotermitis
+1134687	570	species	Klebsiella michiganensis
+1150298	1407607	species	Fusicatenibacter saccharivorans
+1156431	1301	species	Streptococcus ilei
+1159909	31953	genus	Bombiscardovia
+1160721	1263	species	Ruminococcus bicirculans (ex Wegman et al. 2014)
+1161127	1570339	genus	Murdochiella
+1161942	1263	species	Ruminococcus champanellensis
+1164882	186803	genus	Lachnoanaerobaculum
+1177574	838	species	Prevotella jejuni
+1217282	375288	species	Parabacteroides faecis
+1229621	207244	species	Anaerostipes rhamnosivorans
+1232427	1716	species	Corynebacterium ihumii
+1232428	906	species	Megasphaera massiliensis
+1235792	186928	species	Lachnospiraceae bacterium M18-1
+1235793	186928	species	Lachnospiraceae bacterium MD335
+1235799	186928	species	Lachnospiraceae bacterium MD308
+1235800	186928	species	Lachnospiraceae bacterium 10-1
+1235850	183967	order	Methanomassiliicoccales
+1259973	570	species	Klebsiella electrica
+1283313	171552	genus	Alloprevotella
+1287640	165779	species	Anaerococcus obesiensis
+1287657	2837507	species	Robertmurraya massiliosenegalensis
+1287736	222	species	Achromobacter aegrifaciens
+1288120	165779	species	Anaerococcus senegalensis
+1288121	239759	species	Alistipes senegalensis
+1291539	2517203	genus	Methanomethylophilus
+1291540	1291539	species	Methanomethylophilus alvi
+1297617	1392389	species	Intestinimonas butyriciproducens
+1313211	256845	class	Lentisphaeria
+1330546	543	genus	Pluralibacter
+1335613	644652	species	Gordonibacter urolithinfaciens
+1344552	75682	genus	Noviherbaspirillum
+1344959	544	species group	Citrobacter freundii complex
+1347393	816	species	Bacteroides neonati
+1348911	2005519	genus	Coprobacter
+1368584	1313211	no rank	unclassified Lentisphaeria
+1392389	538999	genus	Intestinimonas
+1406512	1080709	species	Candidatus Methanomassiliicoccus intestinalis
+1407607	186803	genus	Fusicatenibacter
+1411023	186804	no rank	unclassified Peptostreptococcaceae
+1414719	1716	species	Corynebacterium jeddahense
+1432051	186803	genus	Eisenbergiella
+1433126	1611681	species	Mucinivorans hirudinis
+1460447	1505652	species	Terrisporobacter petrolearius
+1463165	3390273	species	Klebsiella quasipneumoniae
+1464554	2040	species	Aeromicrobium massiliense
+1465766	44249	species	Paenibacillus senegalensis
+1465809	1485	species	Clostridium senegalense
+1465811	1707	species	Cellulomonas massiliensis
+1465823	1344552	species	Noviherbaspirillum massiliense
+1468449	61170	species	Holdemania massiliensis
+1470347	239759	species	Alistipes ihumii
+1472416	574697	species	Butyricimonas faecihominis
+1472417	574697	species	Butyricimonas paravirosa
+1472649	128827	genus	Dielma
+1472761	1472762	species	Enorma massiliensis
+1472762	84107	genus	Enorma
+1472763	1737407	genus	Kallipyga
+1472764	1472763	species	Kallipyga massiliensis
+1485952	447792	species	Phytobacter massiliensis
+1499687	1372	species	Planococcus massiliensis
+1499973	561	species	Escherichia marmotae
+1501226	186804	genus	Romboutsia
+1501329	265975	species	Oribacterium parvum
+1501392	1348911	species	Coprobacter secundus
+1504576	543	genus	Pseudocitrobacter
+1505652	186804	genus	Terrisporobacter
+1505657	186804	genus	Intestinibacter
+1506553	186803	genus	Lachnoclostridium
+1506577	186803	genus	Tyzzerella
+1507512	1501226	species	Romboutsia hominis
+1508657	216572	genus	Ruminiclostridium
+1526609	91061	no rank	unclassified Bacilli
+1550024	1905344	species	Ruthenibacterium lactatiformans
+1570339	1737405	family	Peptoniphilaceae
+1573534	128827	genus	Faecalitalea
+1573535	128827	genus	Holdemanella
+1577788	1235850	family	Methanomassiliicoccaceae
+1583098	848	species	Fusobacterium hwasookii
+1604335	629	species	Yersinia rochesterensis
+1611681	171550	genus	Mucinivorans
+1628085	2048137	species	Agathobaculum butyriciproducens
+1637257	216572	genus	Mageeibacillus
+1639133	1344959	species	Citrobacter portucalensis
+1643822	84998	order	Eggerthellales
+1643824	84999	family	Atopobiaceae
+1643826	1643822	family	Eggerthellaceae
+1647988	48461	family	Akkermansiaceae
+1649459	186803	genus	Hungatella
+1649845	629	species group	Yersinia pseudotuberculosis complex
+1650663	1940255	species	Allofournierella massiliensis
+1653434	1769710	species	Sellimonas intestinalis
+1658108	1973274	species	Niameybacter massiliensis
+1663717	186803	genus	Herbinix
+1667168	36739	species	Dermabacter jinjuensis
+1670797	1253	species group	Pediococcus acidilactici group
+1673720	244127	species	Anaerotruncus massiliensis (ex Togo et al. 2026)
+1673725	162289	species	Peptoniphilus lacydonensis
+1675036	906	species	Megasphaera hexanoica
+1679444	3780032	species	Neoakkermansia glycaniphila
+1679721	1663717	species	Herbinix luporum
+1689272	59	species	Vitreoscilla massiliensis
+1689304	1935461	species	Gorbachella massiliensis
+1702170	2644389	species	Citrobacter sp. FDAARGOS_156
+1702287	909928	species	Negativicoccus massiliensis
+1720199	165779	species	Anaerococcus rubeinfantis
+1720203	574697	species	Butyricimonas phoceensis
+1720204	102106	species	Collinsella ihumii
+1720294	1432051	species	Eisenbergiella massiliensis
+1720300	2316020	species	Mediterraneibacter massiliensis
+1720313	1929297	species	Bittarella massiliensis (ex Durand et al. 2017)
+1720315	3025073	species	Hugonella massiliensis
+1727145	1843210	species	Anaerocolumna chitinilytica
+1737404	1239	class	Tissierellia
+1737405	1737404	order	Tissierellales
+1737407	1737404	no rank	Tissierellia incertae sedis
+1737424	572511	species	Blautia massiliensis (ex Durand et al. 2017)
+1739337	2649579	species	Kocuria sp. HMSC066H03
+1739514	2624378	species	Corynebacterium sp. HMSC074C04
+1745712	165779	species	Anaerococcus urinomassiliensis
+1745713	1924081	species	Bariatricus massiliensis
+1750560	375288	species	Parabacteroides massiliensis
+1755241	165779	species	Anaerococcus nagyae
+1766253	186803	genus	Agathobacter
+1769710	186803	genus	Sellimonas
+1776382	1924105	species	Neglectibacter timonensis
+1776384	1926556	species	Emergencia timonensis
+1776391	1501226	species	Romboutsia timonensis
+1776392	1924110	species	Massiliimicrobium timonense
+1783257	3379134	clade	PVC group
+1783270	3379134	clade	FCB group
+1783272	2	kingdom	Bacillati
+1796615	572511	species	Blautia caecimuris
+1796622	1918452	species	Extibacter muris
+1796628	1918538	species	Longibaculum muris
+1796635	1918536	species	Longicatena caecimuris
+1798710	1798711	phylum	Candidatus Melainabacteria
+1798711	1783272	clade	Cyanobacteriota/Melainabacteria group
+1805478	133925	species	Olsenella timonensis
+1805714	990721	species	Christensenella massiliensis
+1812935	354276	species	Enterobacter roggenkampii
+1816676	239759	species	Alistipes provencensis
+1841855	816	species	Bacteroides bouchesdurhonensis
+1841856	816	species	Bacteroides mediterraneensis
+1841857	1926651	species	Culturomica massiliensis
+1841863	644652	species	Gordonibacter massiliensis (ex Traore et al. 2017)
+1843210	186803	genus	Anaerocolumna
+1843488	909932	order	Acidaminococcales
+1843489	909932	order	Veillonellales
+1843491	909929	family	Selenomonadaceae
+1849822	186804	genus	Paraclostridium
+1851429	990721	species	Christensenella intestinihominis
+1852365	848	species	Fusobacterium massiliense
+1852368	3151711	species	Ihuprevotella massiliensis
+1852370	1926672	species	Prevotellamassilia timonensis
+1852371	1926677	species	Raoultibacter massiliensis
+1852373	1161127	species	Murdochiella vaginalis
+1852375	904	species	Acidaminococcus massiliensis
+1852379	906	species	Megasphaera coli
+1852381	1980697	species	Duodenibacillus massiliensis
+1852383	473772	species	Ruminococcaceae bacterium Marseille-P2935
+1852385	133925	species	Olsenella phocaeensis
+1852386	2847307	species	Thermophilibacter provencensis
+1853231	171549	family	Odoribacteraceae
+1854458	128827	genus	Breznakia
+1862668	1937007	species	Ileibacterium valens
+1866885	1762	subgenus	Mycobacterium (subgen. Mycolicibacterium)
+1870884	186804	genus	Clostridioides
+1870984	165779	species	Anaerococcus mediterraneensis
+1870985	2005386	species	Arabiibacter massiliensis
+1871002	904	species	Acidaminococcus timonensis
+1871003	1929083	species	Tidjanibacter massiliensis
+1871013	375288	species	Parabacteroides timonensis
+1871016	102106	species	Collinsella phocaeensis
+1871018	1935176	species	Angelakisella massiliensis
+1871019	1472762	species	Enorma phocaeensis
+1871021	1506553	species	Lachnoclostridium phocaeense
+1871022	2082587	species	Parolsenella massiliensis
+1871031	2847307	species	Thermophilibacter mediterraneus
+1871033	133925	species	Olsenella urininfantis
+1872531	2641626	species	Anaerotruncus sp.
+1897007	1798710	no rank	unclassified Candidatus Melainabacteria
+1898203	186928	species	Lachnospiraceae bacterium
+1898207	39779	species	Clostridiales bacterium
+1899017	1897007	species	Candidatus Melainabacteria bacterium MEL.A1
+1903409	91347	family	Erwiniaceae
+1903411	91347	family	Yersiniaceae
+1903412	91347	family	Hafniaceae
+1903414	91347	family	Morganellaceae
+1903416	91347	family	Budviciaceae
+1903720	1526609	species	Bacilli bacterium
+1905344	216572	genus	Ruthenibacterium
+1907658	816	species	Bacteroides ilei
+1907662	1926677	species	Raoultibacter timonensis
+1912216	31957	genus	Cutibacterium
+1912855	2005355	species	Faecalimonas umbilicata
+1912878	2321111	species	Aliarcobacter hispanicus
+1912897	572511	species	Blautia argi
+1914243	544	species	Citrobacter europaeus
+1917878	838	species	Prevotella ihumii
+1917883	816	species	Bacteroides togonis
+1918452	186803	genus	Extibacter
+1918454	538999	genus	Flintibacter
+1918536	128827	genus	Longicatena
+1918538	2810280	genus	Longibaculum
+1924081	186803	genus	Bariatricus
+1924105	216572	genus	Neglectibacter
+1924110	128827	genus	Massiliimicrobium
+1926556	543314	genus	Emergencia
+1926651	1853231	genus	Culturomica
+1926672	171552	genus	Prevotellamassilia
+1926677	1643826	genus	Raoultibacter
+1929083	171550	genus	Tidjanibacter
+1929297	216572	genus	Bittarella (ex Durand et al. 2017)
+1935176	216572	genus	Angelakisella
+1935200	128827	genus	Merdibacter
+1935461	216572	genus	Gorbachella
+1935934	2649046	species	Christensenella sp.
+1936995	375288	species	Parabacteroides bouchesdurhonensis
+1937007	128827	genus	Ileibacterium
+1937461	102106	species	Collinsella provencensis
+1938374	653685	species subgroup	Bacillus amyloliquefaciens group
+1940255	216572	genus	Allofournierella
+1940789	1357	species	Lactococcus petauri
+1944636	375288	species	Parabacteroides provencensis
+1944646	1981050	species	Phoenicibacter congonensis
+1945634	580596	species	Butyricicoccus porcorum
+1951448	1643824	no rank	unclassified Atopobiaceae
+1972431	447792	species	Phytobacter ursingii
+1973274	186803	genus	Niameybacter
+1980697	995019	genus	Duodenibacillus
+1981050	1643826	genus	Phoenicibacter
+1981510	2039302	species	Monoglobus pectinilyticus
+1982626	2678885	species	Faecalibacillus intestinalis
+2002841	2912950	species	Konateibacter massiliensis
+2003188	2082587	species	Parolsenella catena
+2005355	186803	genus	Faecalimonas
+2005386	1643826	genus	Arabiibacter
+2005519	171549	family	Barnesiellaceae
+2005525	171549	family	Tannerellaceae
+2014742	662	species	Vibrio tarriae
+2015901	2683202	species	Massilicoli timonensis
+2020965	1678	species	Bifidobacterium imperatoris
+2025659	816	species	Bacteroides celer
+2026186	86661	species	Bacillus paranthracis
+2026187	86661	species	Bacillus pacificus
+2030927	185291	species	Bacteroidales bacterium
+2039302	3085657	genus	Monoglobus
+2040291	189330	species	Dorea phocaeensis
+2041044	1730	species	Eubacterium maltosivorans
+2041840	2060871	species	Galactobacillus timonensis
+2042308	165779	species	Anaerococcus vaginimassiliensis
+2044259	2614128	species	Clostridium sp. HMb25
+2048137	3085642	genus	Agathobaculum
+2049046	361210	species	Porphyromonadaceae bacterium
+2052166	1897007	species	Candidatus Melainabacteria bacterium
+2053569	1368584	species	Lentisphaeria bacterium
+2056231	286	species	Pseudomonas qingdaonensis
+2058152	570	species	Klebsiella grimontii
+2060871	128827	genus	Galactobacillus
+2068655	2888809	species	Novisyntrophococcus fermenticellae
+2079531	838	species	Prevotella merdae
+2081703	1411023	species	Peptostreptococcaceae bacterium oral taxon 929
+2082587	1643824	genus	Parolsenella
+2093742	186928	species	Lachnospiraceae bacterium KM106-2
+2093856	574697	species	Butyricimonas faecalis
+2093857	2591381	species	Dysosmobacter welbionis
+2100764	1903409	genus	Mixta
+2107999	1578	species	Lactobacillus paragasseri
+2108523	2172004	species	Lawsonibacter asaccharolyticus
+2109690	186928	species	Lachnospiraceae bacterium Choco86
+2109691	186928	species	Lachnospiraceae bacterium GAM79
+2126548	1570339	genus	Miniphocaeibacter
+2136147	816	species	Bacteroides sedimenti
+2144175	906	species	Megasphaera stantonii
+2161821	39948	species	Dialister massiliensis
+2163168	186803	genus	Kineothrix
+2172004	216572	genus	Lawsonibacter
+2219225	286	species	Pseudomonas asiatica
+2259133	2494213	species	Mesosutterella multiformis
+2283794	28890	clade	Methanomada group
+2283796	3366610	phylum	Thermoplasmatota
+2290935	375288	species	Parabacteroides acidifaciens
+2304691	216572	genus	Thermoclostridium
+2316020	186803	genus	Mediterraneibacter
+2321111	2808963	genus	Aliarcobacter
+2364787	239759	species	Alistipes megaguti
+2485784	1647	species	Erysipelothrix piscisicarius
+2485925	473772	species	Oscillospiraceae bacterium
+2487118	2679910	species	Intestinibaculum porci
+2488810	1508657	species	Ruminiclostridium herbifermentans
+2489010	570	species	Klebsiella africana
+2490633	1301	species	Streptococcus periodonticum
+2490855	1164882	species	Lachnoanaerobaculum gingivalis
+2494213	995019	genus	Mesosutterella
+2494234	40544	species	Sutterella megalosphaeroides
+2500132	2608935	species	Enterobacter sp. N18-03635
+2508867	838	species	Prevotella brunnea
+2508948	990719	genus	Candidatus Borkfalkia
+2517203	1235850	family	Methanomethylophilaceae
+2518605	2974251	species	Segatella hominis
+2529408	2049	genus	Schaalia
+2559927	1350	species	Enterococcus songbeiensis
+2561898	194	species	Candidatus Campylobacter infans
+2562524	1678	species	Bifidobacterium vespertilionis
+2569097	186803	genus	Anaerobutyricum
+2582419	39948	species	Dialister hominis
+2583452	2749267	species	Amedibacterium intestinale
+2584944	40544	species	Sutterella faecalis
+2585118	239759	species	Alistipes communis
+2585119	239759	species	Alistipes dispar
+2587529	570	species	Klebsiella pasteurii
+2591381	216572	genus	Dysosmobacter
+2594789	186928	species	Lachnospiraceae bacterium KGMB03038
+2606635	2815781	species	Waltera intestinalis
+2608867	561	species	Escherichia ruysiae
+2608887	1301	no rank	unclassified Streptococcus
+2608897	1678	no rank	unclassified Bifidobacterium
+2608915	239934	no rank	unclassified Akkermansia
+2608920	1263	no rank	unclassified Ruminococcus
+2608932	239759	no rank	unclassified Alistipes
+2608935	547	no rank	unclassified Enterobacter
+2610894	1918454	no rank	unclassified Flintibacter
+2610895	2610894	species	Flintibacter sp. KGMB00164
+2613923	1649459	no rank	unclassified Hungatella
+2614128	1485	no rank	unclassified Clostridium
+2620324	2048137	no rank	unclassified Agathobaculum
+2623473	174708	no rank	unclassified Allobaculum
+2624378	1716	no rank	unclassified Corynebacterium
+2624479	1730	no rank	unclassified Eubacterium (in: firmicutes)
+2625913	133	no rank	unclassified Methylocystis
+2635829	1870884	no rank	unclassified Clostridioides
+2637548	102106	no rank	unclassified Collinsella
+2638727	157	no rank	unclassified Treponema
+2638778	1504576	no rank	unclassified Pseudocitrobacter
+2641626	244127	no rank	unclassified Anaerotruncus
+2643091	698776	no rank	unclassified Cellulosilyticum
+2644389	544	no rank	unclassified Citrobacter
+2644575	2591381	no rank	unclassified Dysosmobacter
+2646097	816	no rank	unclassified Bacteroides
+2646395	216851	no rank	unclassified Faecalibacterium
+2647395	2569097	no rank	unclassified Anaerobutyricum
+2648079	572511	no rank	unclassified Blautia
+2648384	848	no rank	unclassified Fusobacterium
+2648737	84111	no rank	unclassified Eggerthella
+2649046	990721	no rank	unclassified Christensenella
+2649579	57493	no rank	unclassified Kocuria
+2650157	816	species	Bacteroides zhangwenhongii
+2650158	816	species	Bacteroides luhongzhouii
+2652274	1432051	species	Eisenbergiella porci
+2652276	1573535	species	Holdemanella porci
+2653932	544	species	Citrobacter telavivensis
+2662455	1849822	species	Paraclostridium dentum
+2663009	848	species	Fusobacterium pseudoperiodonticum
+2666138	2834348	species	Caproicibacterium lactatifermentans
+2666183	286	species	Pseudomonas juntendi
+2678885	2810280	genus	Faecalibacillus
+2679910	128827	genus	Intestinibaculum
+2682455	29465	species	Veillonella orientalis
+2682456	29465	species	Veillonella nakazawae
+2682776	2981344	species	Xiamenia xianingshaonis
+2683202	128827	genus	Massilicoli
+2685834	375288	species	Parabacteroides chongii
+2686067	848	species	Fusobacterium watanabei
+2690837	84111	species	Eggerthella guodeyinii
+2696063	1843210	species	Anaerocolumna sedimenticola
+2703794	613	species	Serratia nevei
+2704656	118747	no rank	unclassified Bulleidia
+2707299	447020	species	Adlercreutzia hattorii
+2714353	2892396	species	Vescimonas fastidiosa
+2714355	2892396	species	Vescimonas coprocola
+2714358	2892397	species	Pusillibacter faecalis
+2715212	816	species	Bacteroides faecium
+2719231	186803	genus	Lacrimispora
+2719313	186803	genus	Enterocloster
+2742598	33958	genus	Limosilactobacillus
+2742601	2742598	species	Limosilactobacillus portuensis
+2743582	186804	genus	Peptacetobacter
+2744227	2648384	species	Fusobacterium sp. SB021
+2749049	2701	species	Gardnerella bivia
+2749050	2701	species	Gardnerella washingtoni
+2749071	2701	species	Gardnerella coleohominis
+2749078	2701	species	Gardnerella nova
+2749267	128827	genus	Amedibacterium
+2749846	128827	genus	Amedibacillus
+2750967	1678	species	Bifidobacterium polysaccharolyticum
+2759736	33958	genus	Lacticaseibacillus
+2763014	2048137	species	Agathobaculum hominis
+2763022	2646097	species	Bacteroides sp. M10
+2763023	816	species	Bacteroides hominis
+2763025	816	species	Bacteroides parvus
+2763026	572511	species	Blautia celeris
+2763027	572511	species	Blautia difficilis
+2763028	572511	species	Blautia intestinalis
+2763042	2591381	species	Dysosmobacter segnis
+2763056	459786	species	Oscillibacter hominis
+2763062	841	species	Roseburia rectibacter
+2763065	1263	species	Ruminococcus hominis
+2763066	1263	species	Ruminococcus intestinalis
+2763068	2608887	species	Streptococcus sp. NSJ-72
+2763654	2944144	species	Luoshenia tenuis
+2763667	2944198	species	Wansuia hejianensis
+2763669	2944195	species	Qiania dongpingensis
+2764325	3681505	species	Hoskinsella hominis
+2764326	848	species	Fusobacterium hominis
+2764330	29465	species	Veillonella hominis
+2766537	2834348	species	Caproicibacterium amylolyticum
+2767327	1643824	genus	Fannyhessea
+2767353	1643824	genus	Lancefieldella
+2767842	33958	genus	Lactiplantibacillus
+2767885	33958	genus	Latilactobacillus
+2767886	33958	genus	Levilactobacillus
+2767887	33958	genus	Ligilactobacillus
+2769485	543311	species	Parvimonas parva
+2779352	1017280	species	Pseudoflavonifractor gallinarum
+2779518	572511	species	Blautia liquoris
+2779519	2847307	species	Thermophilibacter immobilis
+2780922	2842531	species	Solibaculum mannosilyticum
+2785025	3024823	species	Anaeromicropila herbilytica
+2789326	473772	species	Chloromethanibacter formatiformans
+2792977	2701	species	Gardnerella piotii
+2792978	2701	species	Gardnerella leopoldii
+2792979	2701	species	Gardnerella swidsinskii
+2801997	838	species	Prevotella herbatica
+2808963	213849	family	Arcobacteraceae
+2810280	526525	family	Coprobacillaceae
+2810281	526525	family	Turicibacteraceae
+2815577	274470	species	Alkalibacter rhizosphaerae
+2815781	186803	genus	Waltera
+2818505	3379134	phylum	Myxococcota
+2826938	118882	no rank	Brucella/Ochrobactrum group
+2830668	1951448	species	Atopobiaceae bacterium P1
+2834112	816	species	Bacteroides propionicigenes
+2834348	216572	genus	Caproicibacterium
+2834459	174708	species	Allobaculum mucilyticum
+2837504	186817	genus	Heyndrickxia
+2837507	186817	genus	Robertmurraya
+2838508	2508948	species	Candidatus Borkfalkia faecavium
+2838581	216851	species	Candidatus Faecalibacterium intestinigallinarum
+2838610	204475	species	Candidatus Gemmiger excrementipullorum
+2838693	1935200	species	Candidatus Merdibacter merdigallinarum
+2840482	84107	no rank	Coriobacteriaceae incertae sedis
+2840483	1643826	no rank	Eggerthellaceae incertae sedis
+2840484	815	no rank	Bacteroidaceae incertae sedis
+2840487	171550	no rank	Rikenellaceae incertae sedis
+2840519	2840482	genus	Candidatus Limicola
+2840520	2840483	genus	Candidatus Aveggerthella
+2840532	2840484	genus	Candidatus Gallibacteroides
+2840536	2840487	genus	Candidatus Coprenecus
+2840635	552397	genus	Candidatus Scatavimonas
+2840687	2840520	species	Candidatus Aveggerthella excrementigallinarum
+2840736	2840536	species	Candidatus Coprenecus stercorigallinarum
+2840833	2840532	species	Candidatus Gallibacteroides avistercoris
+2840848	2840519	species	Candidatus Limicola stercorigallinarum
+2841509	580596	species	Butyricicoccus intestinisimiae
+2842531	216572	genus	Solibaculum
+2845253	3120456	family	Treponemataceae
+2847307	1643824	genus	Thermophilibacter
+2847312	1643824	genus	Parafannyhessea
+2853432	2623473	species	Allobaculum sp. Allo2
+2877527	572511	species	Blautia parvula
+2881262	33042	species	Coprococcus hominis (ex Arizal et al. 2022)
+2881264	572511	species	Blautia fusiformis
+2881265	216851	species	Faecalibacterium hominis (ex Afrizal et al. 2022)
+2884634	216572	genus	Ructibacterium
+2884635	2884634	no rank	unclassified Ructibacterium
+2885357	3073575	species	Hominenteromicrobium mulieris
+2887326	1236	order	Moraxellales
+2888809	186803	genus	Novisyntrophococcus
+2890314	1647	species	Erysipelothrix enhydrae
+2892396	216572	genus	Vescimonas
+2892397	216572	genus	Pusillibacter
+2893057	186817	genus	Shouchella
+2893095	216572	genus	Ruminococcoides
+2897176	206351	family	Aquaspirillaceae
+2897707	3028852	species	Merdimmobilis hominis
+2911853	2172	species	Methanobrevibacter intestini
+2912950	186803	genus	Konateibacter
+2914924	2701	species	Gardnerella pickettii
+2925782	214904	species	Tepidibacter aestuarii
+2927224	239934	species	Akkermansia massiliensis
+2929157	1647	species	Erysipelothrix amsterdamensis
+2929491	216851	species	Faecalibacterium wellingii
+2931922	2126548	species	Miniphocaeibacter halophilus
+2932181	1159909	species	Bombiscardovia nodaiensis
+2932182	1159909	species	Bombiscardovia apis
+2934315	2997360	species	Anaeropeptidivorans aminofermentans
+2937758	2613923	species	Hungatella sp. SB206
+2941495	186803	genus	Otoolea
+2944144	990719	genus	Luoshenia
+2944194	186803	genus	Jutongia
+2944195	186803	genus	Qiania
+2944198	186803	genus	Wansuia
+2944203	2944194	no rank	unclassified Jutongia
+2944914	3059504	species	Allocoprobacillus halotolerans
+2946555	239934	species	Akkermansia biwaensis
+2946593	846	species	Oxalobacter aliiformigenes
+2951805	375288	species	Parabacteroides absconsus
+2952954	2810280	no rank	unclassified Coprobacillaceae
+2953766	2840635	no rank	unclassified Candidatus Scatavimonas
+2963283	40323	species	Stenotrophomonas muris
+2963365	191303	species	Turicibacter faecis
+2966552	3048127	species	Thermocaproicibacter melissae
+2974251	171552	genus	Segatella
+2974257	171552	genus	Hoylesella
+2981344	1643826	genus	Xiamenia
+2981628	1570339	genus	Aedoeadaptatus
+2981629	186803	genus	Alitiscatomonas
+2981634	216572	genus	Hominimerdicola
+2981724	2981629	species	Alitiscatomonas aceti
+2981778	2048137	species	Agathobaculum ammoniilyticum
+2981779	207244	species	Anaerostipes amylophilus
+2981786	33042	species	Coprococcus aceti
+2981788	189330	species	Dorea ammoniilytica
+2981789	189330	species	Dorea amylophila
+2994035	1769710	species	Sellimonas catena
+2997360	186803	genus	Anaeropeptidivorans
+3014267	2048137	species	Agathobaculum massiliense
+3016343	162289	species	Peptoniphilus equinus
+3018741	3085636	family	Cellulosilyticaceae
+3024823	186803	genus	Anaeromicropila
+3025073	1643826	genus	Hugonella
+3025755	2810280	genus	Thomasclavelia
+3028070	3076670	species	Claveliimonas bilis
+3028852	216572	genus	Merdimmobilis
+3029272	3079925	species	Amygdalobacter indicium
+3029274	3079925	species	Amygdalobacter nucleatus
+3030016	2834348	species	Caproicibacterium argilliputei
+3030638	216851	species	Faecalibacterium taiwanense
+3031449	200940	class	Desulfovibrionia
+3031852	29547	class	Epsilonproteobacteria
+3034326	503183	species	Opitutia bacterium KCR 482
+3036126	214904	species	Tepidibacter hydrothermalis
+3036303	162289	species	Peptoniphilus genitalis
+3040764	2608915	species	Akkermansia sp. N21116
+3046670	283	species	Comamonas resistens
+3048127	216572	genus	Thermocaproicibacter
+3055805	2643091	species	Cellulosilyticum sp. ST5
+3058402	1505652	species	Terrisporobacter vanillatitrophus
+3059035	1678	species	Bifidobacterium fermentum
+3059038	1678	species	Bifidobacterium aquikefiricola
+3059504	128827	genus	Allocoprobacillus
+3064258	207769	species	Eubacteriaceae bacterium ES3
+3064259	207769	species	Eubacteriaceae bacterium ES2
+3070655	473772	species	Oscillospiraceae bacterium MB24-C1
+3073575	216572	genus	Hominenteromicrobium
+3076670	186803	genus	Claveliimonas
+3079302	2620324	species	Agathobaculum sp. NTUH-O15-33
+3079882	473772	species	Oscillospiraceae bacterium NTUH-002-81
+3079925	216572	genus	Amygdalobacter
+3082720	186801	order	Peptostreptococcales
+3082768	186801	order	Christensenellales
+3085636	186801	order	Lachnospirales
+3085642	186802	family	Butyricicoccaceae
+3085656	186801	order	Monoglobales
+3085657	3085656	family	Monoglobaceae
+3093915	2952954	species	Coprobacillaceae bacterium CR2/5/TPMF4
+3096000	816	species	Bacteroides mucinivorans
+3108502	473772	species	Oscillospiraceae bacterium MB08-C2-2
+3111456	2719231	species	Lacrimispora sinapis
+3114294	186928	species	Lachnospiraceae bacterium JLR.KK008
+3114295	186928	species	Lachnospiraceae bacterium JLR.KK009
+3115615	165779	species	Anaerococcus martiniensis
+3115617	165779	species	Anaerococcus cruorum
+3115646	32	species	Myxococcus faecalis
+3115648	3434272	species	Pseudomyxococcus flavus
+3117552	816	species	Bacteroides maternus
+3118105	3421489	species	Microaceticoccus formicicus
+3120456	203692	order	Treponematales
+3123317	2163168	species	Kineothrix sedimenti
+3132705	2637548	species	Collinsella sp. i05-0019-G5
+3132707	2608932	species	Alistipes sp. i18-0019-D1
+3133152	572511	species	Blautia intestinihominis
+3133161	2893095	species	Ruminococcoides intestinihominis
+3133177	1678	species	Bifidobacterium hominis
+3133180	547	species	Enterobacter intestinihominis
+3133363	1411023	species	Peptostreptococcaceae bacterium AGR-M142
+3136600	2316020	species	Mediterraneibacter flintii
+3136601	3393728	species	Owariibacterium komagatae
+3141186	348841	species	Clostridia bacterium i40-0019-1A8
+3144345	31979	genus	Pilosibacter
+3151711	171552	genus	Ihuprevotella
+3151850	2719231	species	Lacrimispora cavernae
+3231176	2647395	species	Anaerobutyricum sp. 25CCBH10
+3236652	135621	genus	Aquipseudomonas
+3241172	2704656	species	Bulleidia sp. 10714-15
+3342669	186803	genus	Eshraghiella
+3342829	586	species	Providencia zhejiangensis
+3344550	629	species	Yersinia fenwicki
+3366610	2157	kingdom	Methanobacteriati
+3375704	2719231	species	Lacrimispora sanguinis
+3378803	3144345	species	Pilosibacter rotomagensis
+3379127	207769	species	Eubacteriaceae bacterium T19-St04
+3379134	2	kingdom	Pseudomonadati
+3381350	3570270	species	Acidaminobacterium chupaoyuni
+3383031	2701	species	Gardnerella bretellae
+3384189	2	kingdom	Fusobacteriati
+3387694	543311	species	Parvimonas oralis
+3388845	543311	species	Parvimonas pharyngis
+3390273	570	species group	Klebsiella pneumoniae complex
+3393728	216572	genus	Owariibacterium
+3397567	186803	genus	Candidatus Lachnocurva
+3415987	375288	species	Parabacteroides vesiculifaciens
+3417040	3472368	species	Umbribacter vaginalis
+3421489	1570339	genus	Microaceticoccus
+3434272	31	genus	Pseudomyxococcus
+3438650	2614128	species	Clostridium sp. ETTB3
+3445352	2884635	species	Ructibacterium sp. SJQ-7
+3445972	2944203	species	Jutongia sp. SJQ-6
+3452854	2635829	species	Clostridioides sp. LIBA-6622
+3452856	2635829	species	Clostridioides sp. LIBA-7602
+3452857	2635829	species	Clostridioides sp. LIBA-7678
+3453848	848	species	Fusobacterium paranimalis
+3465159	2644575	species	Dysosmobacter sp. Phy
+3470774	2625913	species	Methylocystis sp. S23
+3472368	1643826	genus	Umbribacter
+3475676	848	species	Fusobacterium abscessus
+3569723	186803	genus	Allocoprococcus
+3570270	216572	genus	Acidaminobacterium
+3570277	186803	genus	Pseudocoprococcus
+3681505	128827	genus	Hoskinsella
+3691983	1485	species group	Clostridium botulinum group
+3695529	2624479	species	Eubacterium sp. HA8384
+3695676	2646395	species	Faecalibacterium sp. ZS-3-230
+3695677	2648079	species	Blautia sp. ZS-4-41
+3698139	2701	species	Gardnerella media
+3698142	2701	species	Gardnerella aggregata
+3698456	2638778	species	Pseudocitrobacter sp. CD920760
+3739288	473772	species	Oscillospiraceae bacterium TGP133_85FAA9_AN
+3780032	1647988	genus	Neoakkermansia
+3849976	544447	species	Erysipelotrichaceae bacterium Mayuri
+3896887	2953766	species	Scatavimonas sp. DOY_22
+3902782	2608897	species	Bifidobacterium sp. LIN46

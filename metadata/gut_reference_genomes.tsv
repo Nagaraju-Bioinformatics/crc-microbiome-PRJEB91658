@@ -1,0 +1,1000 @@
+accession	species	sp_name	genus	family	base_count	strain	host	isolation_source	gut	description
+CP173187	52690	Acetobacterium carbinolicum	33951	186806	4148202	DSM 16427		anoxic black sediment from the brackish	False	Acetobacterium carbinolicum strain DSM 16427 chromosome, complete genome.
+CP174122	52692	Acetobacterium malicum	33951	186806	4140558	DSM 11527		sewage digester sludge	False	Acetobacterium malicum subsp. dehalogenans DSM 11527 chromosome, complete genome.
+CP087994	52694	Acetobacterium wieringae	33951	186806	4082090	Y		river sediment	False	Acetobacterium wieringae strain Y chromosome, complete genome.
+CP002987	33952	Acetobacterium woodii	33951	186806	4044777	DSM 1030			False	Acetobacterium woodii DSM 1030, complete genome.
+CP132598	1287736	Achromobacter aegrifaciens	222	506	6905297	L3024	Homo sapiens	stool	True	Achromobacter aegrifaciens strain L3024 chromosome, complete genome.
+CP176394	3381350	Acidaminobacterium chupaoyuni	3570270	216572	2416442	LBM23126		Pit clay	False	Acidaminobacterium chupaoyuni strain LBM23126 chromosome, complete genome.
+CP001859	905	Acidaminococcus fermentans	904	909930	2329769	DSM 20731			False	Acidaminococcus fermentans DSM 20731, complete genome.
+AP031434	187327	Acidaminococcus intestini	904	909930	2204130	i35-0019-2B8	Homo sapiens	feces	True	Acidaminococcus intestini i35-0019-2B8 DNA, complete genome.
+LR698962	187327	Acidaminococcus intestini	904	909930	2287856			human gut	True	Acidaminococcus intestini isolate MGYG-HGUT-01440 genome assembly, chromosome: 1
+LT608315	1852375	Acidaminococcus massiliensis	904	909930	2625322	Marseille-P2828			False	Acidaminococcus sp. Marseille-P2828 genome assembly, scaffold: scaffold00004
+CP181264	1871002	Acidaminococcus timonensis	904	909930	2286639			anaerobic bioreactor effluent	False	MAG: Acidaminococcus timonensis isolate UW_FK_ACID1_1 chromosome.
+CM126419	470	Acinetobacter baumannii	469	468	3938625	ABO22-H058	Homo sapiens	patient, rectal	True	Acinetobacter baumannii strain ABO22-H058 chromosome, complete sequence, whole genome shotgun sequence.
+CP102099	280145	Acinetobacter colistiniresistens	469	468	3865171	C-214	Homo sapiens	Faecal	True	Acinetobacter colistiniresistens strain C-214 chromosome, complete genome.
+CP173796	40215	Acinetobacter junii	469	468	2825382	EC_01	Homo sapiens	stool	True	Acinetobacter junii strain EC_01 chromosome.
+CP167783	40216	Acinetobacter radioresistens	469	468	3213795	E3263934	Homo sapiens	rectal swab	True	Acinetobacter radioresistens strain E3263934 chromosome, complete genome.
+CM173521	487316	Acinetobacter soli	469	468	3350567	A568	Homo sapiens	stool	True	Acinetobacter soli strain A568 chromosome, complete sequence, whole genome shotgun sequence.
+CP167777	108980	Acinetobacter ursingii	469	468	3501976	E5131942	Homo sapiens	rectal swab	True	Acinetobacter ursingii strain E5131942 chromosome, complete genome.
+AP024524	70346	Acinetobacter variabilis	469	468	3198423	RYU24	Homo sapiens	human fecal	True	Acinetobacter variabilis RYU24 DNA, complete genome.
+KE159646	671266	Adlercreutzia caecimuris	447020	1643826	2945518	B7			False	Enterorhabdus caecimuris B7 genomic scaffold acPFx-supercont1.1, whole genome shotgun sequence.
+AP024470	446660	Adlercreutzia equolifaciens	447020	1643826	2929991	JCM 14811			False	Adlercreutzia equolifaciens subsp. celatus JCM 14811 DNA, complete genome.
+AP022829	2707299	Adlercreutzia hattorii	447020	1643826	2908404	8CFCBH1	Homo sapiens	feces	True	Adlercreutzia hattorii 8CFCBH1 DNA, complete genome.
+LR134523	54006	Aedoeadaptatus ivorii	2981628	1570339	1587771	NCTC13079		Abdominal skin swab	False	Peptoniphilus ivorii strain NCTC13079 genome assembly, chromosome: 1
+HE978636	1464554	Aeromicrobium massiliense	2040	85015	1392592		Homo sapiens	host stool sample	True	Aeromicrobium sp. JC14 genomic scaffold, scaffold00001
+CP024198	648	Aeromonas caviae	642	84642	4551368	8LM	Homo sapiens	stool	True	Aeromonas caviae strain 8LM chromosome, complete genome.
+CP016380	644	Aeromonas hydrophila	642	84642	4906118	AHNIH1	Homo sapiens	Perirectal swab	True	Aeromonas hydrophila strain AHNIH1, complete genome.
+CP149571	650	Aeromonas jandaei	642	84642	4551172	DSM 7311		human stool of patient with diarrhea	True	Aeromonas jandaei strain DSM 7311 chromosome, complete genome.
+CP080630	654	Aeromonas veronii	642	84642	4526256	A29V	Homo sapiens	feces	True	Aeromonas veronii strain A29V chromosome, complete genome.
+AP031452	39491	Agathobacter rectalis	1766253	186803	3214923	k41-0107-C12	Homo sapiens	feces	True	Agathobacter rectalis k41-0107-C12 DNA, complete genome.
+CM145763	39491	Agathobacter rectalis	1766253	186803	3481833	ER-NCU-01	Homo sapiens	human feces	True	Agathobacter rectalis strain ER-NCU-01 chromosome, complete sequence, whole genome shotgun sequence.
+CP143947	39491	Agathobacter rectalis	1766253	186803	3760587	DFI.5.28	Homo sapiens	fecal sample	True	Agathobacter rectalis strain DFI.5.28 chromosome, complete genome.
+OZ543108	2981778	Agathobaculum ammoniilyticum	2048137	3085642	2796388	CNGBjF3MHA04001			False	Agathobaculum ammoniilyticum strain CNGBjF3MHA04001 genome assembly, chromosome: 1
+OZ544738	1628085	Agathobaculum butyriciproducens	2048137	3085642	2882061	RSZYD15090786_A_contig_1_np1			False	Agathobaculum butyriciproducens strain RSZYD15090786_A_contig_1_np1 genome assembly, chromosome: 1
+CM194740	39484	Agathobaculum desmolans	2048137	3085642	2753494	ATCC 43058	Homo sapiens	Feces [ENVO:00002003]	True	Agathobaculum desmolans ATCC 43058 chromosome, complete sequence, whole genome shotgun sequence.
+OZ544727	2763014	Agathobaculum hominis	2048137	3085642	2805026	RSZYD15090766_A			False	Agathobaculum hominis strain RSZYD15090766_A genome assembly, chromosome: 1
+AP031451	3014267	Agathobaculum massiliense	2048137	3085642	3206925	k40-0107-F7	Homo sapiens	feces	True	Agathobaculum massiliense k40-0107-F7 DNA, complete genome.
+CP136187	3079302	Agathobaculum sp. NTUH-O15-33	2048137	3085642	4005854	NTUH-O15-33	Homo sapiens	stool sample	True	Agathobaculum sp. NTUH-O15-33 chromosome, complete genome.
+AP025943	2946555	Akkermansia biwaensis	239934	1647988	3175525	WON2089	Homo sapiens	human feces	True	Akkermansia sp. WON2089 DNA, complete genome.
+CM145175	2927224	Akkermansia massiliensis	239934	1647988	3094715	CYAKK004	Homo sapiens	feces	True	Akkermansia massiliensis strain CYAKK004 chromosome, complete sequence, whole genome shotgun sequence.
+CP156916	2927224	Akkermansia massiliensis	239934	1647988	3158282	Akk273		human feces	True	Akkermansia massiliensis strain Akk273 chromosome, complete genome.
+CP025823	239935	Akkermansia muciniphila	239934	1647988	2799431	EB-AMDK-7	Homo sapiens	Korean adult feces	True	Akkermansia muciniphila strain EB-AMDK-7 chromosome, complete genome.
+CP025829	239935	Akkermansia muciniphila	239934	1647988	2764188	EB-AMDK-14	Homo sapiens	Korean adult feces	True	Akkermansia muciniphila strain EB-AMDK-14 chromosome, complete genome.
+CP186328	239935	Akkermansia muciniphila	239934	1647988	2664101	Ausa024	Homo sapiens	human stool	True	Akkermansia muciniphila strain Ausa024 chromosome, complete genome.
+LR699001	239935	Akkermansia muciniphila	239934	1647988	2762447			human gut	True	Akkermansia muciniphila isolate MGYG-HGUT-02454 genome assembly, chromosome: 1
+CP139035	3040764	Akkermansia sp. N21116	239934	1647988	3497179	N21116	Homo sapiens	feces	True	Akkermansia sp. N21116 chromosome, complete genome.
+CP040507	28197	Aliarcobacter butzleri	2321111	2808963	2297844	JV22	Homo sapiens	gastrointestinal tract	True	Arcobacter butzleri JV22 chromosome, complete genome.
+CP146528	28198	Aliarcobacter cryaerophilus	2321111	2808963	2365680	Kiel 2759		human feces	True	Arcobacter cryaerophilus gv. pseudocryaerophilus strain Kiel 2759 chromosome, complete genome.
+CM207254	1912878	Aliarcobacter hispanicus	2321111	2808963	2178639	R-75363	Homo sapiens	stool	True	Aliarcobacter hispanicus strain R-75363 chromosome, complete sequence, whole genome shotgun sequence.
+AP019735	2585118	Alistipes communis	239759	171550	3301347	5CBH24	Homo sapiens	feces	True	Alistipes communis 5CBH24 DNA, complete genome.
+AP019739	2585118	Alistipes communis	239759	171550	3302129	6CPBBH3	Homo sapiens	feces	True	Alistipes communis 6CPBBH3 DNA, complete genome.
+CP172254	2585118	Alistipes communis	239759	171550	3334777	CIP112231	Homo sapiens	feces	True	Alistipes communis strain CIP112231 chromosome, complete genome.
+AP019736	2585119	Alistipes dispar	239759	171550	2962376	5CPEGH6	Homo sapiens	feces	True	Alistipes dispar 5CPEGH6 DNA, complete genome.
+AP025581	214856	Alistipes finegoldii	239759	171550	4117255	CE91-St15			False	Alistipes finegoldii CE91-St15 DNA, complete genome.
+CP102294	1470347	Alistipes ihumii	239759	171550	2780015	AP11	Homo sapiens		False	Alistipes ihumii AP11 chromosome, complete genome.
+AP023049	626932	Alistipes indistinctus	239759	171550	3012737	2BBH45	Homo sapiens	feces of healthy Japanese	True	Alistipes indistinctus 2BBH45 DNA, complete genome.
+LR027382	2364787	Alistipes megaguti	239759	171550	3270862	Marseille-P5997		stool	False	Alistipes sp. Marseille-P5997 genome assembly, chromosome: contig00001
+AP019734	328813	Alistipes onderdonkii	239759	171550	3507492	3BBH6	Homo sapiens	feces	True	Alistipes onderdonkii subsp. vulgaris 3BBH6 DNA, complete genome.
+AP019737	328813	Alistipes onderdonkii	239759	171550	3312673	5CPYCFAH4	Homo sapiens	feces	True	Alistipes onderdonkii subsp. vulgaris 5CPYCFAH4 DNA, complete genome.
+AP019738	328813	Alistipes onderdonkii	239759	171550	3312682	5NYCFAH2	Homo sapiens	feces	True	Alistipes onderdonkii subsp. vulgaris 5NYCFAH2 DNA, complete genome.
+AP031440	328813	Alistipes onderdonkii	239759	171550	3534599	k06-0079-A12-2	Homo sapiens	feces	True	Alistipes onderdonkii k06-0079-A12-2 DNA, complete genome.
+LT559262	1816676	Alistipes provencensis	239759	171550	3788833	Marseille-P2431			False	Alistipes sp. Marseille-P2431 strain Marseille-P2431T genome assembly, scaffold: scaffold00005
+AP031423	28117	Alistipes putredinis	239759	171550	3051199	i15-0019-B4	Homo sapiens	feces	True	Alistipes putredinis i15-0019-B4 DNA, complete genome.
+CP176634	28117	Alistipes putredinis	239759	171550	2576134	SFAD35	Homo sapiens	stool	True	Alistipes putredinis strain SFAD35 chromosome, complete genome.
+HE978647	1288121	Alistipes senegalensis	239759	171550	2238564		Homo sapiens	host stool sample	True	Alistipes sp. JC50 genomic scaffold, scaffold00001
+AP031448	328814	Alistipes shahii	239759	171550	3661056	k32-0107-C7	Homo sapiens	feces	True	Alistipes shahii k32-0107-C7 DNA, complete genome.
+CP173706	328814	Alistipes shahii	239759	171550	3747417	CIP112230	Homo sapiens	feces	True	Alistipes shahii strain CIP112230 chromosome, complete genome.
+AP031424	3132707	Alistipes sp. i18-0019-D1	239759	171550	3900426	i18-0019-D1	Homo sapiens	feces	True	Alistipes sp. i18-0019-D1 DNA, complete genome.
+OZ542975	2981724	Alitiscatomonas aceti	2981629	186803	3424361	AM119-105-WCA-bold			False	Alitiscatomonas aceti strain AM119-105-WCA-bold genome assembly, chromosome: 1
+CP071444	2815577	Alkalibacter rhizosphaerae	274470	186806	2449552	ES005		Tidal flat sediment	False	Alkalibacter sp. ES005 chromosome, complete genome.
+CP078089	2834459	Allobaculum mucilyticum	174708	128827	3144153	128		human fecal sample	True	Allobaculum mucilyticum strain 128 chromosome, complete genome.
+CP078088	2853432	Allobaculum sp. Allo2	174708	128827	2728410	Allo2		human fecal sample	True	Allobaculum sp. Allo2 chromosome, complete genome.
+OZ562962	174709	Allobaculum stercoricanis	174708	128827	2087146			Faeces	False	Allobaculum stercoricanis isolate SHD1_1876 genome assembly, chromosome: 1
+CP101620	2944914	Allocoprobacillus halotolerans	3059504	128827	2931225	LH1062	Homo sapiens	feces	True	Erysipelotrichaceae bacterium LH1062 chromosome.
+CP143955	410072	Allocoprococcus comes	3569723	186803	3363070	DFI.3.84	Homo sapiens	fecal sample	True	Coprococcus comes strain DFI.3.84 chromosome, complete genome.
+OZ562840	1650663	Allofournierella massiliensis	1940255	216572	3051342			Faeces	False	Allofournierella massiliensis isolate SHD1_0621 genome assembly, chromosome: 1
+GG700642	76122	Alloprevotella tannerae	1283313	171552	1429330	ATCC 51259			False	Prevotella tannerae ATCC 51259 genomic scaffold Scfld0, whole genome shotgun sequence.
+OZ562712	31971	Amedibacillus dolichus	2749846	128827	2133638			Faeces	False	Amedibacillus dolichus isolate SHD1_1194 genome assembly, chromosome: 1
+AP019711	2583452	Amedibacterium intestinale	2749267	128827	2488096	9CBEGH2	Homo sapiens	human feces	True	Amedibacterium intestinale DNA, complete genome.
+CP118866	3029272	Amygdalobacter indicium	3079925	216572	1553585	UPII 610-J	Homo sapiens	endometrium	False	Oscillospiraceae bacterium UPII 610-J chromosome, complete sequence.
+CP118869	3029274	Amygdalobacter nucleatus	3079925	216572	1524258	ACE 1-034E1-9	Homo sapiens	endometrium	False	Oscillospiraceae bacterium ACE 1-034E1-9 chromosome, complete genome.
+CP143936	39488	Anaerobutyricum hallii	2569097	186803	3664709	DFI.9.38	Homo sapiens	fecal sample	True	Anaerobutyricum hallii strain DFI.9.38 chromosome, complete genome.
+CP182330	105843	Anaerobutyricum soehngenii	2569097	186803	3515669	CH-106		L2-7 derivative	False	Anaerobutyricum soehngenii strain CH-106 chromosome, complete genome.
+AP038331	3231176	Anaerobutyricum sp. 25CCBH10	2569097	186803	3902278	25CCBH10	Homo sapiens	feces	True	Anaerobutyricum sp. 25CCBH10 DNA, complete genome.
+CP170995	3115617	Anaerococcus cruorum	165779	1570339	1641602	WGS1596	Homo sapiens		False	Anaerococcus cruorum strain WGS1596 chromosome, complete genome.
+CP171106	3115615	Anaerococcus martiniensis	165779	1570339	1597404	WGS1579	Homo sapiens		False	Anaerococcus martiniensis strain WGS1579 chromosome, complete genome.
+LT635772	1870984	Anaerococcus mediterraneensis	165779	1570339	2080215	Marseille-P2765			False	Anaerococcus sp. Marseille-P2765 strain Marseille-P2765T genome assembly, chromosome: contig00001
+AP031484	1755241	Anaerococcus nagyae	165779	1570339	1891834	NBRC 113824	Homo sapiens	skin epidermis	False	Anaerococcus nagyae NBRC 113824 DNA, complete genome: sequence1.
+CP067016	1287640	Anaerococcus obesiensis	165779	1570339	1893092	FDAARGOS_989			False	Anaerococcus obesiensis strain FDAARGOS_989 chromosome, complete genome.
+CP190930	54007	Anaerococcus octavius	165779	1570339	1855969	LaCa_57	Homo sapiens		False	Anaerococcus octavius strain LaCa_57 chromosome, complete genome.
+CP001708	33034	Anaerococcus prevotii	165779	1570339	1883067	DSM 20548			False	Anaerococcus prevotii DSM 20548, complete genome.
+LN913016	1720199	Anaerococcus rubeinfantis	165779	1570339	1764657				False	Anaerococcus sp. MT16 isolate Anaerococcus rubiinfantis genome assembly, scaffold: scaffold00003
+HE578907	1288120	Anaerococcus senegalensis	165779	1570339	1367741	type strain: JC17	Homo sapiens	host stool sample	True	Anaerococcus sp. JC48 genomic scaffold, scaffold00001
+LT635782	1745712	Anaerococcus urinomassiliensis	165779	1570339	1988991	Marseille-P2143			False	Anaerococcus sp. FC4 strain Marseille-P2143T genome assembly, scaffold: scaffold00010
+CP066014	33037	Anaerococcus vaginalis	165779	1570339	1893964	FDAARGOS_988			False	Anaerococcus vaginalis strain FDAARGOS_988 chromosome, complete genome.
+LR130844	2042308	Anaerococcus vaginimassiliensis	165779	1570339	1836452	Marseille-P4512		vagina	False	Anaerococcus sp. Marseille-P4512 genome assembly, scaffold: scaffold00001
+AP023367	433286	Anaerocolumna cellulosilytica	1843210	186803	5430627	SN021			False	Anaerocolumna cellulosilytica SN021 DNA, complete genome.
+AP023368	1727145	Anaerocolumna chitinilytica	1843210	186803	5621910	CTTW			False	Anaerocolumna chitinilytica DNA, complete genome.
+CP048000	2696063	Anaerocolumna sedimenticola	1843210	186803	5500435	CBA3638		sediment	False	Anaerocolumna sp. CBA3638 chromosome, complete genome.
+CP176644	214853	Anaerofustis stercorihominis	264995	186806	2297660	SFAD4	Homo sapiens	stool	True	Anaerofustis stercorihominis strain SFAD4 chromosome, complete genome.
+AP024169	2785025	Anaeromicropila herbilytica	3024823	186803	5089009	TB5			False	Lachnospiraceae bacterium TB5 DNA, complete genome.
+OW711693	2934315	Anaeropeptidivorans aminofermentans	2997360	186803	3757330	M3/9			False	Clostridium sp. M3/9 genome assembly, chromosome: 1
+OZ542669	2981779	Anaerostipes amylophilus	207244	186803	2796546	AM114-12B			False	Anaerostipes amylophilus strain AM114-12B genome assembly, chromosome: 1
+CP084016	105841	Anaerostipes caccae	207244	186803	3284789	NBRC 114412	Homo sapiens	human feces	True	Anaerostipes caccae strain NBRC 114412 chromosome, complete genome.
+CP143937	105841	Anaerostipes caccae	207244	186803	3236126	DFI.7.76	Homo sapiens	fecal sample	True	Anaerostipes caccae strain DFI.7.76 chromosome, complete genome.
+CP152073	105841	Anaerostipes caccae	207244	186803	3473175	LAHUC		Human Feces	True	Anaerostipes caccae strain LAHUC chromosome, complete genome.
+CP012098	649756	Anaerostipes hadrus	207244	186803	3172613	BPB5	Homo sapiens	feces	True	Anaerostipes hadrus strain BPB5, complete genome.
+CP132968	649756	Anaerostipes hadrus	207244	186803	2946270	BA1	Homo sapiens	terminal ileum of healthy man	True	Anaerostipes hadrus strain BA1 chromosome, complete genome.
+CP143954	649756	Anaerostipes hadrus	207244	186803	3125496	DFI.4.30	Homo sapiens	fecal sample	True	Anaerostipes hadrus strain DFI.4.30 chromosome, complete genome.
+LR699012	649756	Anaerostipes hadrus	207244	186803	3172613			human gut	True	Anaerostipes hadrus isolate MGYG-HGUT-02528 genome assembly, chromosome: 1
+CP040058	1229621	Anaerostipes rhamnosivorans	207244	186803	3588860	1y2	Homo sapiens	stool	True	Anaerostipes rhamnosivorans strain 1y2 chromosome, complete genome.
+CP094682	169435	Anaerotruncus colihominis	244127	216572	3456568	VE303-02	Homo sapiens	feces	True	Anaerotruncus colihominis strain VE303-02 chromosome, complete genome.
+LT962687	1673720	Anaerotruncus massiliensis (ex Togo et al. 2026)	244127	216572	3029664	AT3			False	Anaerotruncus sp. AT3 genome assembly, scaffold: scaffold00007
+CP091724	1872531	Anaerotruncus sp.	244127	216572	2036782		Homo sapiens	stool	True	MAG: Anaerotruncus sp. isolate nC33_bin.255.fa chromosome.
+LT629945	1871018	Angelakisella massiliensis	1935176	216572	2993682	Marseille-P3217			False	Ruminococcus sp. Marseille-P3217 strain Marseille-P3217T genome assembly, scaffold: scaffold00006
+AP025273	43263	Aquipseudomonas alcaligenes	3236652	135621	4628850	MRCP2	Homo sapiens	Human feces	True	Pseudomonas alcaligenes MRCP2 DNA, complete genome.
+LR698996	1870985	Arabiibacter massiliensis	2005386	1643826	3377915			human gut	True	Arabia massiliensis isolate MGYG-HGUT-02413 genome assembly, chromosome: 1
+CP106856	199136	Arthrobacter koreensis	1663	1268	3482303	DL	Homo sapiens	feces	True	Arthrobacter koreensis strain DL chromosome, complete genome.
+AP024608	2830668	Atopobiaceae bacterium P1		1643824	2028478	P1			False	Atopobiaceae bacterium P1 DNA, complete genome.
+KB822533	1381	Atopobium minutum	1380	1643824	1459495	10063974			False	Atopobium minutum 10063974 genomic scaffold acnkJ-supercont1.1, whole genome shotgun sequence.
+CP091726	1903720	Bacilli bacterium			1458723		Homo sapiens	stool	True	MAG: Bacilli bacterium isolate nC33_bin.244.fa chromosome.
+CP098734	1396	Bacillus cereus	1386	186817	5792530	MV19	Homo sapiens	faecal sample	True	Bacillus cereus strain MV19 chromosome.
+CP021970	1402	Bacillus licheniformis	1386	186817	4208157	CBA7132	Homo sapiens	adult feces	True	Bacillus licheniformis strain CBA7132 chromosome, complete genome.
+CP041979	2026187	Bacillus pacificus	1386	186817	5126903	NCCP 15909	Homo sapiens	stool	True	Bacillus pacificus strain NCCP 15909 chromosome, complete genome.
+CP041981	2026186	Bacillus paranthracis	1386	186817	5208566	NCCP 15910	Homo sapiens	stool	True	Bacillus paranthracis strain NCCP 15910 chromosome, complete genome.
+CP058951	1408	Bacillus pumilus	1386	186817	3854893	UAMX	Homo sapiens	feces	True	Bacillus pumilus strain UAMX chromosome, complete genome.
+CP104962	1423	Bacillus subtilis	1386	186817	4011226	SF106	Homo sapiens	ileum	True	Bacillus subtilis strain SF106 chromosome, complete genome.
+HE610985	1033734	Bacillus timonensis	1386	186817	1623042	MM10403188	Homo sapiens	host stool sample	True	Bacillus timonensis genomic scaffold, scaffold00001
+CP092110	492670	Bacillus velezensis	1386	186817	4292903	LOH112	Homo sapiens	feces from healthy human	True	Bacillus velezensis strain LOH112 chromosome, complete genome.
+CP091725	2030927	Bacteroidales bacterium			2785566		Homo sapiens	stool	True	MAG: Bacteroidales bacterium isolate nC33_bin.253.fa chromosome, complete genome.
+LT707006	1841855	Bacteroides bouchesdurhonensis	816	815	5263911	Marseille-P2653			False	Bacteroides sp. Marseille-P2653 strain Marseille-P2653T genome assembly, scaffold: scaffold00001
+CP072258	47678	Bacteroides caccae	816	815	5485670	CL03T12C61	Homo sapiens	feces	True	Bacteroides caccae CL03T12C61 chromosome, complete genome.
+CP134819	47678	Bacteroides caccae	816	815	5112756	H-1617	Homo sapiens	fecal sample	True	Bacteroides caccae strain H-1617 chromosome.
+CP178209	2025659	Bacteroides celer	816	815	6031385	KFT8	Homo sapiens	feces	True	Bacteroides sp. KFT8 chromosome, complete genome.
+CM170637	246787	Bacteroides cellulosilyticus	816	815	6834633	DSM 14838	Homo sapiens	human feces	True	Bacteroides cellulosilyticus DSM 14838 chromosome, complete sequence, whole genome shotgun sequence.
+CP012801	246787	Bacteroides cellulosilyticus	816	815	7084828	WH2	Homo sapiens	stool sample	True	Bacteroides cellulosilyticus strain WH2, complete genome.
+CP072251	246787	Bacteroides cellulosilyticus	816	815	7170151	CL06T03C01	Homo sapiens	feces	True	Bacteroides cellulosilyticus strain CL06T03C01 chromosome, complete genome.
+CP072227	28111	Bacteroides eggerthii	816	815	5008416	CL11T00C20	Homo sapiens	feces	True	Bacteroides eggerthii strain CL11T00C20 chromosome, complete genome.
+CP083678	674529	Bacteroides faecis	816	815	5913648	WAL8736	Homo sapiens	feces	True	Bacteroides faecis strain WAL8736 chromosome.
+CP050831	2715212	Bacteroides faecium	816	815	6782182	CBA7301	Homo sapiens	feces	True	Bacteroides sp. CBA7301 chromosome, complete genome.
+AP027244	338188	Bacteroides finegoldii	816	815	4921693	JCM 13345	Homo sapiens	human feces	True	Bacteroides finegoldii JCM 13345 DNA, complete genome.
+CP011073	817	Bacteroides fragilis	816	815	5282232	BOB25		human stool sample	True	Bacteroides fragilis strain BOB25, complete genome.
+CP043610	817	Bacteroides fragilis	816	815	5330584	GUT04	Homo sapiens	feces	True	Bacteroides fragilis strain GUT04 chromosome, complete genome.
+CP114371	817	Bacteroides fragilis	816	815	5040211	P207	Homo sapiens	isolated from the inflamed gut of a	True	Bacteroides fragilis strain P207 chromosome, complete genome.
+CP139162	817	Bacteroides fragilis	816	815	5141346	ZY0302	Homo sapiens	Colon cancer tissue	True	Bacteroides fragilis strain ZY0302 chromosome, complete genome.
+OY762556	477666	Bacteroides graminisolvens	816	815	3773938			Ciliate: Heterometopus palaeformis	False	Bacteroides graminisolvens isolate c2c85108-0b76-4fb4-8ed9-98fc9390ecb6 genome assembly, chromosome: 1
+CM173551	2763023	Bacteroides hominis	816	815	5316246	BA00001137	Homo sapiens	Blood (Culture)	False	Bacteroides hominis strain BA00001137 chromosome, complete sequence, whole genome shotgun sequence.
+LT635801	1907658	Bacteroides ilei	816	815	3810995	Marseille-P3208			False	Bacteroides sp. Marseille-P3208T genome assembly, scaffold: scaffold00001
+CP041379	329854	Bacteroides intestinalis	816	815	5785761	APC919/174	Homo sapiens	feces	True	Bacteroides intestinalis strain APC919/174 chromosome, complete genome.
+CP059973	2650158	Bacteroides luhongzhouii	816	815	5760088	HF-5141	Homo sapiens	feces	True	Bacteroides sp. HF-5141 chromosome, complete genome.
+CP143867	3117552	Bacteroides maternus	816	815	6428480	MSB163	Homo sapiens	stool	True	Bacteroides sp. MSB163 chromosome, complete genome.
+LT635783	1841856	Bacteroides mediterraneensis	816	815	4034845	Marseille-P2644			False	Bacteroides sp. Marseille-P2644 strain Marseille-P2644T genome assembly, scaffold: scaffold00001
+CP178179	3096000	Bacteroides mucinivorans	816	815	6053331	CG01	Homo sapiens		False	Bacteroides sp. CG01 chromosome, complete genome.
+HG726020	1347393	Bacteroides neonati	816	815	1480366	MS4			False	Bacteroidaceae bacterium MS4 genomic scaffold, scaffold00002
+CP083676	291645	Bacteroides nordii	816	815	5453739	WAL7935	Homo sapiens	feces	True	Bacteroides nordii strain WAL7935 chromosome.
+JH992940	626931	Bacteroides oleiciplenus	816	815	1947083	YIT 12058			False	Bacteroides oleiciplenus YIT 12058 genomic scaffold supercont1.1, whole genome shotgun sequence.
+CP012938	28116	Bacteroides ovatus	816	815	6472489	ATCC 8483	Homo sapiens	feces	True	Bacteroides ovatus strain ATCC 8483, complete genome.
+CP072244	28116	Bacteroides ovatus	816	815	6651367	CL06T03C20	Homo sapiens	feces	True	Bacteroides ovatus strain CL06T03C20 chromosome, complete genome.
+CP134818	28116	Bacteroides ovatus	816	815	6789892	H-2495	Homo sapiens	fecal sample	True	Bacteroides ovatus strain H-2495 chromosome.
+CP176640	28116	Bacteroides ovatus	816	815	6613696	SFAD18	Homo sapiens	stool	True	Bacteroides ovatus strain SFAD18 chromosome, complete genome.
+CP085132	2763025	Bacteroides parvus	816	815	4248411	KGMB10229	Homo sapiens	healthy Korean feces	True	Bacteroides humanifaecis strain KGMB10229 chromosome, complete genome.
+OZ544017	2834112	Bacteroides propionicigenes	816	815	4074545	OM08-17BH			False	Bacteroides propionicigenes strain OM08-17BH genome assembly, chromosome: 1
+CP200302	310300	Bacteroides pyogenes	816	815	3521845	423	Bos taurus	liver abscess purulent material	False	Bacteroides pyogenes strain 423 chromosome, complete genome.
+AP043732	1133319	Bacteroides reticulotermitis	816	815	5470359	JCM 10512		gut of the subterranean termite	False	Bacteroides reticulotermitis JCM 10512 DNA, complete genome.
+CP072243	291644	Bacteroides salyersiae	816	815	5546719	CL06T03C19	Homo sapiens	feces	True	Bacteroides salyersiae strain CL06T03C19 chromosome, complete genome.
+CP083674	291644	Bacteroides salyersiae	816	815	5482387	WAL9166	Homo sapiens	feces	True	Bacteroides salyersiae strain WAL9166 chromosome.
+CP083675	291644	Bacteroides salyersiae	816	815	5338186	WAL7960	Homo sapiens	feces	True	Bacteroides salyersiae strain WAL7960 chromosome.
+CP133452	291644	Bacteroides salyersiae	816	815	5561372	CSP6	Homo sapiens	healthy human feces	True	Bacteroides salyersiae strain CSP6 chromosome, complete genome.
+AP028055	2136147	Bacteroides sedimenti	816	815	3758787	YN3PY1			False	Bacteroides sedimenti YN3PY1 DNA, complete genome.
+CP060488	2763022	Bacteroides sp. M10	816	815	6746034	M10	Homo sapiens	feces	True	Bacteroides sp. M10 chromosome.
+AP031449	46506	Bacteroides stercoris	816	815	4734765	k33-0107-F9	Homo sapiens	feces	True	Bacteroides stercoris k33-0107-F9 DNA, complete genome.
+CM197125	46506	Bacteroides stercoris	816	815	4177345	CC31F	Homo sapiens	colonic biopsy tissue	True	Bacteroides stercoris strain CC31F chromosome, complete sequence, whole genome shotgun sequence.
+AP022660	818	Bacteroides thetaiotaomicron	816	815	6224560	F9-2	Homo sapiens	feces	True	Bacteroides thetaiotaomicron F9-2 DNA, nearly complete genome.
+CP083679	818	Bacteroides thetaiotaomicron	816	815	6611797	WAL8713	Homo sapiens	feces	True	Bacteroides thetaiotaomicron strain WAL8713 chromosome.
+CP134820	818	Bacteroides thetaiotaomicron	816	815	6037034	H-2622	Homo sapiens	Hadza fecal sample	True	Bacteroides thetaiotaomicron strain H-2622 chromosome.
+CP143941	818	Bacteroides thetaiotaomicron	816	815	6687652	DFI.6.40	Homo sapiens	fecal sample	True	Bacteroides thetaiotaomicron strain DFI.6.40 chromosome, complete genome.
+LT670820	1917883	Bacteroides togonis	816	815	3900443	Marseille-P3166			False	Bacteroides sp. Marseille-P3166 strain Marseille-P3166T genome assembly, scaffold: scaffold00001
+CP054204	820	Bacteroides uniformis	816	815	5068087	JCM13288	Homo sapiens	feces	True	Bacteroides uniformis strain JCM13288 chromosome, complete genome.
+CP072239	820	Bacteroides uniformis	816	815	5364439	CL06T03C05	Homo sapiens	feces	True	Bacteroides uniformis strain CL06T03C05 chromosome, complete genome.
+CP072255	820	Bacteroides uniformis	816	815	4874733	CL03T12C37	Homo sapiens	feces	True	Bacteroides uniformis CL03T12C37 chromosome, complete genome.
+CP176641	820	Bacteroides uniformis	816	815	4282863	SFAD16	Homo sapiens	stool	True	Bacteroides uniformis strain SFAD16 chromosome, complete genome.
+AP031409	371601	Bacteroides xylanisolvens	816	815	5848071	f02	Homo sapiens	feces	True	Bacteroides xylanisolvens f02 DNA, complete genome.
+CP042282	371601	Bacteroides xylanisolvens	816	815	6461058	APCS1/XY	Homo sapiens	feces	True	Bacteroides xylanisolvens strain APCS1/XY chromosome, complete genome.
+CP072212	371601	Bacteroides xylanisolvens	816	815	6670862	CL11T00C41	Homo sapiens	feces	True	Bacteroides xylanisolvens strain CL11T00C41 chromosome, complete genome.
+CP072216	371601	Bacteroides xylanisolvens	816	815	6425332	CL11T00C03	Homo sapiens	feces	True	Bacteroides xylanisolvens strain CL11T00C03 chromosome, complete genome.
+CP059856	2650157	Bacteroides zhangwenhongii	816	815	5244518	HF-5287	Homo sapiens	feces	True	Bacteroides sp. HF-5287 chromosome, complete genome.
+CP182860	2650157	Bacteroides zhangwenhongii	816	815	6093173	10-10	Homo sapiens	feces	True	Bacteroides zhangwenhongii strain 10-10 chromosome, complete genome.
+CP027231	28119	Bacteroides zoogleoformans	816	815	3361794	ATCC 33285	Homo sapiens	curette	False	Bacteroides zoogleoformans strain ATCC 33285 chromosome, complete genome.
+LT574838	1745713	Bariatricus massiliensis	1924081	186803	1762570	AT12			False	Ruminococcus sp. AT12 genome assembly, scaffold: scaffold00011
+CP176624	487174	Barnesiella intestinihominis	397864	2005519	3260079	SFAD78	Homo sapiens	stool	True	Barnesiella intestinihominis strain SFAD78 chromosome, complete genome.
+CP007034	397865	Barnesiella viscericola	397864	2005519	3076856	C46, DSM 18177			False	Barnesiella viscericola DSM 18177, complete genome.
+CP011786	638619	Bifidobacterium actinocoloniiforme	1678	31953	1830060	DSM 22766			False	Bifidobacterium actinocoloniiforme DSM 22766, complete genome.
+AP028457	1680	Bifidobacterium adolescentis	1678	31953	2213206	JCM 19861	Homo sapiens	feces	True	Bifidobacterium adolescentis JCM 19861 DNA, complete genome.
+CP024959	1680	Bifidobacterium adolescentis	1678	31953	2202982	P2P3		Korean adult feces	True	Bifidobacterium adolescentis strain P2P3 chromosome, complete genome.
+CP180242	1680	Bifidobacterium adolescentis	1678	31953	2361922	76	Homo sapiens	child's feces	True	Bifidobacterium adolescentis strain 76 chromosome, complete genome.
+LR698990	1680	Bifidobacterium adolescentis	1678	31953	2173720			human gut	True	Bifidobacterium adolescentis isolate MGYG-HGUT-02395 genome assembly, chromosome: 1
+CP014241	1683	Bifidobacterium angulatum	1678	31953	2064639	GT102	Homo sapiens	feces	True	Bifidobacterium angulatum strain GT102, complete genome.
+CM137727	28025	Bifidobacterium animalis	1678	31953	1944146	CECT 8145	Homo sapiens	stools	True	Bifidobacterium animalis subsp. lactis strain CECT 8145 chromosome, complete sequence, whole genome shotgun sequence.
+CP007522	28025	Bifidobacterium animalis	1678	31953	1946899	KLDS2.0603		adult feces	True	Bifidobacterium animalis subsp. lactis KLDS2.0603, complete genome.
+CP116800	28025	Bifidobacterium animalis	1678	31953	1944252	BAMA-B06/BAu-B0111	Homo sapiens	Intestinal	True	Bifidobacterium animalis subsp. lactis strain BAMA-B06/BAu-B0111 chromosome.
+CP130648	28025	Bifidobacterium animalis	1678	31953	1935437	XLTG11		Intestines of healthy infants in China	True	Bifidobacterium animalis subsp. lactis strain XLTG11 chromosome, complete genome.
+CP129674	3059038	Bifidobacterium aquikefiricola	1678	31953	2359920	WK041_4_12		water kefir	False	Bifidobacterium aquikefiricola strain WK041_4_12 chromosome, complete genome.
+CP017696	1684	Bifidobacterium asteroides	1678	31953	2190368	DSM 20089		hindgut of honeybee	False	Bifidobacterium asteroides strain DSM 20089, complete genome.
+AP031420	1681	Bifidobacterium bifidum	1678	31953	2214924	i03-0019-A5	Homo sapiens	feces	True	Bifidobacterium bifidum i03-0019-A5 DNA, complete genome.
+AP043696	1681	Bifidobacterium bifidum	1678	31953	2245719	JCM 1254		intestine of adult	True	Bifidobacterium bifidum JCM 1254 DNA, complete genome.
+CP165968	1681	Bifidobacterium bifidum	1678	31953	2334384	HME4	Homo sapiens	feces	True	Bifidobacterium bifidum strain HME4 chromosome, complete genome.
+CP174189	1681	Bifidobacterium bifidum	1678	31953	2185302	MRD1920	Homo sapiens	feces from male	True	Bifidobacterium bifidum strain MRD1920 chromosome.
+CP034770	1685	Bifidobacterium breve	1678	31953	2274632	BR03		faeces of healthy infant	True	Bifidobacterium breve strain BR03 chromosome.
+CP103292	1685	Bifidobacterium breve	1678	31953	2313948	JKL2022		Human infant fecal	True	Bifidobacterium breve strain JKL2022 chromosome, complete genome.
+CP145092	1685	Bifidobacterium breve	1678	31953	2365689	Bgsng463.m5.93	Homo sapiens	fecal sample	True	Bifidobacterium breve strain Bgsng463.m5.93 chromosome, complete genome.
+CP166409	1685	Bifidobacterium breve	1678	31953	2442396	BR-Cw104-C2	Homo sapiens	fecal material [ENVO:00002003]	True	Bifidobacterium breve strain BR-Cw104-C2 chromosome, complete genome.
+CP007456	1686	Bifidobacterium catenulatum	1678	31953	2370978	PV20-2	Homo sapiens	infant feces	True	Bifidobacterium kashiwanohense PV20-2, complete genome.
+CP026729	1686	Bifidobacterium catenulatum	1678	31953	2445409	APCKJ1	Homo sapiens	infant faeces	True	Bifidobacterium catenulatum subsp. kashiwanohense strain APCKJ1 chromosome, complete genome.
+CP176497	1686	Bifidobacterium catenulatum	1678	31953	2164444	YIT 11099	Homo sapiens	adult feces	True	Bifidobacterium catenulatum subsp. puerorum strain YIT 11099 chromosome, complete genome.
+LR698966	1686	Bifidobacterium catenulatum	1678	31953	2079525			human gut	True	Bifidobacterium catenulatum isolate MGYG-HGUT-01490 genome assembly, chromosome: 1
+CP006018	1687	Bifidobacterium coryneforme	1678	31953	1734546	LMG 11587			False	Bifidobacterium indicum LMG 11587 = DSM 20214, complete genome.
+CM149647	327277	Bifidobacterium crudilactis	1678	31953	2347652	NASR_001	cow	Cow Milk	False	Bifidobacterium crudilactis strain NASR_001 chromosome, complete sequence, whole genome shotgun sequence.
+CP072502	1689	Bifidobacterium dentium	1678	31953	2535489	N8		Feces of healthy 12 day male infants	True	Bifidobacterium dentium strain N8 chromosome, complete genome.
+CP072503	1689	Bifidobacterium dentium	1678	31953	2552511	E7		Feces of healthy 3-month-old male	True	Bifidobacterium dentium strain E7 chromosome, complete genome.
+CP129682	3059035	Bifidobacterium fermentum	1678	31953	2576706	WK013_4_14		water kefir	False	Bifidobacterium fermentum strain WK013_4_14 chromosome, complete genome.
+CP145093	3133177	Bifidobacterium hominis	1678	31953	2200049	Bgsng463.m5.93	Homo sapiens	fecal sample	True	Bifidobacterium hominis strain Bgsng463.m5.93 chromosome, complete genome.
+CP176498	3133177	Bifidobacterium hominis	1678	31953	2053672	YIT 13611	Homo sapiens	infant feces	True	Bifidobacterium hominis strain YIT 13611 chromosome, complete genome.
+CP071591	2020965	Bifidobacterium imperatoris	1678	31953	2696962	JCM 32708		stool smaple of an emperor tamarin	False	Bifidobacterium imperatoris strain JCM 32708 chromosome.
+CP049341	216816	Bifidobacterium longum	1678	31953	2487852	MCC10116	Homo sapiens	feces	True	Bifidobacterium longum subsp. longum strain MCC10116 chromosome, complete genome.
+CP062964	216816	Bifidobacterium longum	1678	31953	2448147	JCM 7055		Infant feces	True	Bifidobacterium longum subsp. longum strain JCM 7055 chromosome.
+CP166396	216816	Bifidobacterium longum	1678	31953	2406782	YIT12812	Homo sapiens	fecal material [ENVO:00002003]	True	Bifidobacterium longum strain YIT12812 chromosome, complete genome.
+CP199199	216816	Bifidobacterium longum	1678	31953	2692805	SLAM-BINH		infant gut microbiota	True	Bifidobacterium longum subsp. infantis strain SLAM-BINH chromosome, complete genome.
+CM132292	2750967	Bifidobacterium polysaccharolyticum	1678	31953	2272963	JNUCC 75	Prunus yedoensis	flowers	False	Bifidobacterium polysaccharolyticum strain JNUCC 75 chromosome, complete sequence, whole genome shotgun sequence.
+AP029603	212365	Bifidobacterium porcinum	1678	31953	2075993	JCM7042			False	Bifidobacterium porcinum JCM7042 DNA, complete genome.
+AP031419	28026	Bifidobacterium pseudocatenulatum	1678	31953	2193085	i02-0019-A2	Homo sapiens	feces	True	Bifidobacterium pseudocatenulatum i02-0019-A2 DNA, complete genome.
+CP072504	28026	Bifidobacterium pseudocatenulatum	1678	31953	2292936	N2		Feces of healthy 12 day male infants	True	Bifidobacterium pseudocatenulatum strain N2 chromosome, complete genome.
+CP143938	28026	Bifidobacterium pseudocatenulatum	1678	31953	2218385	DFI.7.61	Homo sapiens	fecal sample	True	Bifidobacterium pseudocatenulatum strain DFI.7.61 chromosome, complete genome.
+CP188827	28026	Bifidobacterium pseudocatenulatum	1678	31953	2197895	RRP01	Homo sapiens	clinical isolate from the feces of an	True	Bifidobacterium pseudocatenulatum strain RRP01 chromosome, complete genome.
+CP007457	1694	Bifidobacterium pseudolongum	1678	31953	2032698	PV8-2	homo sapiens	human infant feces	True	Bifidobacterium pseudolongum PV8-2, complete genome.
+CP071732	762210	Bifidobacterium saguini	1678	31953	2739637	DSMZ 23967		feces of tamarin	False	Bifidobacterium saguini strain DSMZ 23967 chromosome.
+AP012331	158787	Bifidobacterium scardovii	1678	31953	3158347	JCM 12489			False	Bifidobacterium scardovii JCM 12489 = DSM 13734 DNA, complete genome.
+CM204592	3902782	Bifidobacterium sp. LIN46	1678	31953	2239482	LIN46	Homo sapiens	feces	True	Bifidobacterium sp. LIN46 chromosome, complete sequence, whole genome shotgun sequence.
+CP062939	77635	Bifidobacterium subtile	1678	31953	2822354	KCTC 3272		sewage	False	Bifidobacterium subtile strain KCTC 3272 chromosome, complete genome.
+CP004346	33905	Bifidobacterium thermophilum	1678	31953	2291643	RBL67	Homo sapiens	baby feces	True	Bifidobacterium thermophilum RBL67, complete genome.
+LR698979	33905	Bifidobacterium thermophilum	1678	31953	2291643			human gut	True	Bifidobacterium thermophilum isolate MGYG-HGUT-02334 genome assembly, chromosome: 1
+AP044776	2562524	Bifidobacterium vespertilionis	1678	31953	3105908	NBRC 113380			False	Bifidobacterium vespertilionis NBRC 113380 DNA, complete genome.
+CP166084	35833	Bilophila wadsworthia	35832	194924	3610922	QI0013	Homo sapiens	stool	True	Bilophila wadsworthia strain QI0013 chromosome, complete genome.
+LN908977	1720313	Bittarella massiliensis (ex Durand et al. 2017)	1929297	216572	1291299	GD6			False	Ruminococcaceae bacterium GD6 genome assembly, scaffold: scaffold00009
+CP030280	1912897	Blautia argi	572511	186803	3297975	KCTC 15426		fecal sample	False	Blautia argi strain KCTC 15426 chromosome, complete genome.
+OZ562989	1796615	Blautia caecimuris	572511	186803	3336414			Faeces	False	Blautia caecimuris isolate SHD1_0520 genome assembly, chromosome: 1
+OZ542331	2763026	Blautia celeris	572511	186803	6130656	AF118-54-BHI			False	Blautia celeris strain AF118-54-BHI genome assembly, chromosome: 1
+OZ543548	2763027	Blautia difficilis	572511	186803	3777129	CNGBmF3MHA02008B			False	Blautia difficilis strain CNGBmF3MHA02008B genome assembly, chromosome: 1
+AP042440	871665	Blautia faecis	572511	186803	4633985	JCM 17205		human feces	True	Blautia faecis JCM 17205 DNA, complete genome.
+OZ542820	2881264	Blautia fusiformis	572511	186803	4013248	AF20-12LB			False	Blautia fusiformis strain AF20-12LB genome assembly, chromosome: 1
+CP176622	1322	Blautia hansenii	572511	186803	2761128	SFAD90	Homo sapiens	stool	True	Blautia hansenii strain SFAD90 chromosome, complete genome.
+CP136423	53443	Blautia hydrogenotrophica	572511	186803	3590609	DSM 10507		human feces	True	Blautia hydrogenotrophica DSM 10507 chromosome, complete genome.
+CP192262	53443	Blautia hydrogenotrophica	572511	186803	3507223	DSM 108220		human feces	True	Blautia hydrogenotrophica strain DSM 108220 chromosome, complete genome.
+OZ543547	2763028	Blautia intestinalis	572511	186803	3720805	CNGBoF3MHA02010B			False	Blautia intestinalis strain CNGBoF3MHA02010B genome assembly, chromosome: 1
+OZ544173	3133152	Blautia intestinihominis	572511	186803	3970653	RSZYD15080412_A			False	Blautia intestinihominis strain RSZYD15080412_A genome assembly, chromosome: 1
+CP063304	2779518	Blautia liquoris	572511	186803	3518434	LZLJ-3		mud in a fermentation cellar used for	False	Blautia sp. LZLJ-3 chromosome, complete genome.
+CP136549	89014	Blautia luti	572511	186803	3741600	DSM 14534		human feces	True	Blautia luti DSM 14534 = JCM 17040 strain DSM 14534 chromosome, complete genome.
+CP146725	1737424	Blautia massiliensis (ex Durand et al. 2017)	572511	186803	4077864	Bg7063	Homo sapiens	fecal sample	True	Blautia massiliensis (ex Durand et al. 2017) strain Bg7063 chromosome, complete genome.
+CP145091	40520	Blautia obeum	572511	186803	3814509	Bg7063_SSTS2015	Homo sapiens	fecal sample	True	Blautia obeum strain Bg7063_SSTS2015 chromosome, complete genome.
+CP176627	40520	Blautia obeum	572511	186803	3493109	SFAD70	Homo sapiens	stool	True	Blautia obeum strain SFAD70 chromosome, complete genome.
+AP031413	2877527	Blautia parvula	572511	186803	6047300	f21	Homo sapiens	feces	True	Blautia parvula f21 DNA, complete genome.
+CP084061	2877527	Blautia parvula	572511	186803	6247046	NBRC 113351	Homo sapiens	faecal matter	True	Blautia parvula strain NBRC 113351 chromosome, complete genome.
+CP048626	33035	Blautia producta	572511	186803	6197116	JCM 1471	Homo sapiens	feces	True	Blautia producta ATCC 27340 = DSM 2950 strain JCM 1471 chromosome, complete genome.
+CP166247	33035	Blautia producta	572511	186803	6163161	VE202-06	Homo sapiens	feces	True	Blautia coccoides strain VE202-06 chromosome, complete genome.
+CP176621	33035	Blautia producta	572511	186803	5967902	RS-04	Homo sapiens	stool	True	Blautia coccoides strain RS-04 chromosome, complete genome.
+CP176638	33035	Blautia producta	572511	186803	5969814	SFAD21	Homo sapiens	stool	True	Blautia coccoides strain SFAD21 chromosome, complete genome.
+CP132234	180164	Blautia schinkii	572511	186803	6771303	DSM 10518		horse faeces	False	Blautia schinkii strain DSM 10518 chromosome, complete genome.
+CM194029	3695677	Blautia sp. ZS-4-41	572511	186803	3301971	zs-4-41	Homo sapiens	feces	True	Blautia sp. ZS-4-41 strain zs-4-41 chromosome, complete sequence, whole genome shotgun sequence.
+AP031426	418240	Blautia wexlerae	572511	186803	4644539	i22-0019-1F5	Homo sapiens	feces	True	Blautia wexlerae i22-0019-1F5 DNA, complete genome.
+CM211590	418240	Blautia wexlerae	572511	186803	4107564	EBT.90	Homo sapiens	human feces	True	Blautia wexlerae strain EBT.90 chromosome, complete sequence, whole genome shotgun sequence.
+AP026800	2932182	Bombiscardovia apis	1159909	31953	1937113	KimH		Insect gut	False	Bombiscardovia apis DNA, complete genome.
+AP026798	2932181	Bombiscardovia nodaiensis	1159909	31953	2288291	Kim37-2		Insect gut	False	Bombiscardovia nodaiensis DNA, complete genome.
+CP049957	123899	Bordetella trematum	517	506	4457823	E202	Homo sapiens	feces	True	Bordetella trematum strain E202 chromosome, complete genome.
+AP042444	265178	Breznakia pachnodae	1854458	128827	4319598	JCM 30191		intestinal tract of scarab beetle larva	False	Breznakia pachnodae JCM 30191 DNA, complete genome.
+CP088964	529	Brucella anthropi	234	118882	2865725	T210003	Homo sapiens	rectal swab	True	Brucella anthropi strain T210003 chromosome 1, complete sequence.
+AP036017	3241172	Bulleidia sp. 10714-15	118747	128827	2128984	10714-15	Homo sapiens	stool samples of human colon cancer	True	Bulleidia sp. 10714-15 DNA, complete genome.
+CM153261	2841509	Butyricicoccus intestinisimiae	580596	3085642	2538360	KCTC25112		Faecal sample from cynomolgus monkeys	False	Butyricicoccus intestinisimiae strain KCTC25112 chromosome, complete sequence, whole genome shotgun sequence.
+CP178353	1945634	Butyricicoccus porcorum	580596	3085642	2990647	531D	Homo sapiens	stool	True	Butyricicoccus porcorum strain 531D isolate stools of healthy human donor chromosome, complete genome.
+OZ562622	501571	Butyricicoccus pullicaecorum	580596	3085642	2576475			Faeces	False	Butyricicoccus pullicaecorum isolate SHD1_0424 genome assembly, chromosome: 1
+CP032819	2093856	Butyricimonas faecalis	574697	1853231	4925405	H184	Homo sapiens	stool	True	Butyricimonas sp. H184 chromosome, complete genome.
+CP043836	1472416	Butyricimonas faecihominis	574697	1853231	4851713	DSM 105721	Homo sapiens	stool	True	Butyricimonas faecihominis strain DSM 105721 chromosome, complete genome.
+CP043839	1472417	Butyricimonas paravirosa	574697	1853231	5570268	DSM 105722	Homo sapiens	stool	True	Butyricimonas paravirosa strain DSM 105722 chromosome.
+LN999062	1720203	Butyricimonas phoceensis	574697	1853231	2416997	AT11			False	Butyricimonas sp. AT11 genome assembly, scaffold: scaffold00005
+KB903359	544644	Butyricimonas synergistica	574697	1853231	1913045	DSM 23225			False	Butyricimonas synergistica DSM 23225 genomic scaffold A3CYDRAFT_scaffold_0.1, whole genome shotgun sequence.
+CP069450	544645	Butyricimonas virosa	574697	1853231	4813143	FDAARGOS_1229			False	Butyricimonas virosa strain FDAARGOS_1229 chromosome, complete genome.
+LR699013	831	Butyrivibrio fibrisolvens	830	186803	3164379			human gut	True	Butyrivibrio fibrisolvens isolate MGYG-HGUT-02531 genome assembly, chromosome: 1
+CP001810	43305	Butyrivibrio proteoclasticus	830	186803	3554804	B316			False	Butyrivibrio proteoclasticus B316 chromosome 1, complete sequence.
+AP028382	195	Campylobacter coli	194	72294	1690596	BCH-11051	Homo sapiens	feces	True	Campylobacter coli BCH-11051 DNA, complete genome.
+CP096071	199	Campylobacter concisus	194	72294	1866005	CCONP2I3	Homo sapiens	stool	True	Campylobacter concisus strain CCONP2I3 chromosome, complete genome.
+LR698972	200	Campylobacter curvus	194	72294	1971264			human gut	True	Campylobacter curvus isolate MGYG-HGUT-01706 genome assembly, chromosome: 1
+CP051880	196	Campylobacter fetus	194	72294	1799726	P4531	non-human primate	feces	True	Campylobacter fetus subsp. venerealis strain P4531 chromosome, complete genome.
+CP015575	198	Campylobacter hyointestinalis	194	72294	1753385	LMG 9260	Homo sapiens	feces	True	Campylobacter hyointestinalis subsp. hyointestinalis LMG 9260, complete genome.
+AP051758	197	Campylobacter jejuni	194	72294	1666481	RIMD 0366048	Homo sapiens	feces	True	Campylobacter jejuni RIMD 0366048 DNA, complete genome.
+CP015578	75658	Campylobacter lanienae	194	72294	1594554	NCTC 13004	Homo sapiens	feces	True	Campylobacter lanienae NCTC 13004, complete genome.
+AP028378	201	Campylobacter lari	194	72294	1461546	BCH-10973	Homo sapiens	feces	True	Campylobacter lari BCH-10973 DNA, complete genome.
+CP059682	28080	Campylobacter upsaliensis	194	72294	1582381	FDAARGOS_736	Homo sapiens	gastrointestinal tract	True	Campylobacter upsaliensis strain FDAARGOS_736 chromosome, complete genome.
+OZ006995	2840687	Candidatus Aveggerthella excrementigallinarum	2840520	1643826	2286140			Caecal contents from a chicken (Gallus	False	Candidatus Aveggerthella excrementigallinarum isolate metabat2_pooled_hifiasm.905 MAG genome assembly, chromosome: 1
+OZ006980	2838508	Candidatus Borkfalkia faecavium	2508948	990719	2373158			Caecal contents from a chicken (Gallus	False	Candidatus Borkfalkia faecavium isolate 6755_HET_CTRL_contig_469_metaflye_circ MAG genome assembly, chromosome: 1
+CP049075	2561898	Candidatus Campylobacter infans	194	72294	1754511	19S00001	Homo sapiens	feces	True	Campylobacter sp. CGEMS strain 19S00001 chromosome, complete genome.
+OZ006976	2840736	Candidatus Coprenecus stercorigallinarum	2840536	171550	2652257			Caecal contents from a chicken (Gallus	False	Candidatus Coprenecus stercorigallinarum isolate 6730_HET_VAC_contig_11299_metaflye_circ MAG genome assembly, chromosome: 1
+OZ007003	2838581	Candidatus Faecalibacterium intestinigallinarum	216851	216572	2813314			Caecal contents from a chicken (Gallus	False	Candidatus Faecalibacterium intestinigallinarum isolate 6755_HET_CTRL_s271.ctg000340c_hifiasm_circ MAG genome assembly, chromosome: 1
+OZ006984	2840833	Candidatus Gallibacteroides avistercoris	2840532	815	3064565			Caecal contents from a chicken (Gallus	False	Candidatus Gallibacteroides avistercoris isolate 6737_HOM_CTRL_s741.ctg000943l_hifiasm_large MAG genome assembly, chromosome: 1
+OZ007002	2838610	Candidatus Gemmiger excrementipullorum	204475	216572	2717232			Caecal contents from a chicken (Gallus	False	Candidatus Gemmiger excrementipullorum isolate metabat2_pooled_metaflye.2216 MAG genome assembly, chromosome: 1
+CP049781	699240	Candidatus Lachnocurva vaginae	3397567	186803	1649642		Homo sapiens	vagina	False	MAG: Clostridiales genomosp. BVAB1 isolate UAB071 chromosome, complete genome.
+OZ007011	2840848	Candidatus Limicola stercorigallinarum	2840519	84107	2238305			Caecal contents from a chicken (Gallus	False	Candidatus Limicola stercorigallinarum isolate 6737_HOM_CTRL_s263.ctg000347c_hifiasm_circ MAG genome assembly, chromosome: 1
+CP091731	2052166	Candidatus Melainabacteria bacterium			1996996		Homo sapiens	stool	True	MAG: Candidatus Melainabacteria bacterium isolate nC33_lr_bin.1.fa chromosome.
+CP017245	1899017	Candidatus Melainabacteria bacterium MEL.A1			1867336		Homo sapiens	feces	True	Candidatus Melainabacteria bacterium MEL.A1, complete genome.
+OZ542618	2838693	Candidatus Merdibacter merdigallinarum	1935200	128827	2642719	AF120-92-WCA			False	Candidatus Merdibacter merdigallinarum strain AF120-92-WCA genome assembly, chromosome: 1
+CP005934	1406512	Candidatus Methanomassiliicoccus intestinalis	1080709	1577788	1931651	Issoire-Mx1	Homo sapiens	enrichment culture from feces	True	Candidatus Methanomassiliicoccus intestinalis Issoire-Mx1, complete genome.
+CP060696	2766537	Caproicibacterium amylolyticum	2834348	216572	2996201	LBM18003		fermented pit clay	False	Oscillospiraceae bacterium LBM18003 chromosome, complete genome.
+CP135996	3030016	Caproicibacterium argilliputei	2834348	216572	2904997	ZCY20-5		mud pit	False	Caproicibacterium sp. ZCY20-5 chromosome, complete genome.
+CP046051	2666138	Caproicibacterium lactatifermentans	2834348	216572	1989979	LBM 19010		pit mud	False	Ruminococcaceae bacterium LBM 19010 chromosome, complete genome.
+CP102271	100886	Catenibacterium mitsuokai	135858	2810280	2650196	DSM 15897	Homo sapiens		False	Catenibacterium mitsuokai strain DSM 15897 chromosome, complete genome.
+KE161030	158484	Cedecea davisae	158483	543	4876800	DSM 4568	Homo sapiens	gastrointestinal tract	True	Cedecea davisae DSM 4568 genomic scaffold Scaffold0, whole genome shotgun sequence.
+HE978588	1465811	Cellulomonas massiliensis	1707	85016	3395152		Homo sapiens	host stool sample	True	Cellulomonas sp. JC225 genomic scaffold, scaffold00001
+CP132338	3055805	Cellulosilyticum sp. ST5	698776	3018741	4852633	ST5	Homo sapiens	feces	True	Cellulosilyticum sp. ST5 chromosome, complete genome.
+CP173065	188913	Cetobacterium somerae	180162	203492	1938920	ATCC BAA-474	Homo sapiens	Human feces	True	Cetobacterium somerae ATCC BAA-474 chromosome, complete genome.
+CP072107	2789326	Chloromethanibacter formatiformans		216572	2185546	CM		marine sediment	False	Oscillospiraceae bacterium CM chromosome, complete genome.
+OZ542663	1851429	Christensenella intestinihominis	990721	990719	3044255	AF73-05CM02			False	Christensenella intestinihominis strain AF73-05CM02 genome assembly, chromosome: 1
+CP117826	1805714	Christensenella massiliensis	990721	990719	2590035	CA70	Homo sapiens	feces	True	Christensenella massiliensis strain CA70 chromosome.
+CP029256	626937	Christensenella minuta	990721	990719	2969292	DSM 22607	Homo sapiens	feces	True	Christensenella minuta strain DSM 22607 chromosome, complete genome.
+CP149433	626937	Christensenella minuta	990721	990719	2770539	CIP112229	Homo sapiens	feces	True	Christensenella minuta strain CIP112229 chromosome, complete genome.
+CP149434	626937	Christensenella minuta	990721	990719	2770534	CIP112228	Homo sapiens	feces	True	Christensenella minuta strain CIP112228 chromosome, complete genome.
+CP091723	1935934	Christensenella sp.	990721	990719	1647214		Homo sapiens	stool	True	MAG: Christensenella sp. isolate nC33_lr_bin.267.fa chromosome.
+CP014070	35703	Citrobacter amalonaticus	544	543	5030678	FDAARGOS_165	Homo sapiens	Stool	True	Citrobacter amalonaticus strain FDAARGOS_165 chromosome, complete genome.
+CM183916	57706	Citrobacter braakii	544	543	4954292	GMM075	Homo sapiens	feces [ENVO:00002003]	True	Citrobacter braakii strain GMM075 chromosome, complete sequence, whole genome shotgun sequence.
+CM148354	1914243	Citrobacter europaeus	544	543	5249321		Homo sapiens	stool/rectal swab	True	Citrobacter europaeus isolate 38M23CPO030A chromosome, complete sequence, whole genome shotgun sequence.
+CP022695	67824	Citrobacter farmeri	544	543	5130228	AUSMDU00008141	Homo sapiens	Rectal swab	True	Citrobacter farmeri strain AUSMDU00008141 chromosome, complete genome.
+CP071907	546	Citrobacter freundii	544	543	5100973	P7699	Homo sapiens	rectal swab	True	Citrobacter freundii strain P7699 chromosome, complete genome.
+CP017665	545	Citrobacter koseri	544	543	4752495		Homo sapiens	infant 1 DOL 23 gut	True	Citrobacter koseri isolate 0123A_53_520, complete genome.
+LR698971	1639133	Citrobacter portucalensis	544	543	4945242			human gut	True	Citrobacter portucalensis isolate MGYG-HGUT-01705 genome assembly, chromosome: 1
+CP014030	1702170	Citrobacter sp. FDAARGOS_156	544	543	4727498	FDAARGOS_155	Homo sapiens	Stool	True	Citrobacter sp. FDAARGOS_156 strain FDAARGOS_155 chromosome, complete genome.
+CP045205	2653932	Citrobacter telavivensis	544	543	5445431	NMI7904_11	Homo sapiens	rectum	True	Citrobacter sp. NMI7904_11 chromosome, complete genome.
+CP023504	67827	Citrobacter werkmanii	544	543	4885099	FDAARGOS_364	Homo sapiens	Stool	True	Citrobacter werkmanii strain FDAARGOS_364 chromosome, complete genome.
+CP021963	133448	Citrobacter youngae	544	543	4945156	L6		infant feces	True	Citrobacter youngae strain L6 chromosome, complete genome.
+AP027742	3028070	Claveliimonas bilis	3076670	186803	3111590	12BBH14	Homo sapiens	human feces	True	Claveliimonas bilis 12BBH14 DNA, complete genome.
+AP027743	3028070	Claveliimonas bilis	3076670	186803	3143665	10CPCBH12	Homo sapiens	human feces	True	Claveliimonas bilis 10CPCBH12 DNA, complete genome.
+AP027744	3028070	Claveliimonas bilis	3076670	186803	3312300	9CFEGH4	Homo sapiens	human feces	True	Claveliimonas bilis 9CFEGH4 DNA, complete genome.
+AP031437	3141186	Clostridia bacterium i40-0019-1A8			3238276	i40-0019-1A8	Homo sapiens	feces	True	Clostridia bacterium i40-0019-1A8 DNA, complete genome.
+CP091729	1898207	Clostridiales bacterium			2648256		Homo sapiens	stool	True	MAG: Clostridiales bacterium isolate nC33_bin.2.fa chromosome, complete genome.
+CM129793	1496	Clostridioides difficile	1870884	186804	4158973	CD08333	Homo sapiens	stool	True	Clostridioides difficile strain CD08333 chromosome, complete sequence, whole genome shotgun sequence.
+CP022524	1496	Clostridioides difficile	1870884	186804	4087127	DH/NAP11/106/ST-42	Homo sapiens	stool from hospitalized pediatric	True	Clostridioides difficile strain DH/NAP11/106/ST-42 chromosome, complete genome.
+CP033213	1496	Clostridioides difficile	1870884	186804	4049580	CD10010	Homo sapiens	stool	True	Clostridioides difficile strain CD10010 chromosome, complete genome.
+CP037822	1496	Clostridioides difficile	1870884	186804	4204887	Cd11	Homo sapiens	feces	True	Clostridioides difficile strain Cd11 chromosome, complete genome.
+CP196998	3452854	Clostridioides sp. LIBA-6622	1870884	186804	4167404	LIBA-6622	Homo sapiens	stool sample	True	Clostridioides sp. LIBA-6622 chromosome, complete genome.
+CP196991	3452856	Clostridioides sp. LIBA-7602	1870884	186804	4269831	LIBA-7602	Homo sapiens	stool sample	True	Clostridioides sp. LIBA-7602 chromosome, complete genome.
+CP196987	3452857	Clostridioides sp. LIBA-7678	1870884	186804	4195724	LIBA-7678	Homo sapiens	stool sample	True	Clostridioides sp. LIBA-7678 chromosome, complete genome.
+AP031436	1561	Clostridium baratii	1485	31979	3173694	i39-0019-1A7	Homo sapiens	feces	True	Clostridium baratii i39-0019-1A7 DNA, complete genome.
+CM138766	1491	Clostridium botulinum	1485	31979	3942224	CA-25-0143	Homo sapiens	stool	True	Clostridium botulinum strain CA-25-0143 chromosome, complete sequence, whole genome shotgun sequence.
+CP033247	1492	Clostridium butyricum	1485	31979	3864433	CFSA3987	Homo sapiens	stool	True	Clostridium butyricum strain CFSA3987 chromosome, complete genome.
+CP076620	1529	Clostridium cadaveris	1485	31979	3619347	IFB3C5	Homo sapiens	adenocarcinoma in distal colon	True	Clostridium cadaveris strain IFB3C5 chromosome, complete genome.
+CP013101	1502	Clostridium perfringens	1485	31979	3343822	FORC_025	Homo sapiens	Human stool	True	Clostridium perfringens strain FORC_025, complete genome.
+HE611050	1465809	Clostridium senegalense	1485	31979	1625200	type strain: JC122	Homo sapiens	host stool sample	True	Clostridium senegalense JC122 genomic scaffold, scaffold00001
+CP091735	1506	Clostridium sp.	1485	31979	2006077		Homo sapiens	stool	True	MAG: Clostridium sp. isolate nC29_bin.1.fa chromosome, complete genome.
+CP199833	3438650	Clostridium sp. ETTB3	1485	31979	2820526	ETTB2	Homo sapiens	stool	True	Clostridium sp. ETTB3 strain ETTB2 chromosome, complete genome.
+CM198863	2044259	Clostridium sp. HMb25	1485	31979	5333667	HMb25	Homo sapiens	feces [ENVO:00002003]	True	Clostridium sp. HMb25 chromosome, complete sequence, whole genome shotgun sequence.
+AP012212	1042156	Clostridium sp. SY8519	1485	31979	2835737	SY8519		Adult Human Intestine	True	Clostridium sp. SY8519 DNA, complete genome.
+CP174463	1559	Clostridium tertium	1485	31979	4076529	HGMC01	Homo sapiens	enrichment culture of feces	True	Clostridium tertium strain HGMC01 chromosome, complete genome.
+CP024160	74426	Collinsella aerofaciens	102106	84107	2306349	indica	Homo sapiens	stool	True	Collinsella aerofaciens strain indica chromosome, complete genome.
+CP048433	74426	Collinsella aerofaciens	102106	84107	2428218	JCM 10188		human feces	True	Collinsella aerofaciens ATCC 25986 strain JCM 10188 chromosome, complete genome.
+CP084004	74426	Collinsella aerofaciens	102106	84107	2245632	NBRC 114504	Homo sapiens	human feces	True	Collinsella aerofaciens strain NBRC 114504 chromosome, complete genome.
+LR699016	74426	Collinsella aerofaciens	102106	84107	2306349			human gut	True	Collinsella aerofaciens isolate MGYG-HGUT-02539 genome assembly, chromosome: 1
+OZ007026	1720204	Collinsella ihumii	102106	84107	2792180			Caecal contents from a chicken (Gallus	False	Collinsella ihumii isolate metabat2_pooled_hifiasm.124 MAG genome assembly, chromosome: 1
+OZ562897	147207	Collinsella intestinalis	102106	84107	1894532			Faeces	False	Collinsella intestinalis isolate SHD1_0849 genome assembly, chromosome: 1
+OZ562273	1871016	Collinsella phocaeensis	102106	84107	1984339			Faeces	False	Collinsella phocaeensis isolate SHD1_1367 genome assembly, chromosome: 1
+LT904908	1937461	Collinsella provencensis	102106	84107	1731011	Marseille-P3740			False	Collinsella sp. Marseille-P3740 genome assembly, scaffold: scaffold00004
+AP031421	3132705	Collinsella sp. i05-0019-G5	102106	84107	2536697	i05-0019-G5	Homo sapiens	feces	True	Collinsella sp. i05-0019-G5 DNA, complete genome.
+CP085935	147206	Collinsella stercoris	102106	84107	2460750	FDAARGOS_1572			False	Collinsella stercoris DSM 13279 strain FDAARGOS_1572 chromosome, complete genome.
+OZ544778	626935	Collinsella tanakaei	102106	84107	2563581	TF08-14			False	Collinsella tanakaei strain TF08-14 genome assembly, chromosome: 1
+CP060413	225992	Comamonas kerstersii	283	80864	3698404	3132976	Homo sapiens	stool	True	Comamonas kerstersii strain 3132976 chromosome, complete genome.
+CM170111	3046670	Comamonas resistens	283	80864	5140579	Crsm1	Homo sapiens	feces	True	Comamonas resistens strain Crsm1 chromosome, complete sequence, whole genome shotgun sequence.
+CP044131	285	Comamonas testosteroni	283	80864	4136480	NFYY023	Homo sapiens	feces	True	Comamonas testosteroni strain NFYY023 chromosome, complete genome.
+CP139560	3093915	Coprobacillaceae bacterium CR2/5/TPMF4		2810280	3175139	CR2/5/TPMF4	Homo sapiens	ENVO:00002003	False	Coprobacillaceae bacterium CR2/5/TPMF4 chromosome, complete genome.
+AP043735	100884	Coprobacillus cateniformis	100883	2810280	3669259	JCM 10604		human feces	True	Coprobacillus cateniformis JCM 10604 DNA, complete genome.
+AP028032	1099853	Coprobacter fastidiosus	1348911	2005519	3444538	JCM 33896	Homo sapiens	feces	True	Coprobacter fastidiosus JCM 33896 DNA, complete genome.
+AP023322	1501392	Coprobacter secundus	1348911	2005519	4171466	2CBH44	Homo sapiens	feces	True	Coprobacter secundus subsp. similis 2CBH44 DNA, complete genome.
+OZ543450	2981786	Coprococcus aceti	33042	186803	3384242	CNGBoF3MHA02008B			False	Coprococcus aceti strain CNGBoF3MHA02008B genome assembly, chromosome: 1
+CP085930	33043	Coprococcus eutactus	33042	186803	3113335	FDAARGOS_1581			False	Coprococcus eutactus ATCC 27759 strain FDAARGOS_1581 chromosome, complete genome.
+CP060632	2881262	Coprococcus hominis (ex Arizal et al. 2022)	33042	186803	2942917	NSJ-4	Homo sapiens	feces	True	Lachnospiraceae bacterium NSJ-4 chromosome, complete genome.
+CP009244	1697	Corynebacterium ammoniagenes	1716	1653	2790185	DSM 20306 = 9.6	Homo sapiens	stool of infant	True	Corynebacterium ammoniagenes DSM 20306 strain 9.6, complete genome.
+CP063190	1232427	Corynebacterium ihumii	1716	1653	2279521	DSM 45751	Homo sapiens	feces	True	Corynebacterium ihumii strain DSM 45751 chromosome, complete genome.
+CP063194	1414719	Corynebacterium jeddahense	1716	1653	2567696	DSM 45997	Homo sapiens	feces	True	Corynebacterium jeddahense strain DSM 45997 chromosome, complete genome.
+KV836272	1739514	Corynebacterium sp. HMSC074C04	1716	1653	1462735	HMSC074C04	Homo sapiens	vaginal/rectal	True	Corynebacterium sp. HMSC074C04 genomic scaffold Scaffold844, whole genome shotgun sequence.
+CP174132	413503	Cronobacter malonaticus	413496	543	4317499	NWU01		infant formula intestinal tract	True	Cronobacter malonaticus strain NWU01 chromosome, complete genome.
+CP027107	28141	Cronobacter sakazakii	413496	543	4267208	CS-931	Homo sapiens	feces	True	Cronobacter sakazakii strain CS-931 chromosome, complete genome.
+CP001682	84163	Cryptobacterium curtum	84162	1643826	1617804	DSM 15641			False	Cryptobacterium curtum DSM 15641, complete genome.
+LT594621	1841857	Culturomica massiliensis	1926651	1853231	4124789	Marseille-P2698			False	Odoribacter sp. Marseille-P2698 strain Marseille-P2698T genome assembly, scaffold: scaffold00011
+CP096602	1747	Cutibacterium acnes	1912216	31957	2543211	SB207	Homo sapiens	colorectal tumor	True	Cutibacterium acnes strain SB207 chromosome, complete genome.
+CP016954	33010	Cutibacterium avidum	1912216	31957	2729848	DPC 6544	Homo sapiens	infant fecal swab	True	Propionibacterium avidum strain DPC 6544, complete genome.
+LR698963	1667168	Dermabacter jinjuensis	36739	85020	2377736			human gut	True	Dermabacter jinjuensis isolate MGYG-HGUT-01448 genome assembly, chromosome: 1
+CP176628	876	Desulfovibrio desulfuricans	872	194924	3331362	SFAD67	Homo sapiens	stool	True	Desulfovibrio desulfuricans strain SFAD67 chromosome, complete genome.
+CP169273	901	Desulfovibrio piger	872	194924	2837551	FI11458	Homo sapiens	fecal material [ENVO:00002003]	True	Desulfovibrio piger strain FI11458 chromosome, complete genome.
+CP169274	901	Desulfovibrio piger	872	194924	2941403	FI11455	Homo sapiens	fecal material [ENVO:00002003]	True	Desulfovibrio piger strain FI11455 chromosome, complete genome.
+CP189842	901	Desulfovibrio piger	872	194924	2985077	FI11311	Homo sapiens	fecal material [ENVO:00002003]	True	Desulfovibrio piger strain FI11311 chromosome, complete genome.
+OZ562493	209880	Dialister histaminiformans	39948	31977	1697858			Faeces	False	Dialister histaminiformans isolate SHD1_1693 genome assembly, chromosome: 1
+AP019697	2582419	Dialister hominis	39948	31977	2407548	5BBH33	Homo sapiens	feces	True	Dialister hominis 5BBH33 DNA, complete genome.
+GG698602	218538	Dialister invisus	39948	31977	1895960	DSM 15470			False	Dialister invisus DSM 15470 genomic scaffold Scfld0, whole genome shotgun sequence.
+LT996885	2161821	Dialister massiliensis	39948	31977	2320245	Marseille-P5638		stool	False	Dialister sp. Marseille-P5638 genome assembly, chromosome: contig00001
+GL878519	309120	Dialister micraerophilus	39948	31977	1272504	DSM 19965	Homo sapiens	urogenital tract, vaginal	False	Dialister micraerophilus DSM 19965 genomic scaffold SCAFFOLD1, whole genome shotgun sequence.
+CM183929	39950	Dialister pneumosintes	39948	31977	1355555	BO1	Homo sapiens	Pus of infected urachal cyst	False	Dialister pneumosintes strain BO1 chromosome, complete sequence, whole genome shotgun sequence.
+JH591187	487173	Dialister succinatiphilus	39948	31977	1256220	YIT 11850	Homo sapiens	feces	True	Dialister succinatiphilus YIT 11850 genomic scaffold supercont1.1, whole genome shotgun sequence.
+OZ542950	1034346	Dielma fastidiosa	1472649	128827	3599573	AM119-18-104-bold			False	Dielma fastidiosa strain AM119-18-104-bold genome assembly, chromosome: 1
+AP044841	2981788	Dorea ammoniilytica	189330	186803	2753170	JCM 34808T	Homo sapiens		False	Dorea ammoniilytica JCM 34808T DNA, complete genome.
+CP145429	2981789	Dorea amylophila	189330	186803	3598408	Bg7063	Homo sapiens	fecal sample	True	Dorea amylophila strain Bg7063 chromosome, complete genome.
+AP031430	39486	Dorea formicigenerans	189330	186803	3192759	i27-0019-1B6	Homo sapiens	feces	True	Dorea formicigenerans i27-0019-1B6 DNA, complete genome.
+CP145334	39486	Dorea formicigenerans	189330	186803	3592959	Bg7063	Homo sapiens	fecal sample	True	Dorea formicigenerans strain Bg7063 chromosome, complete genome.
+CP173381	39486	Dorea formicigenerans	189330	186803	3090452	JCM 31256		human feces	True	Dorea formicigenerans strain JCM 31256 chromosome, complete genome.
+CP094679	88431	Dorea longicatena	189330	186803	3442572	VE303-06	Homo sapiens	feces	True	Dorea longicatena strain VE303-06 chromosome, complete genome.
+OZ562778	2040291	Dorea phocaeensis	189330	186803	2426617			Faeces	False	Dorea phocaeensis isolate SHD1_0366 genome assembly, chromosome: 1
+OV788642	1852381	Duodenibacillus massiliensis	1980697	995019	2326493			human gut	True	Duodenibacillus massiliensis isolate min17_bin56 genome assembly, chromosome: 1
+OZ542029	2763042	Dysosmobacter segnis	2591381	216572	3305923	AF116-5			False	Dysosmobacter segnis strain AF116-5 genome assembly, chromosome: 1
+CM136997	3465159	Dysosmobacter sp. Phy	2591381	216572	3166108	Phy	Homo sapiens	fecal sample	True	Dysosmobacter sp. Phy chromosome, complete sequence, whole genome shotgun sequence.
+AP031454	2093857	Dysosmobacter welbionis	2591381	216572	3850900	k43-0107-D3	Homo sapiens	feces	True	Dysosmobacter welbionis k43-0107-D3 DNA, complete genome.
+CP034413	2093857	Dysosmobacter welbionis	2591381	216572	3576111	J115	Homo sapiens	human stool	True	Dysosmobacter welbionis strain J115 chromosome, complete genome.
+AP028090	636	Edwardsiella tarda	635	1903412	3632068	GBS0709	Homo sapiens	the stools of patient with Guillain	True	Edwardsiella tarda GBS0709 DNA, complete genome.
+CP063310	2690837	Eggerthella guodeyinii	84111	1643826	4175177	HF-1101	Homo sapiens	stool	True	Eggerthella sp. HF-1101 chromosome, complete genome.
+AP031442	84112	Eggerthella lenta	84111	1643826	3664131	k10-0096-D8	Homo sapiens	feces	True	Eggerthella lenta k10-0096-D8 DNA, complete genome.
+CP176636	84112	Eggerthella lenta	84111	1643826	3329331	SFAD24	Homo sapiens	stool	True	Eggerthella lenta strain SFAD24 chromosome, complete genome.
+AP012211	502558	Eggerthella sp. YY7918	84111	1643826	3123671	YY7918		Adult Human Intestine	True	Eggerthella sp. YY7918 DNA, complete genome.
+AP039368	1720294	Eisenbergiella massiliensis	1432051	186803	6521274	T19-St20	Homo sapiens		False	Eisenbergiella massiliensis T19-St20 DNA, complete genome.
+AP031441	2652274	Eisenbergiella porci	1432051	186803	7083291	k07-0079-E9-1	Homo sapiens	feces	True	Eisenbergiella porci k07-0079-E9-1 DNA, complete genome.
+CP176631	1776384	Emergencia timonensis	1926556	543314	4297664	SFAD49	Homo sapiens	stool	True	Emergencia timonensis strain SFAD49 chromosome, complete genome.
+HE978574	1472761	Enorma massiliensis	1472762	84107	1607085		Homo sapiens	host stool sample	True	Coriobacteriaceae bacterium phI genomic scaffold, scaffold00001
+OZ006996	1871019	Enorma phocaeensis	1472762	84107	2513216			Caecal contents from a chicken (Gallus	False	Enorma phocaeensis isolate metabat2_pooled_metaflye.112 MAG genome assembly, chromosome: 1
+AP028420	61645	Enterobacter asburiae	547	543	4771096	TA61661	Homo sapiens	feces	True	Enterobacter asburiae TA61661 DNA, complete genome.
+CP017475	550	Enterobacter cloacae	547	543	4918273	M12X01451	Homo sapiens	Stool	True	Enterobacter cloacae strain M12X01451 chromosome complete genome.
+CP063224	158836	Enterobacter hormaechei	547	543	4820238	BD-50-Eh	Homo sapiens	Rectal swab	True	Enterobacter hormaechei subsp. steigerwaltii strain BD-50-Eh chromosome, complete genome.
+CM132260	3133180	Enterobacter intestinihominis	547	543	4775061	20AR0288	Homo sapiens	feces	True	Enterobacter intestinihominis strain 20AR0288 chromosome, complete sequence, whole genome shotgun sequence.
+CP059481	208224	Enterobacter kobei	547	543	4997888	IB2020	Homo sapiens	rectal swab	True	Enterobacter kobei strain IB2020 chromosome, complete genome.
+CP123376	299767	Enterobacter ludwigii	547	543	4625451	CRE2104-31	Homo sapiens	rectal screening	True	Enterobacter ludwigii strain CRE2104-31 chromosome, complete genome.
+CP197276	539813	Enterobacter mori	547	543	4806858	SM41	Homo sapiens	stool	True	Enterobacter mori strain SM41 chromosome, complete genome.
+CP155692	1812935	Enterobacter roggenkampii	547	543	4851897	L3897	Homo sapiens	stool	True	Enterobacter roggenkampii strain L3897 chromosome, complete genome.
+CP034769	2500132	Enterobacter sp. N18-03635	547	543	4561369	N18-03635	Homo sapiens	rectal swab	True	Enterobacter sp. N18-03635 chromosome, complete genome.
+CP102272	333367	Enterocloster asparagiformis	2719313	186803	6353279	DSM 15981	Homo sapiens		False	[Clostridium] asparagiforme DSM 15981 chromosome, complete genome.
+CP094684	208479	Enterocloster bolteae	2719313	186803	6066969	VE303-01	Homo sapiens	feces	True	Enterocloster bolteae strain VE303-01 chromosome, complete genome.
+JH376420	358743	Enterocloster citroniae	2719313	186803	2194785	WAL-17108			False	Clostridium citroniae WAL-17108 genomic scaffold supercont1.1, whole genome shotgun sequence.
+AP031445	1531	Enterocloster clostridioformis	2719313	186803	5832416	k19-0097-F3	Homo sapiens	feces	True	Enterocloster clostridioformis k19-0097-F3 DNA, complete genome.
+CP176637	460384	Enterocloster lavalensis	2719313	186803	6444357	SFAD23	Homo sapiens	stool	True	Enterocloster lavalensis strain SFAD23 chromosome, complete genome.
+CP145094	33945	Enterococcus avium	1350	81852	3098697	Bang_SAM2.39.S1	Homo sapiens	fecal sample	True	Enterococcus avium strain Bang_SAM2.39.S1 chromosome, complete genome.
+CM173497	37734	Enterococcus casseliflavus	1350	81852	3440250	CGMCC 31249	Homo sapiens	gut	True	Enterococcus casseliflavus strain CGMCC 31249 chromosome, complete sequence, whole genome shotgun sequence.
+CP045045	1351	Enterococcus faecalis	1350	81852	2933718	JY32	Homo sapiens	Infant feces	True	Enterococcus faecalis strain JY32 chromosome, complete genome.
+AP054225	1352	Enterococcus faecium	1350	81852	2808050	R-VRE-045	Homo sapiens	stool	True	Enterococcus faecium R-VRE-045 DNA, complete genome.
+CP170114	1353	Enterococcus gallinarum	1350	81852	3264692	933p	Homo sapiens	feces	True	Enterococcus gallinarum strain 933p chromosome, complete genome.
+CP170115	1354	Enterococcus hirae	1350	81852	2676653	726p	Homo sapiens	feces	True	Enterococcus hirae strain 726p chromosome, complete genome.
+CP025473	53346	Enterococcus mundtii	1350	81852	2768701	Pe161	Homo sapiens	adult feces	True	Enterococcus mundtii strain Pe161 chromosome, complete genome.
+CP081846	71452	Enterococcus raffinosus	1350	81852	2826834	CX012922	Homo sapiens	feces	True	Enterococcus raffinosus strain CX012922 chromosome, complete genome.
+AP044049	2559927	Enterococcus songbeiensis	1350	81852	2311067	KCM18590	Homo sapiens	Stool	True	Enterococcus songbeiensis KCM18590 DNA, complete genome.
+OW659477	2929157	Erysipelothrix amsterdamensis	1647	128827	1910750			albatross chick carcass	False	Erysipelothrix sp. A18Y020d isolate A18Y016a genome assembly, chromosome: 1
+CP125807	2890314	Erysipelothrix enhydrae	1647	128827	1735515	4322-04		southern sea otter	False	Erysipelothrix sp. 4322-04 chromosome, complete genome.
+CP060715	225084	Erysipelothrix inopinata	1647	128827	2217552	DSM 15511		vegetative broth	False	Erysipelothrix inopinata strain DSM 15511 chromosome, complete genome.
+CM190062	2485784	Erysipelothrix piscisicarius	1647	128827	1749555	EryFJ01	Anas platyrhynchos domesticus	host-associated	False	Erysipelothrix piscisicarius strain EryFJ01 chromosome, complete sequence, whole genome shotgun sequence.
+AP012027	1648	Erysipelothrix rhusiopathiae	1647	128827	1787941	Fujisawa			False	Erysipelothrix rhusiopathiae str. Fujisawa DNA, complete genome.
+CM200103	3849976	Erysipelotrichaceae bacterium Mayuri		128827	2569881	Mayuri	Homo sapiens	feces	True	Erysipelotrichaceae bacterium Mayuri chromosome, complete sequence, whole genome shotgun sequence.
+CM210763	208962	Escherichia albertii	561	543	4934535	MN-MDH-EA-0001	Homo sapiens	stool	True	Escherichia albertii strain MN-MDH-EA-0001 chromosome, complete sequence, whole genome shotgun sequence.
+AP024114	562	Escherichia coli	561	543	4997210	JML285	Homo sapiens	feces	True	Escherichia coli JML285 DNA, complete genome.
+AP027850	562	Escherichia coli	561	543	4944711	2017.18.04CC	Homo sapiens	feces	True	Escherichia coli 2017.18.04CC DNA, complete genome.
+CP050193	562	Escherichia coli	561	543	5689720	RH-001-CS	Homo sapiens	Human feces	True	Escherichia coli strain RH-001-CS chromosome.
+CP053247	562	Escherichia coli	561	543	5152539	SCU-482	Homo sapiens	rectal swab from healthy college	True	Escherichia coli strain SCU-482 chromosome, complete genome.
+CP042942	564	Escherichia fergusonii	561	543	4657720	ATCC 35473	Homo sapiens	feces	True	Escherichia fergusonii strain ATCC 35473 chromosome, complete genome.
+CP173213	1499973	Escherichia marmotae	561	543	4676863	F12YCO47	Homo sapiens	Stool from a healthy adult female	True	Escherichia marmotae strain F12YCO47 chromosome, complete genome.
+CM183919	2608867	Escherichia ruysiae	561	543	4441629	GMM071	Homo sapiens	feces [ENVO:00002003]	True	Escherichia ruysiae strain GMM071 chromosome, complete sequence, whole genome shotgun sequence.
+CP102270	45851	Eshraghiella crossota	3342669	186803	2521323	DSM 2876	Homo sapiens		False	Butyrivibrio crossotus strain DSM 2876 chromosome, complete genome.
+CP002400	253239	Ethanoligenens harbinense	253238	216572	3008576	YUAN-3		anaerobic activated sludge of molasses	False	Ethanoligenens harbinense YUAN-3, complete genome.
+CP130740	3064259	Eubacteriaceae bacterium ES2		186806	3763422	ES2		mud	False	Eubacteriaceae bacterium ES2 chromosome, complete genome.
+CP130741	3064258	Eubacteriaceae bacterium ES3		186806	3392449	ES3		mud	False	Eubacteriaceae bacterium ES3 chromosome, complete genome.
+AP039373	3379127	Eubacteriaceae bacterium T19-St04		186806	2163167	T19-St04	Homo sapiens		False	Eubacteriaceae bacterium T19-St04 DNA, complete genome.
+CP176625	53442	Eubacterium callanderi	1730	186806	4499411	SFAD75	Homo sapiens	stool	True	Eubacterium callanderi strain SFAD75 chromosome, complete genome.
+CP019962	1736	Eubacterium limosum	1730	186806	4422837	ATCC 8486		Human intestinal content	True	Eubacterium limosum strain ATCC 8486, complete genome.
+CP171347	1736	Eubacterium limosum	1730	186806	4421436	El1405		healthy human feces	True	Eubacterium limosum strain El1405 chromosome, complete genome.
+CP029487	2041044	Eubacterium maltosivorans	1730	186806	4337501	YI	Homo sapiens	fecal sample	True	Eubacterium maltosivorans strain YI chromosome, complete genome.
+CM182086	155865	Eubacterium pyruvativorans	1730	186806	2386435	KHGC13		Cow rumen	False	Eubacterium pyruvativorans strain KHGC13 chromosome, complete sequence, whole genome shotgun sequence.
+CP173382	39490	Eubacterium ramulus	1730	186806	3378009	JCM 31335		human feces	True	Eubacterium ramulus strain JCM 31335 chromosome, complete genome.
+CM194030	3695529	Eubacterium sp. HA8384	1730	186806	2718350	HA8384	Homo sapiens	feces	True	Eubacterium sp. HA8384 chromosome, complete sequence, whole genome shotgun sequence.
+CP102282	39496	Eubacterium ventriosum	1730	186806	2856089	ATCC 27560	Homo sapiens		False	Eubacterium ventriosum strain ATCC 27560 chromosome, complete genome.
+AP039369	1796622	Extibacter muris	1918452	186803	3795284	T19-St24	Homo sapiens		False	Extibacter muris T19-St24 DNA, complete genome.
+AP024085	1982626	Faecalibacillus intestinalis	2678885	2810280	2869982	14EGH31	Homo sapiens	feces	True	Faecalibacillus intestinalis 14EGH31 DNA, complete genome.
+AP031432	1982626	Faecalibacillus intestinalis	2678885	2810280	2890523	i32-0019-2J8	Homo sapiens	feces	True	Faecalibacillus intestinalis i32-0019-2J8 DNA, complete genome.
+CP048437	411483	Faecalibacterium duncaniae	216851	216572	3102523	JCM 31915		human feces	True	Faecalibacterium prausnitzii A2-165 strain JCM 31915 chromosome, complete genome.
+CP186860	2881265	Faecalibacterium hominis (ex Afrizal et al. 2022)	216851	216572	3080408	13	Homo sapiens	large intestine (feces) of a healthy	True	Faecalibacterium hominis (ex Afrizal et al. 2022) strain 13 chromosome, complete genome.
+CP026548	853	Faecalibacterium prausnitzii	216851	216572	2833887	942/30-2	Homo sapiens	human faecal sample	True	Faecalibacterium prausnitzii strain 942/30-2 chromosome, complete genome.
+CP065378	853	Faecalibacterium prausnitzii	216851	216572	2948911	Fp45	Homo sapiens	fecal material [ENVO:00002003]	True	Faecalibacterium prausnitzii strain Fp45 chromosome, complete genome.
+CP186690	853	Faecalibacterium prausnitzii	216851	216572	3065879	5	Homo sapiens	large intestine (feces) of a healthy	True	Faecalibacterium prausnitzii strain 5 chromosome, complete genome.
+CP186691	853	Faecalibacterium prausnitzii	216851	216572	3122317	2	Homo sapiens	large intestine (feces) of a healthy	True	Faecalibacterium prausnitzii strain 2 chromosome, complete genome.
+CM194028	3695676	Faecalibacterium sp. ZS-3-230	216851	216572	2479255	ZS-3-230	Homo sapiens	feces	True	Faecalibacterium sp. ZS-3-230 chromosome, complete sequence, whole genome shotgun sequence.
+CP119420	3030638	Faecalibacterium taiwanense	216851	216572	2954659	CYL33	Homo sapiens	feces	True	Faecalibacterium sp. CYL33 chromosome, complete genome.
+CP155552	3030638	Faecalibacterium taiwanense	216851	216572	2955389	HLW78	Homo sapiens	feces	True	Faecalibacterium taiwanense strain HLW78 chromosome, complete genome.
+CP094473	2929491	Faecalibacterium wellingii	216851	216572	2776287	HTFF	Homo sapiens		False	Faecalibacterium sp. HTFF chromosome, complete genome.
+AP029218	29361	Faecalimonas nexilis	2005355	186803	3458762		Homo sapiens	feces	True	[Clostridium] nexile A2 DNA, complete genome.
+AP029219	29361	Faecalimonas nexilis	2005355	186803	3312514		Homo sapiens	feces	True	[Clostridium] nexile A3 DNA, complete genome.
+AP029220	29361	Faecalimonas nexilis	2005355	186803	4319898		Homo sapiens	feces	True	[Clostridium] nexile B2 DNA, complete genome.
+AP029221	29361	Faecalimonas nexilis	2005355	186803	4359638		Homo sapiens	feces	True	[Clostridium] nexile B3 DNA, complete genome.
+AP031411	1912855	Faecalimonas umbilicata	2005355	186803	2919754	f12	Homo sapiens	feces	True	Faecalimonas umbilicata f12 DNA, complete genome.
+CP176626	1912855	Faecalimonas umbilicata	2005355	186803	2910564	SFAD71	Homo sapiens	stool	True	Faecalimonas umbilicata strain SFAD71 chromosome, complete genome.
+FP929041	39483	Faecalitalea cylindroides	1573534	128827	1966750	T2-87			False	Eubacterium cylindroides T2-87 draft genome.
+CP184248	82135	Fannyhessea vaginae	2767327	1643824	1459745	Q9002	Homo sapiens	Vagina	False	Fannyhessea vaginae strain Q9002 chromosome, complete genome.
+CP027226	236753	Fastidiosipila sanguinis	236752	216572	1785891	CCUG 47711	Homo sapiens		False	Fastidiosipila sanguinis strain CCUG 47711 chromosome, complete genome.
+AP031486	1260	Finegoldia magna	150022	1570339	1734662	NBRC 113804	Homo sapiens	feces	True	Finegoldia magna NBRC 113804 DNA, complete genome: sequence1.
+AP031431	292800	Flavonifractor plautii	946234	216572	3772642	i30-0019-1B1	Homo sapiens	feces	True	Flavonifractor plautii i30-0019-1B1 DNA, complete genome.
+CP084007	292800	Flavonifractor plautii	946234	216572	4277038	NBRC 113805	Homo sapiens	human feces	True	Flavonifractor plautii strain NBRC 113805 chromosome, complete genome.
+CP095094	292800	Flavonifractor plautii	946234	216572	4669917	VE303-08	Homo sapiens	feces	True	Flavonifractor plautii strain VE303-08 chromosome, complete genome.
+CP044227	2610895	Flintibacter sp. KGMB00164	1918454		2917795	KGMB00164	Homo sapiens	feces	True	Flintibacter sp. KGMB00164 chromosome, complete genome.
+OZ544191	1150298	Fusicatenibacter saccharivorans	1407607	186803	3883678	RSZYD15080632_A			False	Fusicatenibacter saccharivorans strain RSZYD15080632_A genome assembly, chromosome: 1
+CM146348	3475676	Fusobacterium abscessus	848	203492	2209464	Vestland17	Homo sapiens	brain abscess	False	Fusobacterium abscessus strain Vestland17 chromosome, complete sequence, whole genome shotgun sequence.
+CP056006	76859	Fusobacterium animalis	848	203492	2365912	SB014	Homo sapiens	Colorectal adenocarcinoma	True	Fusobacterium animalis strain SB014 chromosome, complete genome.
+CP056022	76859	Fusobacterium animalis	848	203492	2286272	SB003	Homo sapiens	Colorectal adenocarcinoma	True	Fusobacterium animalis strain SB003 chromosome, complete genome.
+CP077163	76859	Fusobacterium animalis	848	203492	2341805	SB050	Homo sapiens	resected colorectal tumor	True	Fusobacterium animalis strain SB050 chromosome, complete genome.
+CP077171	76859	Fusobacterium animalis	848	203492	2558877	SB043	Homo sapiens	resected colorectal tumor	True	Fusobacterium animalis strain SB043 chromosome, complete genome.
+CP077195	285729	Fusobacterium canifelinum	848	203492	2186143	SB044	Homo sapiens	resected colorectal tumor	True	Fusobacterium canifelinum strain SB044 chromosome, complete genome.
+CP028106	849	Fusobacterium gonidiaformans	848	203492	1678881	ATCC 25563	Homo sapiens	Tonsil	False	Fusobacterium gonidiaformans ATCC 25563 chromosome, complete genome.
+CP060637	2764326	Fusobacterium hominis	848	203492	2072767	NSJ-57	Homo sapiens	feces	True	Fusobacterium sp. NSJ-57 chromosome, complete genome.
+CP071092	1583098	Fusobacterium hwasookii	848	203492	2287114	THCT14E2	Homo sapiens	Gut	True	Fusobacterium hwasookii strain THCT14E2 chromosome, complete genome.
+CP096613	1852365	Fusobacterium massiliense	848	203492	2022057	CJ008	Homo sapiens	oral tumor	False	Fusobacterium massiliense strain CJ008 chromosome, complete genome.
+CM172475	850	Fusobacterium mortiferum	848	203492	2715071	SYC45	chicken		False	Fusobacterium mortiferum strain SYC45 chromosome, complete sequence, whole genome shotgun sequence.
+CP028107	859	Fusobacterium necrophorum	848	203492	2286018	1_1_36S	Homo sapiens	Terminal ileum	True	Fusobacterium necrophorum subsp. funduliforme strain 1_1_36S chromosome, complete genome.
+CP084066	859	Fusobacterium necrophorum	848	203492	2172570	SB057	Homo sapiens	resected colorectal tumor	True	Fusobacterium necrophorum strain SB057 chromosome, complete genome.
+CP096641	859	Fusobacterium necrophorum	848	203492	2142709	SB022	Homo sapiens	colorectal tumor	True	Fusobacterium necrophorum strain SB022 chromosome.
+CP056002	851	Fusobacterium nucleatum	848	203492	2194667	SB019	Homo sapiens	Colorectal adenocarcinoma	True	Fusobacterium vincentii strain SB019 chromosome, complete genome.
+CP056014	851	Fusobacterium nucleatum	848	203492	2238677	SB011	Homo sapiens	Colorectal adenocarcinoma	True	Fusobacterium nucleatum subsp. nucleatum strain SB011 chromosome, complete genome.
+CP077178	851	Fusobacterium nucleatum	848	203492	2267671	SB035	Homo sapiens	resected colorectal tumor	True	Fusobacterium nucleatum strain SB035 chromosome, complete genome.
+OZ256152	3453848	Fusobacterium paranimalis	848	203492	2394506			Blood culture	False	Fusobacterium paranimalis isolate NCTC15132 genome assembly, chromosome: Vestland19
+OZ562594	852	Fusobacterium perfoetens	848	203492	1986260			Faeces	False	Fusobacterium perfoetens isolate SHD1_1392 genome assembly, chromosome: 1
+CP028108	860	Fusobacterium periodonticum	848	203492	2541084	2_1_31	Homo sapiens	Colon	True	Fusobacterium periodonticum strain 2_1_31 chromosome, complete genome.
+CP056007	76857	Fusobacterium polymorphum	848	203492	2498227	SB013	Homo sapiens	Colorectal adenocarcinoma	True	Fusobacterium polymorphum strain SB013 chromosome, complete genome.
+CP056017	76857	Fusobacterium polymorphum	848	203492	2447092	SB009	Homo sapiens	Colorectal adenocarcinoma	True	Fusobacterium polymorphum strain SB009 chromosome, complete genome.
+CP071096	76857	Fusobacterium polymorphum	848	203492	2547341	THCT7E2	Homo sapiens	Gut	True	Fusobacterium nucleatum subsp. polymorphum strain THCT7E2 chromosome, complete genome.
+CP077166	76857	Fusobacterium polymorphum	848	203492	2602502	SB047	Homo sapiens	resected colorectal tumor	True	Fusobacterium polymorphum strain SB047 chromosome.
+CP077196	2663009	Fusobacterium pseudoperiodonticum	848	203492	2519163	SB039	Homo sapiens	resected colorectal tumor	True	Fusobacterium pseudoperiodonticum strain SB039 chromosome, complete genome.
+CP156722	2663009	Fusobacterium pseudoperiodonticum	848	203492	2220343	THCT18E1	Homo sapiens	Gut	True	Fusobacterium pseudoperiodonticum strain THCT18E1 chromosome, complete genome.
+CP055997	2744227	Fusobacterium sp. SB021	848	203492	1692105	SB021	Homo sapiens	Colorectal adenocarcinoma	True	Fusobacterium sp. SB021 chromosome 1, complete sequence.
+CP096642	861	Fusobacterium ulcerans	848	203492	3792893	SB070	Homo sapiens	colorectal tumor	True	Fusobacterium ulcerans strain SB070 chromosome, complete genome.
+CP028103	856	Fusobacterium varium	848	203492	3303644	ATCC 27725	Homo sapiens	feces	True	Fusobacterium varium ATCC 27725 chromosome, complete genome.
+CP084067	856	Fusobacterium varium	848	203492	3792856	SB065	Homo sapiens	resected colorectal tumor	True	Fusobacterium varium strain SB065 chromosome, complete genome.
+CP085192	856	Fusobacterium varium	848	203492	3775706	SB069	Homo sapiens	resected colorectal tumor	True	Fusobacterium varium strain SB069 chromosome.
+CP156727	856	Fusobacterium varium	848	203492	3476254	THCT4E2	Homo sapiens	Gut	True	Fusobacterium varium strain THCT4E2 chromosome, complete genome.
+OZ221964	2686067	Fusobacterium watanabei	848	203492	1981216			Homo sapiens	False	Fusobacterium watanabei isolate CCUG74246T genome assembly, chromosome: CCUG74246
+LT964739	2041840	Galactobacillus timonensis	2060871	128827	2197801	Marseille-P4641		Breast milk	False	Solobacterium sp. Marseille-P4641 genome assembly, scaffold: scaffold00001
+CP058384	3698142	Gardnerella aggregata	2701	31953	1520737	DNF01192	Homo sapiens	vaginal fluid	False	Gardnerella sp. DNF01192 chromosome, complete genome.
+CP058399	2749049	Gardnerella bivia	2701	31953	1637201	DNF00502	Homo sapiens	vaginal fluid	False	Gardnerella sp. DNF00502 chromosome, complete genome.
+CP180514	3383031	Gardnerella bretellae	2701	31953	1492808	Marseille-Q9224	Homo sapiens	vagina	False	Gardnerella sp. Marseille-Q9224 chromosome.
+CP058376	2749071	Gardnerella coleohominis	2701	31953	1663992	KA00225	Homo sapiens	vaginal fluid	False	Gardnerella sp. KA00225 chromosome, complete genome.
+CP180507	2792978	Gardnerella leopoldii	2701	31953	1501596	Marseille-Q9225	Homo sapiens	vagina	False	Gardnerella leopoldii strain Marseille-Q9225 chromosome.
+CP058371	3698139	Gardnerella media	2701	31953	1533023	KA00603	Homo sapiens	vaginal fluid	False	Gardnerella sp. KA00603 chromosome, complete genome.
+CP058369	2749078	Gardnerella nova	2701	31953	1702752	KA00747	Homo sapiens	vaginal fluid	False	Gardnerella sp. KA00747 chromosome, complete genome.
+CM172657	2914924	Gardnerella pickettii	2701	31953	1568026	221	Homo sapiens	mucus	False	Gardnerella pickettii strain 221 chromosome, complete sequence, whole genome shotgun sequence.
+CP083170	2792977	Gardnerella piotii	2701	31953	1541442	JNFY15	Homo-sapiens	vaginal secretion	False	Gardnerella piotii strain JNFY15 chromosome, complete genome.
+CP083176	2792979	Gardnerella swidsinskii	2701	31953	1602355	JNFY3	Homo-sapiens	vaginal secretion	False	Gardnerella swidsinskii strain JNFY3 chromosome, complete genome.
+CM172658	2702	Gardnerella vaginalis	2701	31953	1675541	175	Homo sapiens	mucus	False	Gardnerella vaginalis strain 175 chromosome, complete sequence, whole genome shotgun sequence.
+CP058398	2749050	Gardnerella washingtoni	2701	31953	1648524	DNF00536	Homo sapiens	vaginal fluid	False	Gardnerella sp. DNF00536 chromosome, complete genome.
+LN999036	1689304	Gorbachella massiliensis	1935461	216572	1247812	GD5			False	Ruminococcaceae bacterium GD5 genome assembly, scaffold: scaffold00011
+LR698994	1841863	Gordonibacter massiliensis (ex Traore et al. 2017)	644652	1643826	3948172			human gut	True	Gordonibacter massiliensis isolate MGYG-HGUT-02409 genome assembly, chromosome: 1
+FP929047	471189	Gordonibacter pamelaeae	644652	1643826	3608022	7-10-1-bT			False	Gordonibacter pamelaeae 7-10-1-b draft genome.
+LR698982	1335613	Gordonibacter urolithinfaciens	644652	1643826	3294868			human gut	True	Gordonibacter urolithinfaciens isolate MGYG-HGUT-02352 genome assembly, chromosome: 1
+CP021971	569	Hafnia alvei	568	1903412	4498956	CBA7135	Homo sapiens	adult feces	True	Hafnia alvei strain CBA7135 chromosome, complete genome.
+CP014031	546367	Hafnia paralvei	568	1903412	4513714	FDAARGOS_158	Homo sapiens	Stool	True	Hafnia paralvei strain FDAARGOS_158 chromosome, complete genome.
+GL945017	310514	Hallella multisaccharivorax	52228	171552	3334154	DSM 17128	Homo sapiens	subgingival plaque from patient with	False	Prevotella multisaccharivorax DSM 17128 genomic scaffold scaffold_3, whole genome shotgun sequence.
+CP068729	40091	Helcococcus kunzii	31983	1570339	2052171	H10	Homo sapiens	interstitial fluid [UBERON:0000913]	False	Helcococcus kunzii strain H10 chromosome.
+LR698957	123841	Helicobacter canadensis	209	72293	1623845			human gut	True	Helicobacter canadensis isolate MGYG-HGUT-01348 genome assembly, chromosome: 1
+LR698964	29419	Helicobacter canis	209	72293	1932823			human gut	True	Helicobacter canis isolate MGYG-HGUT-01463 genome assembly, chromosome: 1
+LR698961	213	Helicobacter cinaedi	209	72293	2240130			human gut	True	Helicobacter cinaedi isolate MGYG-HGUT-01432 genome assembly, chromosome: 1
+CP027404	210	Helicobacter pylori	209	72293	1645738	FDAARGOS_300	Homo sapiens	Duodenal ulcer from patient in	True	Helicobacter pylori strain FDAARGOS_300 chromosome, complete genome.
+CP063528	157268	Helicobacter winghamensis	209	72293	1706438	DoED 19-02049	Homo sapiens	stool	True	Helicobacter winghamensis strain DoED 19-02049 chromosome, complete genome.
+LN879430	1679721	Herbinix luporum	1663717	186803	2609352			soil	False	Herbinix sp. SD1D isolate SD1D genome assembly, chromosome: I
+CP092692	1398	Heyndrickxia coagulans	2837504	186817	3655496	BC99	Homo sapiens	infant feces	True	Weizmannia coagulans strain BC99 chromosome, complete genome.
+OZ543058	1735	Holdemanella biformis	1573535	128827	2625224	GF3HA17005B			False	Holdemanella biformis strain GF3HA17005B genome assembly, chromosome: 1
+OZ562313	2652276	Holdemanella porci	1573535	128827	2533812			Faeces	False	Holdemanella porci isolate SHD1_2088 genome assembly, chromosome: 1
+AP031450	1468449	Holdemania massiliensis	61170	128827	4017176	k38-0107-A5	Homo sapiens	feces	True	Holdemania massiliensis k38-0107-A5 DNA, complete genome.
+CP173188	2885357	Hominenteromicrobium mulieris	3073575	216572	3184959	CIP112527	Homo sapiens	feces	True	Hominenteromicrobium mulieris strain CIP112527 chromosome, complete genome.
+CP173189	2885357	Hominenteromicrobium mulieris	3073575	216572	3146805	CIP112194	Homo sapiens	feces	True	Hominenteromicrobium mulieris strain CIP112194 chromosome, complete genome.
+CP002403	1264	Hominimerdicola alba	2981634	216572	3685408	7			False	Ruminococcus albus 7, complete genome.
+CP060636	2764325	Hoskinsella hominis	3681505	128827	3879051	New-5	Homo sapiens	feces	True	[Eubacterium] hominis strain New-5 chromosome, complete genome.
+CP085926	28127	Hoylesella buccalis	2974257	171552	3308411	FDAARGOS_1588			False	Hoylesella buccalis strain FDAARGOS_1588 chromosome, complete genome.
+CP013195	76123	Hoylesella enoeca	2974257	171552	2861432	F0113	Homo sapiens	curette	False	Prevotella enoeca strain F0113, complete genome.
+GL397214	189722	Hoylesella marshii	2974257	171552	2544623	DSM 16973			False	Prevotella marshii DSM 16973 genomic scaffold SCAFFOLD1, whole genome shotgun sequence.
+GL833119	28134	Hoylesella oralis	2974257	171552	2169350	ATCC 33269	Homo sapiens	oral	False	Prevotella oralis ATCC 33269 genomic scaffold SCAFFOLD4, whole genome shotgun sequence.
+AP043839	633701	Hoylesella saccharolytica	2974257	171552	3034309	JCM 17484		periodontal pocket in an individual with	False	Hoylesella saccharolytica JCM 17484 DNA, complete genome.
+LN908986	1720315	Hugonella massiliensis	3025073	1643826	1475894	AT8			False	Eggerthellaceae bacterium AT8 genome assembly, scaffold: scaffold00009
+CP040506	154046	Hungatella hathewayi	1649459	186803	5662031	WAL-18680	Homo sapiens		False	Hungatella hathewayi WAL-18680 chromosome, complete genome.
+CP096603	2937758	Hungatella sp. SB206	1649459	186803	7481969	SB206	Homo sapiens	colorectal tumor	True	Hungatella sp. SB206 chromosome, complete genome.
+LT608321	1852368	Ihuprevotella massiliensis	3151711	171552	2762878	Marseille-P2826			False	Prevotellaceae bacterium Marseille-P2826 genome assembly, scaffold: scaffold00006
+CM205885	1862668	Ileibacterium valens	1937007	128827	3149923	FRI		intestinal	False	Ileibacterium valens strain FRI chromosome, complete sequence, whole genome shotgun sequence.
+CP002281	167642	Ilyobacter polytropus	167639	203492	2046464	DSM 2926		marine mud	False	Ilyobacter polytropus DSM 2926, complete genome.
+CP102273	261299	Intestinibacter bartlettii	1505657	186804	3006269	DSM 16795	Homo sapiens		False	Intestinibacter bartlettii strain DSM 16795 chromosome, complete genome.
+AP019309	2487118	Intestinibaculum porci	2679910	128827	3212924	SG0102			False	Erysipelotrichaceae bacterium SG0102 DNA, complete genome.
+CP011307	1297617	Intestinimonas butyriciproducens	1392389		3376475	AF211	Homo sapiens	stool	True	Intestinimonas butyriciproducens strain AF211, complete genome.
+CP195314	3445972	Jutongia sp. SJQ-6	2944194	186803	3057462	SJQ-6	Homo sapiens	feces	True	Jutongia sp. SJQ-6 chromosome, complete genome.
+HE978585	1472764	Kallipyga massiliensis	1472763		1468740		Homo sapiens	host stool sample	True	Clostridiales bacterium ph2 genomic scaffold, scaffold00001
+CP146256	3123317	Kineothrix sedimenti	2163168	186803	4723253	IPX_CK		sediment [ENVO:00002007]	False	Kineothrix sedimenti strain IPX_CK, complete genome.
+CM173858	548	Klebsiella aerogenes	570	543	5123087	1293KP	Homo sapiens	rectal swab	True	Klebsiella aerogenes strain 1293KP chromosome, complete sequence, whole genome shotgun sequence.
+CP084874	2489010	Klebsiella africana	570	543	5243981	200023	Homo sapiens	feces	True	Klebsiella africana strain 200023 chromosome, complete genome.
+CP112887	1259973	Klebsiella electrica	570	543	5455992	S2-IND-01-C	Homo sapiens	stool	True	Raoultella electrica strain S2-IND-01-C chromosome, complete genome.
+CP091752	2058152	Klebsiella grimontii	570	543	5696539	LC-1303-2020	Homo sapiens	rectal swab	True	Klebsiella grimontii strain LC-1303-2020 chromosome, complete genome.
+CP114149	1134687	Klebsiella michiganensis	570	543	5965763	2022CK-00496	Homo sapiens	Rectal Swab	True	Klebsiella michiganensis strain 2022CK-00496 chromosome, complete genome.
+CP023888	54291	Klebsiella ornithinolytica	570	543	5633990	FDAARGOS_431	Homo sapiens	Rectal	True	Raoultella ornithinolytica strain FDAARGOS_431 chromosome, complete genome.
+CP089399	571	Klebsiella oxytoca	570	543	5907205	Kox26	Homo sapiens	feces	True	Klebsiella oxytoca strain Kox26 chromosome, complete genome.
+CP181306	2587529	Klebsiella pasteurii	570	543	5921901	KP190356	Homo sapiens	rectal swab	True	Klebsiella pasteurii strain KP190356 chromosome, complete genome.
+CM130018	575	Klebsiella planticola	570	543	5592270	KLO00138	Homo sapiens	Rectal Swab	True	Raoultella planticola strain KLO00138 chromosome, complete sequence, whole genome shotgun sequence.
+AP045134	573	Klebsiella pneumoniae	570	543	5337142		Homo sapiens	feces	True	Klebsiella pneumoniae isolate KE411 DNA, complete genome.
+CP153194	1463165	Klebsiella quasipneumoniae	570	543	5228191	T7-072	Homo sapiens	feces	True	Klebsiella quasipneumoniae subsp. quasipneumoniae strain T7-072 chromosome, complete genome.
+CP063910	244366	Klebsiella variicola	570	543	5519050	BS325-2		Human fecal samples	True	Klebsiella variicola strain BS325-2 chromosome, complete genome.
+KV807506	1739337	Kocuria sp. HMSC066H03	57493	1268	1227354	HMSC066H03	Homo sapiens	vaginal/rectal	True	Kocuria sp. HMSC066H03 genomic scaffold Scaffold7, whole genome shotgun sequence.
+LT860099	2002841	Konateibacter massiliensis	2912950	186803	3038134	Marseille-P3773			False	Lachnospiraceae bacterium Marseille-P3773 genome assembly, scaffold: scaffold00008
+CP124777	2490855	Lachnoanaerobaculum gingivalis	1164882	186803	3079059	SHL-20230108WGSARO1-L360107582	Homo sapiens	blood	False	Lachnoanaerobaculum gingivalis strain SHL-20230108WGSARO1-L360107582 chromosome, complete genome.
+CM182537	979627	Lachnoanaerobaculum orale	1164882	186803	2874209	KCOM 4556 (= 24N-C-AN-6)	Homo sapiens	Saliva, Healthy	False	Lachnoanaerobaculum orale strain KCOM 4556 (= 24N-C-AN-6) chromosome, complete sequence, whole genome shotgun sequence.
+GL622296	467210	Lachnoanaerobaculum saburreum	1164882	186803	3037543	DSM 3986	Homo sapiens	oral cavity	False	Eubacterium saburreum DSM 3986 genomic scaffold SCAFFOLD1, whole genome shotgun sequence.
+CP032364	617123	Lachnoanaerobaculum umeaense	1164882	186803	2810441	DSM 23576 = CCUG 58757	Homo sapiens	biopsy from the small intestine of a	True	Lachnoanaerobaculum umeaense strain DSM 23576 = CCUG 58757 chromosome, complete genome.
+LR699010	617123	Lachnoanaerobaculum umeaense	1164882	186803	2810441			human gut	True	Lachnoanaerobaculum umeaense isolate MGYG-HGUT-02522 genome assembly, chromosome: 1
+LT635479	1871021	Lachnoclostridium phocaeense	1506553	186803	3500754	Marseille-P3177			False	Eubacterium sp. Marseille-P3177 strain Marseille-P3177T genome assembly, chromosome: contig00001
+CP000885	66219	Lachnoclostridium phytofermentans	1506553	186803	4847594	ISDg			False	Lachnoclostridium phytofermentans ISDg chromosome, complete genome.
+CP001104	39485	Lachnospira eligens	28050	186803	2144190	ATCC 27750			False	[Eubacterium] eligens ATCC 27750 chromosome, complete genome.
+CP107204	1898203	Lachnospiraceae bacterium		186803	3398993		Homo sapiens	feces	True	MAG: Lachnospiraceae bacterium isolate KR001_MFL_0129 chromosome, complete genome.
+KE159799	1235800	Lachnospiraceae bacterium 10-1		186803	1467259	10-1			False	Lachnospiraceae bacterium 10-1 genomic scaffold acPFo-supercont1.1, whole genome shotgun sequence.
+KE159598	397287	Lachnospiraceae bacterium 28-4		186803	1640821	28-4			False	Lachnospiraceae bacterium 28-4 genomic scaffold acPFn-supercont1.1, whole genome shotgun sequence.
+KE150017	742723	Lachnospiraceae bacterium 2_1_46FAA		186803	2219029	2_1_46FAA			False	Lachnospiraceae bacterium 2_1_46FAA genomic scaffold aclXT-supercont-complete, whole genome shotgun sequence.
+KE150405	658086	Lachnospiraceae bacterium 3_1_57FAA_CT1		186803	4263893	3_1_57FAA_CT1			False	Lachnospiraceae bacterium 3_1_57FAA_CT1 genomic scaffold acsNU-supercont1.1, whole genome shotgun sequence.
+AP018535	2109690	Lachnospiraceae bacterium Choco86		186803	2785030	Choco86	Homo sapiens		False	Lachnospiraceae bacterium Choco86 DNA, complete genome.
+CP085929	2109691	Lachnospiraceae bacterium GAM79		186803	2979054	FDAARGOS_1582			False	Lachnospiraceae bacterium GAM79 strain FDAARGOS_1582 chromosome, complete genome.
+CP143548	3114294	Lachnospiraceae bacterium JLR.KK008		186803	3188848	KK008		feces	False	Lachnospiraceae bacterium JLR.KK008 chromosome.
+CP143549	3114295	Lachnospiraceae bacterium JLR.KK009		186803	5268309	KK009		feces	False	Lachnospiraceae bacterium JLR.KK009 chromosome.
+CP041667	2594789	Lachnospiraceae bacterium KGMB03038		186803	3334474	KGMB03038	Homo sapiens	feces from healthy person	True	Lachnospiraceae bacterium KGMB03038 chromosome, complete genome.
+AP018794	2093742	Lachnospiraceae bacterium KM106-2		186803	4521945	KM106-2			False	Lachnospiraceae bacterium KM106-2 DNA, complete genome.
+KE159605	1235792	Lachnospiraceae bacterium M18-1		186803	2074804	M18-1			False	Lachnospiraceae bacterium M18-1 genomic scaffold acPFy-supercont1.1, whole genome shotgun sequence.
+KE159795	1235799	Lachnospiraceae bacterium MD308		186803	2382349	3-2			False	Lachnospiraceae bacterium 3-2 genomic scaffold acPFJ-supercont1.1, whole genome shotgun sequence.
+KE159617	1235793	Lachnospiraceae bacterium MD335		186803	1322351	COE1			False	Lachnospiraceae bacterium COE1 genomic scaffold acPFN-supercont1.1, whole genome shotgun sequence.
+CP073340	712982	Lachnospiraceae bacterium oral taxon 096		186803	2241976	F0428	Homo sapiens	human oral cavity	False	Lachnospiraceae bacterium oral taxon 096 strain F0428 chromosome.
+CP027241	712991	Lachnospiraceae bacterium oral taxon 500		186803	3201383	W11650	Homo sapiens	curette	False	Lachnospiraceae bacterium oral taxon 500 strain W11650 chromosome, complete genome.
+CP157940	3151850	Lacrimispora cavernae	2719231	186803	4489992	BS-2		bat guano	False	Lacrimispora sp. BS-2 chromosome, complete genome.
+PU879191	69825	Lacrimispora indolis	2719231	186803	6402828	Clostridium indolis WBS-01			False	Sequence 10 from patent US 12233095 B2.
+CP002109	84030	Lacrimispora saccharolytica	2719231	186803	4662871	WM1		sludge	False	[Clostridium] saccharolyticum WM1 chromosome, complete genome.
+CP173277	3375704	Lacrimispora sanguinis	2719231	186803	5411172	HJ-01	Homo sapiens	blood	False	Lacrimispora sp. HJ-01 chromosome, complete genome.
+CP141832	3111456	Lacrimispora sinapis	2719231	186803	3753647	JR3		pickled potherb mustard	False	Lacrimispora sp. JR3 chromosome, complete genome.
+LT630003	29370	Lacrimispora sphenoides	2719231	186803	5300235	ATCC 19403			False	[Clostridium] sphenoides JCM 1415 strain ATCC 19403 genome assembly, chromosome: I
+CP025499	1597	Lacticaseibacillus paracasei	2759736	33958	3022095	AO356		Korean adult feces	True	Lactobacillus paracasei subsp. tolerans strain AO356 chromosome, complete genome.
+CM145515	47715	Lacticaseibacillus rhamnosus	2759736	33958	2981810	MRD-LC202130	Homo sapiens	feces	True	Lacticaseibacillus rhamnosus strain MRD-LC202130 chromosome, complete sequence, whole genome shotgun sequence.
+CP032659	1589	Lactiplantibacillus pentosus	2767842	33958	3564833	ZFM94	Homo sapiens	healthy infant fecal samples	True	Lactobacillus pentosus strain ZFM94 chromosome, complete genome.
+CP025690	1590	Lactiplantibacillus plantarum	2767842	33958	3224098	IRG1		Korean infant feces	True	Lactobacillus plantarum strain IRG1 chromosome, complete genome.
+CM149876	1579	Lactobacillus acidophilus	1578	33958	1991955	LA120	Homo sapiens	intestine	True	Lactobacillus acidophilus strain LA120 chromosome, complete sequence, whole genome shotgun sequence.
+CM176621	47770	Lactobacillus crispatus	1578	33958	2073073	CU1	Homo sapiens	feces	True	Lactobacillus crispatus strain CU1 chromosome, complete sequence, whole genome shotgun sequence.
+GL872382	1584	Lactobacillus delbrueckii	1578	33958	2038844	DSM 20072	Homo sapiens	gastrointestinal tract	True	Lactobacillus delbrueckii subsp. lactis DSM 20072 genomic scaffold SCAFFOLD1, whole genome shotgun sequence.
+CP161921	1596	Lactobacillus gasseri	1578	33958	2023633	MG4644	Homo sapiens	feces	True	Lactobacillus gasseri strain MG4644 chromosome, complete genome.
+CP016827	1587	Lactobacillus helveticus	1578	33958	2058319	D76	Homo sapiens	intestine from healthy child	True	Lactobacillus helveticus strain D76, complete genome.
+CP174170	109790	Lactobacillus jensenii	1578	33958	1672349	MRD-NHRL	Homo sapiens	feces from male	True	Lactobacillus jensenii strain MRD-NHRL chromosome.
+CP195714	33959	Lactobacillus johnsonii	1578	33958	2061304	HL-RH01	Homo sapiens	feces	True	Lactobacillus johnsonii strain HL-RH01 chromosome, complete genome.
+CP075596	2107999	Lactobacillus paragasseri	1578	33958	1944354	LGZ1029	Homo sapiens	intestinal tract	True	Lactobacillus paragasseri strain LGZ1029 chromosome, complete genome.
+CP059829	227945	Lactobacillus ultunensis	1578	33958	2181027	Kx293C1	Homo sapiens	gut mucosa	True	Lactobacillus ultunensis strain Kx293C1 chromosome, complete genome.
+CP145096	1363	Lactococcus garvieae	1357	1300	2007537	Bang155.08_4B6_JG2017	Homo sapiens	fecal sample	True	Lactococcus garvieae strain Bang155.08_4B6_JG2017 chromosome, complete genome.
+CP173185	1358	Lactococcus lactis	1357	1300	2515143	MGEL24009	Homo sapiens	gut nutrients	True	Lactococcus lactis subsp. lactis strain MGEL24009 chromosome, complete genome.
+CP045924	1940789	Lactococcus petauri	1357	1300	1997720	CF11	Homo sapiens	feces of woman	True	Lactococcus petauri strain CF11 chromosome, complete genome.
+AP031453	341220	Lactonifactor longoviformis	420345	31979	4899275	k42-0107-F6	Homo sapiens	feces	True	Lactonifactor longoviformis k42-0107-F6 DNA, complete genome.
+AP048551	1382	Lancefieldella parvula	2767353	1643824	1576756	CRC-St0-C	Homo sapiens	faecal sample	True	Lancefieldella parvula CRC-St0-C DNA, complete genome.
+CP022115	168471	Laribacter hongkongensis	168470	2897176	3424272	HLGZ1	Homo sapiens	feces	True	Laribacter hongkongensis strain HLGZ1 chromosome, complete genome.
+CP025476	28038	Latilactobacillus curvatus	2767885	33958	1963257	IRG2	Homo sapiens	adult feces	True	Lactobacillus curvatus strain IRG2 chromosome, complete genome.
+CP075489	1599	Latilactobacillus sakei	2767885	33958	2030031	ob4.1	Homo sapiens	feces	True	Latilactobacillus sakei subsp. sakei strain ob4.1 chromosome, complete genome.
+CP091870	2108523	Lawsonibacter asaccharolyticus	2172004	216572	3126090	OA10	Homo sapiens	fecal sample	True	Lawsonibacter asaccharolyticus strain OA10 chromosome, complete genome.
+CM194042	83655	Leclercia adecarboxylata	83654	543	4940622	1358	Homo sapiens	Rectal Swab	True	Leclercia adecarboxylata strain 1358 chromosome, complete sequence, whole genome shotgun sequence.
+LR698987	158841	Leminorella richardii	82980	1903416	3976274			human gut	True	Leminorella richardii isolate MGYG-HGUT-02385 genome assembly, chromosome: 1
+CP091727	2053569	Lentisphaeria bacterium			5083332		Homo sapiens	stool	True	MAG: Lentisphaeria bacterium isolate nC33_lr_bin.207.fa chromosome.
+CP021966	1245	Leuconostoc mesenteroides	1243	33958	2004569	CBA7131	Homo sapiens	adult feces	True	Leuconostoc mesenteroides strain CBA7131 chromosome, complete genome.
+CP032931	1580	Levilactobacillus brevis	2767886	33958	2990570	CD0817		healthy adult male gut	True	Lactobacillus brevis strain CD0817 chromosome, complete genome.
+CP011403	1624	Ligilactobacillus salivarius	2767887	33958	1751565	Ren	Homo sapiens	human feces	True	Lactobacillus salivarius str. Ren, complete genome.
+CP103293	1613	Limosilactobacillus fermentum	2742598	33958	2099581	LfU21	Homo sapiens	feces of an astronaut	True	Limosilactobacillus fermentum strain LfU21 chromosome, complete genome.
+CP058954	97478	Limosilactobacillus mucosae	2742598	33958	2049443	A1	Homo sapiens	gut	True	Lactobacillus mucosae strain A1 chromosome, complete genome.
+CP138317	2742601	Limosilactobacillus portuensis	2742598	33958	2024356	HI120	Homo sapiens	gut of a healthy baby	True	Limosilactobacillus portuensis strain HI120 chromosome.
+CM134188	1598	Limosilactobacillus reuteri	2742598	33958	2181079	LLR3	Homo sapiens	feces	True	Limosilactobacillus reuteri strain LLR3 chromosome, complete sequence, whole genome shotgun sequence.
+CM135729	1642	Listeria innocua	1637	186820	2865038	ATCC 33091	Homo sapiens	feces	True	Listeria innocua strain ATCC 33091 chromosome, complete sequence, whole genome shotgun sequence.
+CP007167	1639	Listeria monocytogenes	1637	186820	2975853	10-0809	Homo sapiens	stool	True	Listeria monocytogenes serotype 4b str. 10-0809, complete genome.
+OZ543334	1796628	Longibaculum muris	1918538	2810280	3374939	AM35-2AC			False	Longibaculum muris strain AM35-2AC genome assembly, chromosome: 1
+AP024510	1796635	Longicatena caecimuris	1918536	128827	3103757	3BBH23	Homo sapiens	feces of healthy Japanese	True	Longicatena caecimuris 3BBH23 DNA, complete genome.
+CP158688	2763654	Luoshenia tenuis	2944144	990719	2761243	UH_CTIM	Homo sapiens	fecal sample from a healthy donor	True	Luoshenia tenuis strain UH_CTIM chromosome, complete genome.
+CP001850	884684	Mageeibacillus indolicus	1637257	216572	1809746	UPII9-5			False	Mageeibacillus indolicus UPII9-5 chromosome, complete genome.
+CP102268	168384	Marvinbryantia formatexigens	248744	186803	4577574	DSM 14469	Homo sapiens		False	Marvinbryantia formatexigens DSM 14469 chromosome, complete genome.
+LT963434	2015901	Massilicoli timonensis	2683202	128827	2090366	Marseille-P3755			False	Faecalitalea sp. Marseille-P3755 genome assembly, scaffold: scaffold00004
+AP031415	1776392	Massiliimicrobium timonense	1924110	128827	2661126	f30	Homo sapiens	feces	True	Massilimicrobiota timonensis f30 DNA, complete genome.
+AP043803	592978	Mediterraneibacter faecis	2316020	186803	3294639	JCM 15917		human feces	True	Mediterraneibacter faecis JCM 15917 DNA, complete genome.
+CP146722	592978	Mediterraneibacter faecis	2316020	186803	3251172	Bg7063	Homo sapiens	fecal sample	True	Mediterraneibacter faecis strain Bg7063 chromosome, complete genome.
+AP031405	3136600	Mediterraneibacter flintii	2316020	186803	3904291	13CB18C	Homo sapiens	human feces	True	Mediterraneibacter flintii 13CB18C DNA, nearly complete genome.
+AP031414	342942	Mediterraneibacter glycyrrhizinilyticus	2316020	186803	3271904	f23	Homo sapiens	feces	True	Mediterraneibacter glycyrrhizinilyticus f23 DNA, complete genome.
+AP042439	342942	Mediterraneibacter glycyrrhizinilyticus	2316020	186803	3287311	JCM 13368		human feces	True	Mediterraneibacter glycyrrhizinilyticus JCM 13368 DNA, complete genome.
+AP031446	33038	Mediterraneibacter gnavus	2316020	186803	3762026	k30-0107-B2	Homo sapiens	feces	True	Mediterraneibacter gnavus k30-0107-B2 DNA, complete genome.
+AP035886	33038	Mediterraneibacter gnavus	2316020	186803	3257867	RI1	Homo sapiens	human feces	True	Mediterraneibacter gnavus RI1 DNA, complete genome.
+CP145197	33038	Mediterraneibacter gnavus	2316020	186803	4132922	M8243_3A11_TMS_2014	Homo sapiens	fecal sample	True	Mediterraneibacter gnavus strain M8243_3A11_TMS_2014 chromosome, complete genome.
+CP176629	33038	Mediterraneibacter gnavus	2316020	186803	3115729	SFAD61	Homo sapiens	stool	True	Mediterraneibacter gnavus strain SFAD61 chromosome, complete genome.
+LN913001	1720300	Mediterraneibacter massiliensis	2316020	186803	2164948	AT10			False	Ruminococcus sp. AT10 genome assembly, scaffold: scaffold00005
+AP028248	33039	Mediterraneibacter torques	2316020	186803	2794081	17CBH32	Homo sapiens	feces	True	[Ruminococcus] torques 17CBH32 DNA, complete genome.
+AP028249	33039	Mediterraneibacter torques	2316020	186803	2796037	17EGH124	Homo sapiens	human feces	True	[Ruminococcus] torques 17EGH124 DNA, complete genome.
+CP172594	33039	Mediterraneibacter torques	2316020	186803	2979783	CIP112193	Homo sapiens	feces	True	[Ruminococcus] torques strain CIP112193 chromosome, complete genome.
+CP048627	437897	Megamonas funiformis	158846	1843491	2522577	JCM 14723	Homo sapiens	feces	True	Megamonas funiformis strain JCM 14723 chromosome, complete genome.
+CP197356	1852379	Megasphaera coli	906	31977	1822736	SPS_974	Homo sapiens	dental plaque from healthy volunteer	False	Colibacter massiliensis strain SPS_974 chromosome.
+AP031433	907	Megasphaera elsdenii	906	31977	2387327	i33-0019-1i4	Homo sapiens	feces	True	Megasphaera elsdenii i33-0019-1i4 DNA, complete genome.
+AP042418	1675036	Megasphaera hexanoica	906	31977	2882543	JCM 31403		cow rumen	False	Megasphaera hexanoica JCM 31403 DNA, complete genome.
+CP084019	1232428	Megasphaera massiliensis	906	31977	2610024	NBRC 114414	Homo sapiens	human feces	True	Megasphaera massiliensis strain NBRC 114414 chromosome, complete genome.
+CP029462	2144175	Megasphaera stantonii	906	31977	2652760	AJH120	Gallus gallus		False	Megasphaera stantonii strain AJH120 chromosome, complete genome.
+CP116939	349094	Megasphaera sueciensis	906	31977	2904220	TMW 2.2488		Spoiled beer	False	Megasphaera sueciensis strain TMW 2.2488 chromosome, complete genome.
+LT629939	2897707	Merdimmobilis hominis	3028852	216572	2575644	Marseille-P2769			False	Anaerotruncus sp. Marseille-P2769 strain Marseille-P2769T genome assembly, scaffold: scaffold00003
+OZ542536	2259133	Mesosutterella multiformis	2494213	995019	1934481	AF120-24-104_contig_1_np1			False	Mesosutterella multiformis strain AF120-24-104_contig_1_np1 genome assembly, chromosome: 1
+CP187956	2911853	Methanobrevibacter intestini	2172	2159	1995711	G0370_i3	Homo sapiens	human stool	True	Methanobrevibacter intestini strain G0370_i3 chromosome, complete genome.
+CP017803	2173	Methanobrevibacter smithii	2172	2159	1805545	KB11	Homo sapiens	fecal sample	True	Methanobrevibacter smithii strain KB11 chromosome, complete genome.
+CP144200	2173	Methanobrevibacter smithii	2172	2159	1793813	GRAZ-2	Homo sapiens	fecal matter	True	Methanobrevibacter smithii strain GRAZ-2 chromosome, complete genome.
+LR699000	1291540	Methanomethylophilus alvi	1291539	2517203	1666795			human gut	True	Candidatus Methanomethylophilus alvus isolate MGYG-HGUT-02456 genome assembly, chromosome: 1
+LR698975	2317	Methanosphaera stadtmanae	2316	2159	1767403			human gut	True	Methanosphaera stadtmanae isolate MGYG-HGUT-02164 genome assembly, chromosome: 1
+CM134185	3470774	Methylocystis sp. S23	133	31993	3907646	S23		human feces	True	Methylocystis sp. S23 chromosome, complete sequence, whole genome shotgun sequence.
+CP143259	3118105	Microaceticoccus formicicus	3421489	1570339	2510182	AMB_02		basal medium	False	Microaceticoccus formicicus strain AMB_02 chromosome, complete genome.
+CP066744	2931922	Miniphocaeibacter halophilus	2126548	1570339	2394777	AMB_01		High-ammonia biogas digester	False	Miniphocaeibacter halophilus strain AMB_01 chromosome, complete genome.
+CP061511	665913	Mixta calida	2100764	1903409	4266405	5098PV	Homo sapiens	Rectal swab	True	Mixta calida strain 5098PV chromosome, complete genome.
+CP020991	1981510	Monoglobus pectinilyticus	2039302	3085657	2759678	14	Homo sapiens	faecal sample from a 27 year old healthy	True	Monoglobus pectinilyticus strain 14 chromosome.
+CM128866	582	Morganella morganii	581	1903414	4036936	L4765hy	Homo sapiens	fecal sample	True	Morganella morganii strain L4765hy chromosome, complete sequence, whole genome shotgun sequence.
+HG934468	1433126	Mucinivorans hirudinis	1611681	171550	3149227				False	Mucinivorans hirudinis complete genome
+LR698969	1852373	Murdochiella vaginalis	1161127	1570339	1671491			human gut	True	Murdochiella vaginalis isolate MGYG-HGUT-01563 genome assembly, chromosome: 1
+KK356575	1773	Mycobacterium tuberculosis	1763	1762	3693958	BTB08-362	Homo sapiens	faeces	True	Mycobacterium tuberculosis BTB08-362 genomic scaffold adTyS-supercont1.1, whole genome shotgun sequence.
+CP074376	1795	Mycolicibacterium neoaurum		1762	5756799	MN2019	Homo sapiens	feces	True	Mycolicibacterium neoaurum strain MN2019 chromosome, complete genome.
+CP144335	3115646	Myxococcus faecalis	32	31	10528435	O15	Homo sapiens	feces	True	Myxococcus sp. O15 chromosome, complete genome.
+LT700188	1702287	Negativicoccus massiliensis	909928	31977	1360589	AT7			False	Negativicoccus massiliensis strain Marseille-P2082 genome assembly, chromosome: contig00001
+LT160640	1776382	Neglectibacter timonensis	1924105	216572	1671864	SN17			False	Clostridium sp. SN17 genome assembly, scaffold: scaffold00014
+CP034018	485	Neisseria gonorrhoeae	482	481	2217835	FQ82	Homo sapiens	rectum	True	Neisseria gonorrhoeae strain FQ82 chromosome, complete genome.
+LT629973	1679444	Neoakkermansia glycaniphila	3780032	1647988	3074078				False	Akkermansia glycaniphila isolate APytT genome assembly, chromosome: I
+LN875035	1658108	Niameybacter massiliensis	1973274	186803	3391002	mt14			False	Lachnospiraceae bacterium mt14 genome assembly, scaffold: scaffold00011
+HE978634	1465823	Noviherbaspirillum massiliense	1344552	75682	3152253		Homo sapiens	host stool sample	True	Herbaspirillum sp. JC206 genomic scaffold, scaffold00001
+CP076458	2068655	Novisyntrophococcus fermenticellae	2888809	186803	3420321	JN500902			False	Lachnospiraceae bacterium strain JN500902 chromosome, complete genome.
+JH594596	626933	Odoribacter laneus	283168	1853231	2957506	YIT 12061			False	Odoribacter laneus YIT 12061 genomic scaffold supercont1.1, whole genome shotgun sequence.
+CP002544	28118	Odoribacter splanchnicus	283168	1853231	4392288	DSM 20712	Homo sapiens	abdominal abscess	False	Odoribacter splanchnicus DSM 20712, complete genome.
+LT635494	1852385	Olsenella phocaeensis	133925	1643824	2000060	Marseille-P2936			False	Olsenella sp. Marseille-P2936 strain Marseille-P2936T genome assembly, scaffold: scaffold00001
+LT635455	1805478	Olsenella timonensis	133925	1643824	2176737	Marseille-P2300			False	Olsenella sp. Marseille-P2300 genome assembly, chromosome: contig00001
+CM186302	133926	Olsenella uli	133925	1643824	2135857	B8019	Homo sapiens	blood	False	Olsenella uli strain B8019 chromosome, complete sequence, whole genome shotgun sequence.
+LT732540	1871033	Olsenella urininfantis	133925	1643824	1740490	Marseille-P3197			False	Olsenella sp. Marseille-P3197 strain Marseille-P3197T genome assembly, scaffold: scaffold00005
+CP149973	3034326	Opitutia bacterium KCR 482			2302728	KCR 482	Homo sapiens	feces of 16-year-old healthy man	True	Opitutae bacterium KCR 482 chromosome, complete genome.
+KE148312	1501329	Oribacterium parvum	265975	186803	2450037	ACB1			False	Oribacterium sp. ACB1 genomic scaffold acqcx-supercont2.1, whole genome shotgun sequence.
+CP060490	2763056	Oscillibacter hominis	459786	216572	2823823	NSJ-62	Homo sapiens	feces	True	Oscillibacter sp. NSJ-62 chromosome.
+AP012044	351091	Oscillibacter valericigenes	459786	216572	4410036	Sjm18-20			False	Oscillibacter valericigenes Sjm18-20 DNA, complete genome.
+CP107210	2485925	Oscillospiraceae bacterium		216572	3072273		Homo sapiens	feces	True	MAG: Oscillospiraceae bacterium isolate KR001_HAM_0071 chromosome, complete genome.
+CP141729	3108502	Oscillospiraceae bacterium MB08-C2-2		216572	3219924	MB08-C2-2		feces of black soldier fly larvae	False	Oscillospiraceae bacterium MB08-C2-2 chromosome, complete genome.
+CP133187	3070655	Oscillospiraceae bacterium MB24-C1		216572	2952321	MB24-C1		sewage sludge	False	Oscillospiraceae bacterium MB24-C1 chromosome, complete genome.
+CP136052	3079882	Oscillospiraceae bacterium NTUH-002-81		216572	3622424	NTUH-002-81	Homo sapiens	stool sample	True	Oscillospiraceae bacterium NTUH-002-81 chromosome, complete genome.
+CP132553	3739288	Oscillospiraceae bacterium TGP133_85FAA9_AN		216572	2393621	TGP133_85FAA9_AN	Homo sapiens	feces	True	Oscillospiraceae bacterium TGP133_85FAA9_AN chromosome, complete genome.
+AP031406	3136601	Owariibacterium komagatae	3393728	216572	3606305	13GAM1G	Homo sapiens	human feces	True	Owariibacterium komagatae 13GAM1G DNA, complete genome.
+CP098248	2946593	Oxalobacter aliiformigenes	846	75682	2272658	HOxNP-1	Homo sapiens	fecal material	True	Oxalobacter sp. JAC-2022 strain HOxNP-1 chromosome, complete genome.
+CP098246	847	Oxalobacter formigenes	846	75682	2460227	HOxSLD-2	Homo sapiens	fecal material	True	Oxalobacter formigenes strain HOxSLD-2 chromosome, complete genome.
+CP021965	189426	Paenibacillus odorifer	44249	186822	6802552	CBA7130	Homo sapiens	adult feces	True	Paenibacillus odorifer strain CBA7130 chromosome, complete genome.
+HE610957	1465766	Paenibacillus senegalensis	44249	186822	1776310	type strain: JC66	Homo sapiens	host stool sample	True	Paenibacillus senegalensis JC66 genomic scaffold, scaffold00001
+CP041405	49283	Paenibacillus thiaminolyticus	44249	186822	6612542	NRRL B-4156	Homo sapiens	fecal sample	True	Paenibacillus thiaminolyticus strain NRRL B-4156 chromosome.
+CP146284	2951805	Parabacteroides absconsus	375288	2005525	3770817	AD58	Homo sapiens	feces of 3-year-old boy with atopic	True	Parabacteroides sp. AD58 chromosome, complete genome.
+OZ542658	2290935	Parabacteroides acidifaciens	375288	2005525	5134310	AF17-28			False	Parabacteroides acidifaciens strain AF17-28 genome assembly, chromosome: 1
+LT896588	1936995	Parabacteroides bouchesdurhonensis	375288	2005525	3728990	Marseille-P3763			False	Parabacteroides sp. Marseille-P3763 genome assembly, scaffold: scaffold00002
+CP120849	2685834	Parabacteroides chongii	375288	2005525	5979480	YMC B3181	Homo sapiens	blood	False	Parabacteroides chongii strain YMC B3181 chromosome.
+CP042285	823	Parabacteroides distasonis	375288	2005525	5344828	APCS2/PD	Homo sapiens	feces	True	Parabacteroides distasonis strain APCS2/PD chromosome, complete genome.
+CP072210	823	Parabacteroides distasonis	375288	2005525	5225576	CL11T00C22	Homo sapiens	feces	True	Parabacteroides distasonis strain CL11T00C22 chromosome, complete genome.
+CP072231	823	Parabacteroides distasonis	375288	2005525	5196994	CL06T03C10	Homo sapiens	feces	True	Parabacteroides distasonis strain CL06T03C10 chromosome, complete genome.
+CP072254	823	Parabacteroides distasonis	375288	2005525	5062790	CL03T12C09	Homo sapiens	feces	True	Parabacteroides distasonis CL03T12C09 chromosome, complete genome.
+CP103108	1217282	Parabacteroides faecis	375288	2005525	6818969	BFG-489	Homo sapiens		False	Parabacteroides faecis strain BFG-489 chromosome, complete genome.
+AP031410	328812	Parabacteroides goldsteinii	375288	2005525	6652565	f09	Homo sapiens	feces	True	Parabacteroides goldsteinii f09 DNA, complete genome.
+KQ033919	574930	Parabacteroides gordonii	375288	2005525	4481443	MS-1			False	Parabacteroides gordonii MS-1 genomic scaffold aczIC-supercont1.1, whole genome shotgun sequence.
+CP102285	387661	Parabacteroides johnsonii	375288	2005525	4749455	DSM 18315	Homo sapiens		False	Parabacteroides johnsonii DSM 18315 chromosome, complete genome.
+LT700189	1750560	Parabacteroides massiliensis	375288	2005525	1660048	SN4			False	Parabacteroides sp. SB4 strain SN4 genome assembly, scaffold: scaffold00001
+CM197140	46503	Parabacteroides merdae	375288	2005525	4449654	CL09T00C40	Homo sapiens	feces	True	Parabacteroides merdae strain CL09T00C40 chromosome, complete sequence, whole genome shotgun sequence.
+CP072229	46503	Parabacteroides merdae	375288	2005525	4697288	CL06T03C08	Homo sapiens	feces	True	Parabacteroides merdae strain CL06T03C08 chromosome, complete genome.
+LT960488	1944636	Parabacteroides provencensis	375288	2005525	1564427	Marseille-P3668		stool	False	Parabacteroides sp. Marseille-P3668 genome assembly, scaffold: scaffold00001
+LT669940	1871013	Parabacteroides timonensis	375288	2005525	1807516	Marseille-P3236			False	Parabacteroides sp. Marseille-P3136 strain Marseille-P3236T genome assembly, scaffold: scaffold00007
+CP187555	3415987	Parabacteroides vesiculifaciens	375288	2005525	5161977	ASD2025	Homo sapiens	feces of 4-year-old healthy child	True	Parabacteroides sp. ASD2025 chromosome, complete genome.
+CP094933	1490	Paraclostridium bifermentans	1849822	186804	3265124	HD0315_2	Homo sapiens	feces	True	Paraclostridium bifermentans strain HD0315_2 chromosome, complete genome.
+CP183813	2662455	Paraclostridium dentum	1849822	186804	3208966	IIB4			False	Paraclostridium dentum strain IIB4 chromosome, complete genome.
+CP161000	29358	Paraclostridium ghonii	1849822	186804	3308179	NCTR 3900		waste water	False	Paraclostridium ghonii strain NCTR 3900 chromosome, complete genome.
+CP124270	1505	Paraclostridium sordellii	1849822	186804	3480413	C191	Vulpes vulpes	intestine	False	Paraclostridium sordellii strain C191 chromosome, complete genome.
+CP191262	1737	Paraclostridium tenue	1849822	186804	3022693	Pt517	Homo sapiens	fecal sample of healthy adult	True	Paraclostridium tenue strain Pt517 chromosome, complete genome.
+CP109863	34004	Paracoccus aminovorans	265	31989	2932317	BM109		human fecal	True	Paracoccus aminovorans strain BM109 chromosome, complete genome.
+OY997409	230658	Paraeggerthella hongkongensis	651554	1643826	2685017			The genomes here correspond to 24	False	Paraeggerthella hongkongensis isolate ena-SAMPLE-TAB-10-01-2024-09:53:06:040-238945 genome assembly, chromosome: 1
+LT629759	604330	Parafannyhessea umbonata	2847312	1643824	2353193	DSM 22620			False	Olsenella umbonata strain DSM 22620 genome assembly, chromosome: I
+AP025941	454154	Paraprevotella clara	577309	171552	4034988	1C4	Homo sapiens	feces from a healthy human donor	True	Paraprevotella clara 1C4 DNA, complete genome.
+LR215980	454155	Paraprevotella xylaniphila	577309	171552	4125322				False	Paraprevotella xylaniphila YIT 11841 isolate Paraprevotella xylaniphila 82A6 genome assembly, chromosome: 1
+AP012333	78258	Parascardovia denticolens	196082	31953	1890857	JCM 12538			False	Parascardovia denticolens DSM 10105 = JCM 12538 DNA, complete genome.
+OZ007019	626947	Parasutterella secunda	577310	995019	1932551			Caecal contents from a chicken (Gallus	False	Parasutterella secunda isolate 6755_HET_CTRL_tig00002018_hicanu_circ MAG genome assembly, chromosome: 1
+AP019367	2003188	Parolsenella catena	2082587	1643824	1796691	JCM 31932	Homo sapiens	feces	True	Parolsenella catena JCM 31932 DNA, complete genome.
+LT671675	1871022	Parolsenella massiliensis	2082587	1643824	2009306	Marseille-P3237			False	Olsenella sp. Marseille-P3237 strain Marseille-P3237T genome assembly, chromosome: scaffold00001
+CP101408	33033	Parvimonas micra	543311	1570339	1755474	PM79KC-AC-2	Homo sapiens	Colon adenocarcinoma	True	Parvimonas micra strain PM79KC-AC-2 chromosome, complete genome.
+CP101411	33033	Parvimonas micra	543311	1570339	1663572	PM89KC-AC-1	Homo sapiens	Colon adenocarcinoma	True	Parvimonas micra strain PM89KC-AC-1 chromosome, complete genome.
+CP101413	33033	Parvimonas micra	543311	1570339	1532745	PM114KC-AC-1	Homo sapiens	Colon adenocarcinoma	True	Parvimonas micra strain PM114KC-AC-1 chromosome, complete genome.
+CP189843	3387694	Parvimonas oralis	543311	1570339	1501266			Throat swabs of coal miners	False	Parvimonas sp. G1425 chromosome, complete genome.
+AP038371	2769485	Parvimonas parva	543311	1570339	1447534	GAI15033	Homo sapiens		False	Parvimonas parva GAI15033 DNA, complete genome.
+CP189844	3388845	Parvimonas pharyngis	543311	1570339	1450702			Throat swabs of coal miners	False	Parvimonas sp. G1604 chromosome, complete genome.
+CP025471	1254	Pediococcus acidilactici	1253	33958	1955616	PB22		Korean adult feces	True	Pediococcus acidilactici strain PB22 chromosome, complete genome.
+CM190972	1255	Pediococcus pentosaceus	1253	33958	1737757	BS12	Homo sapiens	feces	True	Pediococcus pentosaceus strain BS12 chromosome, complete sequence, whole genome shotgun sequence.
+CP066811	89152	Peptacetobacter hiranonis	2743582	186804	2534695	DGF055142	Canis lupus familiaris	feces	False	Peptacetobacter hiranonis strain DGF055142 chromosome, complete genome.
+GL397071	507750	Peptoniphilus duerdenii	162289	1570339	2106333	ATCC BAA-1640			False	Peptoniphilus duerdenii ATCC BAA-1640 genomic scaffold SCAFFOLD1, whole genome shotgun sequence.
+CP115667	3016343	Peptoniphilus equinus	162289	1570339	1709189	CBA3646		horse feces	False	Peptoniphilus sp. CBA3646 chromosome, complete genome.
+CM177071	3036303	Peptoniphilus genitalis	162289	1570339	2098986	CFH36	Homo sapiens	urine	False	Peptoniphilus genitalis strain CFH36 isolate P36 chromosome, complete sequence, whole genome shotgun sequence.
+CP096608	54005	Peptoniphilus harei	162289	1570339	2005058	SB202	Homo sapiens	colorectal tumor	True	Peptoniphilus harei strain SB202 chromosome, complete genome.
+CP096609	54005	Peptoniphilus harei	162289	1570339	2005046	SB201	Homo sapiens	colorectal tumor	True	Peptoniphilus harei strain SB201 chromosome, complete genome.
+CP096611	54005	Peptoniphilus harei	162289	1570339	2005017	SB200	Homo sapiens	colorectal tumor	True	Peptoniphilus harei strain SB200 chromosome, complete genome.
+JH165061	33030	Peptoniphilus indolicus	162289	1570339	1336521	ATCC 29427			False	Peptoniphilus indolicus ATCC 29427 genomic scaffold SCAFFOLD1, whole genome shotgun sequence.
+CP165621	33031	Peptoniphilus lacrimalis	162289	1570339	1675552	F0141	Homo sapiens	human oral cavity	False	Peptoniphilus lacrimalis strain F0141 isolate D048 chromosome, complete genome.
+CM185551	1673725	Peptoniphilus lacydonensis	162289	1570339	1772558	CRS52_NIHE	Homo sapiens	Deep sinus purulent exudate	False	Peptoniphilus lacydonensis strain CRS52_NIHE chromosome, complete sequence, whole genome shotgun sequence.
+CP148265	3133363	Peptostreptococcaceae bacterium AGR-M142		186804	3356854	AGR-M142		marine sediment	False	Peptostreptococcaceae bacterium AGR-M142 chromosome, complete genome.
+CP027242	2081703	Peptostreptococcaceae bacterium oral taxon 929		186804	1646831	W2294	Homo sapiens	curette	False	Peptostreptococcaceae bacterium oral taxon 929 strain W2294 chromosome, complete genome.
+CP096607	1261	Peptostreptococcus anaerobius	1257	186804	2151941	SB204	Homo sapiens	colorectal tumor	True	Peptostreptococcus anaerobius strain SB204 chromosome, complete genome.
+AP019004	33025	Phascolarctobacterium faecium	33024	909930	2454371	JCM 30894			False	Phascolarctobacterium faecium JCM 30894 DNA, complete genome.
+CP097284	626940	Phascolarctobacterium succinatutens	33024	909930	2345971	NB2A-12-FMU	Homo sapiens	fastidious anaerobic agar	False	Phascolarctobacterium succinatutens strain NB2A-12-FMU chromosome.
+OZ562939	310298	Phocaeicola coprocola	909656	815	3773428			Faeces	False	Phocaeicola coprocola isolate SHD1_0675 genome assembly, chromosome: 1
+CP069440	387090	Phocaeicola coprophilus	909656	815	4113613	FDAARGOS_1220			False	Phocaeicola coprophilus strain FDAARGOS_1220 chromosome, complete genome.
+CP009057	357276	Phocaeicola dorei	909656	815	5444912		Homo sapiens	Stool	True	Bacteroides dorei isolate HS2_L_2_B_045b, complete genome.
+CP046424	357276	Phocaeicola dorei	909656	815	5511747	JR01	Homo sapiens	Feces	True	Bacteroides dorei strain JR01 chromosome, complete genome.
+CP046426	357276	Phocaeicola dorei	909656	815	5510617	JR03	Homo sapiens	Feces	True	Bacteroides dorei strain JR03 chromosome, complete genome.
+LR699004	357276	Phocaeicola dorei	909656	815	5444912			human gut	True	Bacteroides dorei isolate MGYG-HGUT-02478 genome assembly, chromosome: 1
+OZ562710	204516	Phocaeicola massiliensis	909656	815	4062719			Faeces	False	Phocaeicola massiliensis isolate SHD1_0015 genome assembly, chromosome: 1
+AP043785	732242	Phocaeicola paurosaccharolyticus	909656	815	3518471	JCM 15092		methanogenic reactor treating waste from	False	Phocaeicola paurosaccharolyticus JCM 15092 DNA, complete genome.
+OZ562307	310297	Phocaeicola plebeius	909656	815	3695160			Faeces	False	Phocaeicola plebeius isolate SHD1_0325 genome assembly, chromosome: 1
+KE159493	671267	Phocaeicola sartorii	909656	815	1271162	dnLKV3			False	Bacteroides sartorii strain dnLKV3 genomic scaffold acPFj-supercont1.1, whole genome shotgun sequence.
+CP072234	821	Phocaeicola vulgatus	909656	815	5298614	CL06T03C24	Homo sapiens	feces	True	Phocaeicola vulgatus strain CL06T03C24 chromosome, complete genome.
+CP096965	821	Phocaeicola vulgatus	909656	815	4986228	CL10T00C06		human feces	True	Phocaeicola vulgatus strain CL10T00C06 chromosome, complete genome.
+CP143952	821	Phocaeicola vulgatus	909656	815	5293715	DFI.4.81	Homo sapiens	fecal sample	True	Phocaeicola vulgatus strain DFI.4.81 chromosome, complete genome.
+LR698997	1944646	Phoenicibacter congonensis	1981050	1643826	1447956			human gut	True	Phoenicibacter congonensis isolate MGYG-HGUT-02419 genome assembly, chromosome: 1
+HE578945	1485952	Phytobacter massiliensis	447792	543	2115321	type strain: JC163	Homo sapiens	host stool sample	True	Enterobacter sp. P163 genomic scaffold, scaffold00001
+CP011602	1972431	Phytobacter ursingii	447792	543	5529134	CAV1151	Homo sapiens	Perirectal	True	Phytobacter ursingii strain CAV1151 chromosome, complete genome.
+CM170323	3378803	Pilosibacter rotomagensis	3144345	31979	3734707	HC1M1C21	Homo sapiens	fecal material [ENVO:00002003]	True	Pilosibacter rotomagensis strain HC1M1C21 chromosome, complete sequence, whole genome shotgun sequence.
+LR698965	1499687	Planococcus massiliensis	1372	186818	3357017			human gut	True	Planococcus massiliensis isolate MGYG-HGUT-01482 genome assembly, chromosome: 1
+KB944507	703	Plesiomonas shigelloides	702	543	1762804	302-73	Homo sapiens	stool	True	Plesiomonas shigelloides 302-73 genomic scaffold scaffold00002, whole genome shotgun sequence.
+CP020388	61647	Pluralibacter gergoviae	1330546	543	5408082	FDAARGOS_186	Homo sapiens	Stool	True	Pluralibacter gergoviae strain FDAARGOS_186 chromosome, complete genome.
+CP091732	2049046	Porphyromonadaceae bacterium		171551	2965205		Homo sapiens	stool	True	MAG: Porphyromonadaceae bacterium isolate nC29_bin.32.fa chromosome.
+CP096605	28123	Porphyromonas asaccharolytica	836	171551	2486075	SB205	Homo sapiens	colorectal tumor	True	Porphyromonas asaccharolytica strain SB205 chromosome, complete genome.
+AP038911	28125	Prevotella bivia	838	171552	1298955	GTC18476	Homo sapiens		False	Prevotella bivia GTC18476 DNA, chromosome 1, complete sequence.
+LR027820	2508867	Prevotella brunnea	838	171552	1396841	Marseille-P4334		stool	False	Prevotella brunnea strain Marseille-P4334 genome assembly, scaffold: scaffold00003
+CP118020	28128	Prevotella corporis	838	171552	2503509	OB21 FMU 4	Homo sapiens		False	Prevotella corporis strain OB21 FMU 4 chromosome 1, complete sequence.
+CP003368	52227	Prevotella dentalis	838	171552	1890695	DSM 3688	Homo sapiens	dental root canal	False	Prevotella dentalis DSM 3688 chromosome 1, complete sequence.
+CP072374	28129	Prevotella denticola	838	171552	1887130	F0115	Homo sapiens	human oral cavity	False	Prevotella denticola strain F0115 chromosome 1, complete sequence.
+CP012074	589436	Prevotella fusca	838	171552	1828248	W1435			False	Prevotella fusca JCM 17724 strain W1435 chromosome 1, complete sequence.
+CP027234	28113	Prevotella heparinolytica	838	171552	3608975	F0111	Homo sapiens	curette	False	Bacteroides heparinolyticus strain F0111 chromosome, complete genome.
+AP024484	2801997	Prevotella herbatica	838	171552	3524789	WR041			False	Prevotella herbatica WR041 DNA, complete genome.
+AP043793	470565	Prevotella histicola	838	171552	2176503	JCM 15637		human oral cavity	False	Prevotella histicola JCM 15637 chromosome 1 DNA, complete sequence.
+LT706987	1917878	Prevotella ihumii	838	171552	3149725	Marseille-P3385			False	Prevotella sp. Marseille-P3385 strain Marseille-P3385T genome assembly, scaffold: scaffold00001
+CP024729	28131	Prevotella intermedia	838	171552	2136938	KCOM 1933	Homo sapiens	Subgingival dental plaque	False	Prevotella intermedia strain KCOM 1933 chromosome 1, complete sequence.
+CP023863	1177574	Prevotella jejuni	838	171552	2204592	CD3:33	Homo sapiens	biopsy of small intestine from child	True	Prevotella jejuni strain CD3:33 chromosome I, complete sequence.
+AP018049	28132	Prevotella melaninogenica	838	171552	1737294	GAI 07411	Homo sapiens		False	Prevotella melaninogenica DNA, complete genome, strain: GAI 07411.
+LT985323	2079531	Prevotella merdae	838	171552	1580321	Marseille-P4119		stool	False	Prevotella sp. Marseille-P4119 genome assembly, scaffold: scaffold00001
+CP072357	282402	Prevotella multiformis	838	171552	1635145	F0096	Homo sapiens	human oral cavity	False	Prevotella multiformis strain F0096 chromosome 1, complete sequence.
+CP072335	28133	Prevotella nigrescens	838	171552	2204083	F0630	Homo sapiens	human oral cavity	False	Prevotella nigrescens strain F0630 chromosome 1, complete sequence.
+GL982513	60133	Prevotella pallens	838	171552	2314907	ATCC 700821	Homo sapiens	oral cavity	False	Prevotella pallens ATCC 700821 genomic scaffold SCAFFOLD1, whole genome shotgun sequence.
+CP072389	589437	Prevotella scopos	838	171552	1436604	W2052	Homo sapiens	human oral cavity	False	Prevotella scopos JCM 17725 strain W2052 chromosome 1, complete sequence.
+CP072330	28137	Prevotella veroralis	838	171552	1988281	F0319	Homo sapiens	human oral cavity	False	Prevotella veroralis strain F0319 chromosome 1, complete sequence.
+LT629845	1852370	Prevotellamassilia timonensis	1926672	171552	1231770	Marseille-P2831			False	Prevotellaceae bacterium Marseille-P2831 strain Marseille-P2831T genome assembly, scaffold: scaffold00017
+CP018002	1744	Propionibacterium freudenreichii	1743	31957	2630908	P.UF1	Homo sapiens	human breast milk fed baby feces	True	Propionibacterium freudenreichii strain P.UF1, complete genome.
+CP053684	584	Proteus mirabilis	583	1903414	4104163	MPE5139	Homo sapiens	feces	True	Proteus mirabilis strain MPE5139 chromosome, complete genome.
+CP063314	585	Proteus vulgaris	583	1903414	4044245	LC-693	Homo sapiens	Rectal swab	True	Proteus vulgaris strain LC-693 chromosome, complete genome.
+AP051991	126385	Providencia alcalifaciens	586	1903414	3878872	RIMD 1656011	Homo sapiens	stool	True	Providencia alcalifaciens RIMD 1656011 DNA, complete genome.
+AP052416	158850	Providencia rustigianii	586	1903414	3925509	JNBP_04174	Homo sapiens	stool	True	Providencia rustigianii JNBP_04174 DNA, complete genome.
+CP142095	588	Providencia stuartii	586	1903414	4345934	41	Homo sapiens	Rectal Swab	True	Providencia stuartii strain 41 chromosome, complete genome.
+CP169566	3342829	Providencia zhejiangensis	586	1903414	4318044	SKLX146130	Homo sapiens	feces	True	Providencia sp. SKLX146130 chromosome, complete genome.
+CM173490	3698456	Pseudocitrobacter sp. CD920760	1504576	543	5260781	CD920760	Homo sapiens	Rectal swab	True	Pseudocitrobacter sp. CD920760 chromosome, complete sequence, whole genome shotgun sequence.
+LR698973	116085	Pseudocoprococcus catus	3570277	186803	3522704			human gut	True	Coprococcus catus isolate MGYG-HGUT-01714 genome assembly, chromosome: 1
+AP031438	2779352	Pseudoflavonifractor gallinarum	1017280	216572	3280003	i42-0019-1B4	Homo sapiens	feces	True	Pseudoflavonifractor gallinarum i42-0019-1B4 DNA, complete genome.
+CP143908	287	Pseudomonas aeruginosa	286	135621	6818848	PA4_YH3_36.21_ST773_NDM1	Homo sapiens	rectal swab	True	Pseudomonas aeruginosa strain PA4_YH3_36.21_ST773_NDM1 chromosome, complete genome.
+CP186942	2219225	Pseudomonas asiatica	286	135621	5924217	L2126	Homo sapiens	stool	True	Pseudomonas asiatica strain L2126 chromosome, complete genome.
+CP146690	2666183	Pseudomonas juntendi	286	135621	5608759	L4008hy	Homo sapiens	human stool	True	Pseudomonas juntendi strain L4008hy chromosome, complete genome.
+CP156901	485880	Pseudomonas kurunegalensis	286	135621	6216022	2024CK-00038	Homo sapiens	stool	True	Pseudomonas kurunegalensis strain 2024CK-00038 chromosome, complete genome.
+CP128547	76759	Pseudomonas monteilii	286	135621	6218179	NMI10873_11	Homo sapiens	stool	True	Pseudomonas monteilii strain NMI10873_11 chromosome, complete genome.
+CP134602	303	Pseudomonas putida	286	135621	6302573	L2890	Homo sapiens	stool	True	Pseudomonas putida strain L2890 chromosome, complete genome.
+CP129981	2056231	Pseudomonas qingdaonensis	286	135621	6054743	L1712hy	Homo sapiens	stool	True	Pseudomonas qingdaonensis strain L1712hy chromosome, complete genome.
+CP143624	3115648	Pseudomyxococcus flavus	3434272	31	9505619	Y35	Homo sapiens	human fecal	True	Myxococcus sp. Y35 chromosome, complete genome.
+CP194340	113287	Pseudoramibacter alactolyticus	113286	186806	2354012	DSM 3980		Laboratory culture	False	Pseudoramibacter alactolyticus strain DSM 3980 chromosome, complete genome.
+KE384547	271091	Psychrilyobacter atlanticus	623282	203492	2326853	DSM 19335			False	Psychrilyobacter atlanticus DSM 19335 genomic scaffold K337DRAFT_scaffold00001.1, whole genome shotgun sequence.
+AP023420	2714358	Pusillibacter faecalis	2892397	216572	2891574	MM59	Homo sapience	feces	False	Oscillibacter sp. MM59 DNA, complete genome.
+CP060634	2763669	Qiania dongpingensis	2944195	186803	3084832	NSJ-38	Homo sapiens	feces	True	Lachnospiraceae bacterium NSJ-38 chromosome, complete genome.
+LT962671	1852371	Raoultibacter massiliensis	1926677	1643826	2663586	Marseille-P2849			False	Raoultibacter massiliensis strain Marseille-P2849 genome assembly, scaffold: scaffold00009
+AP025564	1907662	Raoultibacter timonensis	1926677	1643826	4016902	CE91-St30			False	Raoultibacter timonensis CE91-St30 DNA, complete genome.
+KE386488	28139	Rikenella microfusus	28138	171550	2693782	DSM 15922			False	Rikenella microfusus DSM 15922 genomic scaffold RikmiDRAFT_RMD.2, whole genome shotgun sequence.
+HE978511	1287657	Robertmurraya massiliosenegalensis	2837507	186817	1249335		Homo sapiens	host stool sample	True	Bacillus sp. JC6 genomic scaffold, scaffold00001
+LN650648	1507512	Romboutsia hominis	1501226	186804	3039773	FRIFI	Homo Sapiens		False	Romboutsia sp. Frifi strain FRIFI genome assembly, chromosome: chromosome1
+LT629850	1776391	Romboutsia timonensis	1501226	186804	2358301	Marseille-P326			False	Romboutsia sp. DR1 strain Marseille-P326 genome assembly, scaffold: scaffold00005
+AP042441	301302	Roseburia faecis	841	186803	3385412	JCM 17581		human feces	True	Roseburia faecis JCM 17581 DNA, complete genome.
+CP173697	301302	Roseburia faecis	841	186803	3385415	JCM 17581		human feces	True	Roseburia faecis strain JCM 17581 chromosome, complete genome.
+CP184331	301302	Roseburia faecis	841	186803	3515712	16-6-I 39 FAA	Homo sapiens	stool	True	Roseburia faecis strain 16-6-I 39 FAA chromosome, complete genome.
+LR699011	301301	Roseburia hominis	841	186803	3592125			human gut	True	Roseburia hominis isolate MGYG-HGUT-02517 genome assembly, chromosome: 1
+CP102289	166486	Roseburia intestinalis	841	186803	4482541	L1 82	Homo sapiens		False	Roseburia intestinalis strain L1 82 chromosome, complete genome.
+CP092473	2763062	Roseburia rectibacter	841	186803	3959994	NSJ-69	Homo sapiens	feces	True	Roseburia rectibacter strain NSJ-69 chromosome, complete genome.
+CP195193	3445352	Ructibacterium sp. SJQ-7	2884634	216572	2923863	SJQ-7	Homo sapiens	feces	True	Ructibacterium sp. SJQ-7 chromosome, complete genome.
+CP001348	1521	Ruminiclostridium cellulolyticum	1508657	216572	4068724	H10 ATCC 35319			False	[Clostridium] cellulolyticum H10 chromosome, complete genome.
+CP061336	2488810	Ruminiclostridium herbifermentans	1508657	216572	4817678	MA18		lab-scale biogas fermenter fed with	False	Ruminiclostridium herbifermentans strain MA18 chromosome, complete genome.
+CP119677	29362	Ruminiclostridium papyrosolvens	1508657	216572	5027861	DSM 2782			False	Ruminiclostridium papyrosolvens DSM 2782 chromosome, complete genome.
+LT629952	1852383	Ruminococcaceae bacterium Marseille-P2935		216572	1731122	Marseille-P2935			False	Ruminococcaceae bacterium Marseille-P2935 strain Marseille-P2935T genome assembly, scaffold: scaffold00007
+OZ543017	3133161	Ruminococcoides intestinihominis	2893095	216572	2289535	CNGBjF3MHA02012			False	Ruminococcoides intestinihominis strain CNGBjF3MHA02012 genome assembly, chromosome: 1
+AP031427	1160721	Ruminococcus bicirculans (ex Wegman et al. 2014)	1263	216572	3143500	i24-0019-1J7	Homo sapiens	feces	True	Ruminococcus bicirculans (ex Wegman et al. 2014) i24-0019-1J7 DNA, complete genome.
+HF545616	1160721	Ruminococcus bicirculans (ex Wegman et al. 2014)	1263	216572	2240877	80/3	Homo sapiens	washed fiber of faecal sample	True	Ruminococcus bicirculans chromosome I, complete genome
+CP186925	40519	Ruminococcus callidus	1263	216572	3228728	ATCC 27760	Homo sapiens	gastrointestinal tract	True	Ruminococcus callidus strain ATCC 27760 chromosome, complete genome.
+LR698959	1161942	Ruminococcus champanellensis	1263	216572	2573208			human gut	True	Ruminococcus champanellensis isolate MGYG-HGUT-01375 genome assembly, chromosome: 1
+CP176635	438033	Ruminococcus gauvreauii	1263	216572	3896083	SFAD33	Homo sapiens	stool	True	Ruminococcus gauvreauii strain SFAD33 chromosome, complete genome.
+OZ543607	2763065	Ruminococcus hominis	1263	216572	3743738	CNGBnF3MHA04003			False	Ruminococcus hominis strain CNGBnF3MHA04003 genome assembly, chromosome: 1
+OZ543210	2763066	Ruminococcus intestinalis	1263	216572	2530086	HF3HA18006			False	Ruminococcus intestinalis strain HF3HA18006 genome assembly, chromosome: 1
+CP091720	41978	Ruminococcus sp.	1263	216572	2082364		Homo sapiens	stool	True	MAG: Ruminococcus sp. isolate nC33_bin.6.fa chromosome.
+LR215981	1550024	Ruthenibacterium lactatiformans	1905344	216572	4419852				False	Ruthenibacterium lactatiformans isolate Ruthenibacterium lactatiformans 82B1 genome assembly, chromosome: 1
+CP007523	28901	Salmonella enterica	590	543	4769471	CDC 2011K-0870	Homo sapiens	stool	True	Salmonella enterica subsp. enterica serovar Typhimurium str. CDC 2011K-0870, complete genome.
+AP012334	78259	Scardovia inopinata	196081	31953	1797862	JCM 12537			False	Scardovia inopinata JCM 12537 DNA, complete genome.
+CP157350	230143	Scardovia wiggsiae	196081	31953	1518528	DSM 22547	Homo sapiens	carious lesion	False	Scardovia wiggsiae strain DSM 22547 chromosome, complete genome.
+CM200718	3896887	Scatavimonas sp. DOY_22	2840635	216572	2850753	DOY_22	Homo sapiens	feces	True	Scatavimonas sp. DOY_22 chromosome, complete sequence, whole genome shotgun sequence.
+AP041215	1660	Schaalia odontolytica	2529408	2049	2326396	CRC-St0-C1	Homo sapiens	faecal sample	True	Schaalia odontolytica CRC-St0-C1 DNA, complete genome.
+CP091799	305719	Segatella baroniae	2974251	171552	2485805	B14			False	Segatella baroniae B14 chromosome 1, complete sequence.
+GL586311	28126	Segatella buccae	2974251	171552	3266225	ATCC 33574	Homo sapiens	oral, gingival crevices	False	Prevotella buccae ATCC 33574 genomic scaffold SCAFFOLD1, whole genome shotgun sequence.
+CP134813	165179	Segatella copri	2974251	171552	4438848	H-2497	Homo sapiens	fecal sample	True	Segatella copri strain H-2497 chromosome.
+CP134814	165179	Segatella copri	2974251	171552	4231262	H-2489	Homo sapiens	fecal sample	True	Segatella copri strain H-2489 chromosome.
+CP134816	165179	Segatella copri	2974251	171552	4454319	H-2383	Homo sapiens	fecal sample	True	Segatella copri strain H-2383 chromosome.
+CP146520	165179	Segatella copri	2974251	171552	3690832	1A8_2	Homo sapiens	fecal sample	True	Segatella copri strain 1A8_2 chromosome, complete genome.
+CP137559	2518605	Segatella hominis	2974251	171552	3801778	HDD12	Homo sapiens		False	Prevotella hominis strain HDD12 chromosome, complete genome.
+LR134384	28135	Segatella oris	2974251	171552	3168212	NCTC13071		Gingival sulcus	False	Prevotella oris strain NCTC13071 genome assembly, chromosome: 1
+JH114215	28136	Segatella oulorum	2974251	171552	1512165	F0390			False	Prevotella oulorum F0390 genomic scaffold supercont1.1, whole genome shotgun sequence.
+GL629647	228604	Segatella salivae	2974251	171552	3180194	DSM 15606	Homo sapiens	gastrointestinal tract, foregut	True	Prevotella salivae DSM 15606 genomic scaffold SCAFFOLD1, whole genome shotgun sequence.
+CP173695	2994035	Sellimonas catena	1769710	186803	3825976	JCM 35622	Homo sapiens		False	Sellimonas catena strain JCM 35622 chromosome, complete genome.
+CP094681	1653434	Sellimonas intestinalis	1769710	186803	3200718	VE303-03	Homo sapiens	feces	True	Sellimonas intestinalis strain VE303-03 chromosome, complete genome.
+CP132197	615	Serratia marcescens	613	1903411	5303026	GES6	Homo sapiens	Rectal swab	True	Serratia marcescens strain GES6 chromosome, complete genome.
+CP184875	2703794	Serratia nevei	613	1903411	5321486	ARGA0009	Homo sapiens	rectal exudate	True	Serratia nevei strain ARGA0009 chromosome, complete genome.
+CP104963	79880	Shouchella clausii	2893057	186817	4255176	SF174	Homo sapiens	ileum	True	Alkalihalobacillus clausii strain SF174 chromosome, complete genome.
+GG665866	177972	Shuttleworthella satelles	177971	186803	1490972	DSM 14600			False	Shuttleworthia satelles DSM 14600 genomic scaffold Scfld0, whole genome shotgun sequence.
+CP096601	84109	Slackia exigua	84108	1643826	1987822	SB208	Homo sapiens	colorectal tumor	True	Slackia exigua strain SB208 chromosome, complete genome.
+OZ562453	255723	Slackia faecicanis	84108	1643826	1999145			Faeces	False	Slackia faecicanis isolate SHD1_0930 genome assembly, chromosome: 1
+CP001684	84110	Slackia heliotrinireducens	84108	1643826	3165038	DSM 20476			False	Slackia heliotrinireducens DSM 20476, complete genome.
+OZ562940	626934	Slackia piriformis	84108	1643826	2222610			Faeces	False	Slackia piriformis isolate SHD1_0664 genome assembly, chromosome: 1
+AP023321	2780922	Solibaculum mannosilyticum	2842531	216572	2541474	12CBH8	Homo sapiens	feces	True	Solibaculum mannosilyticum 12CBH8 DNA, complete genome.
+AP028934	102148	Solobacterium moorei	123375	128827	2615268	JCM 10645	Homo sapiens	Human feces	True	Solobacterium moorei JCM 10645 DNA, complete genome.
+AP043952	102148	Solobacterium moorei	123375	128827	2316546	10714-02	Homo sapiens	human feces	True	Solobacterium moorei 10714-02 DNA, complete genome.
+AP048552	102148	Solobacterium moorei	123375	128827	2005625	CRC-St0-C	Homo sapiens	faecal sample	True	Solobacterium moorei CRC-St0-C DNA, complete genome.
+AP024200	985002	Staphylococcus argenteus	1279	90964	2750811	Tokyo13064	Homo sapiens	feces	True	Staphylococcus argenteus Tokyo13064 DNA, complete genome.
+CP041634	1280	Staphylococcus aureus	1279	90964	2849387	SA1807	Homo sapiens	feces	True	Staphylococcus aureus strain SA1807 chromosome, complete genome.
+CP178915	128780	Stenotrophomonas acidaminiphila	40323	32033	3848402	ZCMU-Sa01	Homo sapiens	feces of a six-year-old healthy child	True	Stenotrophomonas acidaminiphila strain ZCMU-Sa01 chromosome, complete genome.
+CP049956	40324	Stenotrophomonas maltophilia	40323	32033	4928653	NCTC10498	Homo sapiens	feces	True	Stenotrophomonas maltophilia strain NCTC10498 chromosome, complete genome.
+CP196978	2963283	Stenotrophomonas muris	40323	32033	4721578	STK18_22	Homo sapiens	Rectal swab	True	Stenotrophomonas muris strain STK18_22 chromosome, complete genome.
+CP176632	1328	Streptococcus anginosus	1301	1300	1851432	SFAD 40	Homo sapiens	stool	True	Streptococcus anginosus strain SFAD 40 chromosome, complete genome.
+GL698429	1335	Streptococcus equinus	1301	1300	1382815	ATCC 9812	Homo sapiens	gastrointestinal tract, gut	True	Streptococcus equinus ATCC 9812 genomic scaffold SCAFFOLD1, whole genome shotgun sequence.
+CP006776	1156431	Streptococcus ilei	1301	1300	2023580		Homo sapiens	ileal fluid	True	Streptococcus sp. I-P16, complete genome.
+CP145195	150055	Streptococcus lutetiensis	1301	1300	1949038	PS.064.S07	Homo sapiens	fecal sample	True	Streptococcus lutetiensis strain PS.064.S07 chromosome, complete genome.
+AP031455	197614	Streptococcus pasteurianus	1301	1300	2093636	k46-0107-A9	Homo sapiens	feces	True	Streptococcus pasteurianus k46-0107-A9 DNA, complete genome.
+CM139085	2490633	Streptococcus periodonticum	1301	1300	1851769	CRC221	Homo sapiens	colorectal tumor	True	Streptococcus periodonticum strain CRC221 chromosome, complete sequence, whole genome shotgun sequence.
+CP018186	1304	Streptococcus salivarius	1301	1300	2193178	ICDC1	Homo sapiens	4-6 years old child with healthy oral	False	Streptococcus salivarius strain ICDC1 chromosome, complete genome.
+CP060489	2763068	Streptococcus sp. NSJ-72	1301	1300	2014404	NSJ-72	Homo sapiens	feces	True	Streptococcus sp. NSJ-72 chromosome.
+CP082948	1307	Streptococcus suis	1301	1300	2137458	SZ1908	Homo sapiens	intestinal	True	Streptococcus suis strain SZ1908 chromosome, complete genome.
+CP102293	214851	Subdoligranulum variabile	292632	216572	3244954	DSM 15176	Homo sapiens		False	Subdoligranulum variabile strain DSM 15176 chromosome, complete genome.
+KB913028	78120	Succinispira mobilis	78119	909930	2085243	DSM 6222			False	Succinispira mobilis DSM 6222 genomic scaffold SucmoDRAFT_scaffold1.1, whole genome shotgun sequence.
+CP040882	2584944	Sutterella faecalis	40544	995019	2987884	KGMB03119	Homo sapiens	feces	True	Sutterella faecalis strain KGMB03119 chromosome, complete genome.
+AP018786	2494234	Sutterella megalosphaeroides	40544	995019	2725161	6FBBBH3		fecal sample	False	Sutterella megalosphaeroides DNA, complete genome.
+AP031435	40545	Sutterella wadsworthensis	40544	995019	2886921	i38-0019-A4	Homo sapiens	feces	True	Sutterella wadsworthensis i38-0019-A4 DNA, complete genome.
+AP031456	40545	Sutterella wadsworthensis	40544	995019	2998201	k47-0107-D9	Homo sapiens	feces	True	Sutterella wadsworthensis k47-0107-D9 DNA, complete genome.
+CP176630	40545	Sutterella wadsworthensis	40544	995019	2893124	SFAD58	Homo sapiens	stool	True	Sutterella wadsworthensis strain SFAD58 chromosome, complete genome.
+AP013045	28112	Tannerella forsythia	195950	2005525	3393002	KS16			False	Tannerella forsythia KS16 DNA, complete genome.
+CP017038	712710	Tannerella serpentiformis	195950	2005525	2973544	W11667	Homo sapiens	curette	False	Tannerella sp. oral taxon BU063, complete genome.
+OW235315	2925782	Tepidibacter aestuarii	214904	186804	3628320	8C15b			False	Tepidibacter sp. 8C15b genome assembly, chromosome: T8CH
+CP120733	3036126	Tepidibacter hydrothermalis	214904	186804	4122966	SWIR-1		marine hydrothermal vent chimney	False	Tepidibacter sp. SWIR-1 chromosome, complete genome.
+CP095077	36841	Terrisporobacter glycolicus	1505652	186804	3860496	WW3900		Waste Water	False	Terrisporobacter glycolicus strain WW3900 chromosome, complete genome.
+CP101637	1541	Terrisporobacter mayombei	1505652	186804	4034168	DSM 6539		termite	False	Terrisporobacter mayombei strain DSM 6539 chromosome, complete genome.
+CP154622	1460447	Terrisporobacter petrolearius	1505652	186804	4031631	ELB		River marsh sediment from the Elbe	False	Terrisporobacter petrolearius strain ELB chromosome, complete genome.
+CP154625	3058402	Terrisporobacter vanillatitrophus	1505652	186804	4015703	COM		compost	False	Terrisporobacter sp. COM chromosome, complete genome.
+CP101827	2966552	Thermocaproicibacter melissae	3048127	216572	1941417	MDTJ8		Sludge	False	Oscillospiraceae bacterium MDTJ8 chromosome, complete genome.
+CP110889	1510	Thermoclostridium stercorarium	2304691	216572	3029933	RKWS1		wheat straw	False	Thermoclostridium stercorarium strain RKWS1 chromosome, complete genome.
+CP063767	2779519	Thermophilibacter immobilis	2847307	1643824	2163714	LZLJ-2		mud in a fermentation cellar used for	False	Olsenella sp. LZLJ-2 chromosome, complete genome.
+OZ007037	1871031	Thermophilibacter mediterraneus	2847307	1643824	2433774			Caecal contents from a chicken (Gallus	False	Thermophilibacter mediterraneus isolate metabat2_pooled_metaflye.171 MAG genome assembly, chromosome: 1
+LT671417	1852386	Thermophilibacter provencensis	2847307	1643824	2629075	Marseille-P2912			False	Olsenella sp. Marseille-P2912 strain Marseille-P2912T genome assembly, scaffold: scaffold00003
+AP031443	1547	Thomasclavelia ramosa	3025755	2810280	3878176	k12-0096-G11	Homo sapiens	feces	True	Thomasclavelia ramosa k12-0096-G11 DNA, complete genome.
+CP176642	1547	Thomasclavelia ramosa	3025755	2810280	3565894	SFAD15	Homo sapiens	stool	True	Thomasclavelia ramosa strain SFAD15 chromosome, complete genome.
+CP102275	29348	Thomasclavelia spiroformis	3025755	2810280	2528470	DSM 1552	Homo sapiens		False	[Clostridium] spiroforme DSM 1552 chromosome, complete genome.
+LT629960	1871003	Tidjanibacter massiliensis	1929083	171550	2187560	Marseille-P3084			False	Alistipes sp. Marseille-P3084 strain Marseille-P3084T genome assembly, scaffold: scaffold00008
+CP091737	166	Treponema sp.	157	2845253	2061681		Homo sapiens	stool	True	MAG: Treponema sp. isolate nC27_bin.160.fa chromosome.
+CP091738	167	Treponema succinifaciens	157	2845253	2545551		Homo sapiens	stool	True	MAG: Treponema succinifaciens isolate nC27_bin.114.fa chromosome.
+AP028127	2963365	Turicibacter faecis	191303	2810281	2431147	TC023		mice faeces	False	Turicibacter faecis TC023 DNA, complete genome.
+CP053187	154288	Turicibacter sanguinis	191303	2810281	2999687	MOL361	Homo sapiens	blood	False	Turicibacter sanguinis strain MOL361 chromosome, complete genome.
+CP189841	3417040	Umbribacter vaginalis	3472368	1643826	1237824	DNF00809	Homo sapiens	vagina	False	Eggerthellaceae bacterium DNF00809 chromosome, complete genome.
+CP020566	39777	Veillonella atypica	29465	31977	2071952	OK5	Homo sapiens		False	Veillonella atypica strain OK5, complete genome.
+GG667604	39778	Veillonella dispar	29465	31977	1555587	ATCC 17748			False	Veillonella dispar ATCC 17748 genomic scaffold Scfld0, whole genome shotgun sequence.
+OZ542666	2764330	Veillonella hominis	29465	31977	2123041	AF36-20BH			False	Veillonella hominis strain AF36-20BH genome assembly, chromosome: 1
+AP022321	2682456	Veillonella nakazawae	29465	31977	2097818	T1-7			False	Veillonella nakazawae T1-7 DNA, complete genome.
+AP022322	2682455	Veillonella orientalis	29465	31977	2072807	S12025-13			False	Veillonella sp. S12025-13 DNA, complete genome.
+AP031417	29466	Veillonella parvula	29465	31977	2124853	f34	Homo sapiens	feces	True	Veillonella parvula f34 DNA, complete genome.
+LT906470	248315	Veillonella rodentium	29465	31977	2041290	NCTC12018		Mouth	False	Veillonella rodentium strain NCTC12018 genome assembly, chromosome: 1
+CP110418	423477	Veillonella rogosae	29465	31977	2171324	KCOM 3468	Homo sapiens	subgingival plaque of chronic	False	Veillonella rogosae strain KCOM 3468 chromosome, complete genome.
+AP023418	2714355	Vescimonas coprocola	2892396	216572	2553728	MM50	Homo sapience	feces	False	Oscillibacter sp. MM50 DNA, complete genome.
+AP023415	2714353	Vescimonas fastidiosa	2892396	216572	1501009	MM35	Homo sapience	feces	False	Oscillibacter sp. MM35 DNA, complete genome.
+CP161829	666	Vibrio cholerae	662	641	3064595	CTMA_2017	Homo sapiens	fecal sample	True	Vibrio cholerae strain CTMA_2017 chromosome I, complete sequence.
+AP028128	676	Vibrio fluvialis	662	641	3364569	IDH05335	Homo sapiens	Stool sample from a patient with	True	Vibrio fluvialis IDH05335 DNA, chromosome 1, complete sequence.
+CP128204	29494	Vibrio furnissii	662	641	3298698	VFBJ05	Homo sapiens	stool	True	Vibrio furnissii strain VFBJ05 chromosome 1, complete sequence.
+CP102434	670	Vibrio parahaemolyticus	662	641	3300152	RMDVP1	Homo sapiens	stool	True	Vibrio parahaemolyticus strain RMDVP1 chromosome 1, complete sequence.
+CP143017	2014742	Vibrio tarriae	662	641	2948477	NT2022026	Homo sapiens	feces	True	Vibrio tarriae strain NT2022026 chromosome 1.
+CP091511	1689272	Vitreoscilla massiliensis	59	481	3727721	SN4	Homo sapiens	stool	True	Vitreoscilla massiliensis strain SN4 chromosome, complete genome.
+AP028995	2606635	Waltera intestinalis	2815781	186803	3841370	19YCFAH0.3Co2	Homo sapiens	feces	True	Waltera intestinalis 19YCFAH0.3Co2 DNA, complete genome.
+CP060635	2763667	Wansuia hejianensis	2944198	186803	3949724	NSJ-29	Homo sapiens	feces	True	Lachnospiraceae bacterium NSJ-29 chromosome, complete genome.
+CP187404	1629	Weissella viridescens	46255	33958	1573898	Wv2365	Homo sapiens	feces of a healthy adult	True	Weissella viridescens strain Wv2365 chromosome, complete genome.
+CP166702	452922	Xenophilus aerolatus	151754	80864	5602785	56729801	Homo sapiens	Fecal swab	True	Xenophilus aerolatus strain 56729801 chromosome, complete genome.
+CP072829	2682776	Xiamenia xianingshaonis	2981344	1643826	2263463	zg-886		feces	False	Eggerthellaceae bacterium zg-886 chromosome, complete genome.
+KK073873	185293	Xylanibacter oryzae	558436	171552	3287991	DSM 17970			False	Xylanibacter oryzae DSM 17970 genomic scaffold XylorDRAFT_XOA.1, whole genome shotgun sequence.
+CP002006	839	Xylanibacter ruminicola	558436	171552	3619559	Bryant 23			False	Prevotella ruminicola 23, complete genome.
+CP011975	263819	Yersinia aleksiciae	629	1903411	4000307	159	Homo sapiens	feces	True	Yersinia aleksiciae strain 159, complete genome.
+LR698980	630	Yersinia enterocolitica	629	1903411	4528241			human gut	True	Yersinia enterocolitica isolate MGYG-HGUT-02335 genome assembly, chromosome: 1
+CP170755	3344550	Yersinia fenwicki	629	1903411	4723104	NZRM4767	Homo sapiens	feces	True	Yersinia sp. HM-2024 strain NZRM4767 chromosome, complete genome.
+CP000720	633	Yersinia pseudotuberculosis	629	1903411	4723306	IP 31758		stool of a patient presenting with	True	Yersinia pseudotuberculosis IP 31758, complete genome.
+CP032482	1604335	Yersinia rochesterensis	629	1903411	4438053	ATCC BAA-2637	Homo sapiens	feces	True	Yersinia rochesterensis strain ATCC BAA-2637 chromosome.
+JH417874	158877	Yokenella regensburgei	158876	543	2596006	ATCC 43003	Homo sapiens	gut	True	Yokenella regensburgei ATCC 43003 genomic scaffold Scfld157, whole genome shotgun sequence.
+LM995447	29343	[Clostridium] cellulosi	1508657	216572	2229578				False	[Clostridium] cellulosi genome assembly, chromosome: I
+OW712331	36835	[Clostridium] colinum	1506577	186803	2035557	DSM6011			False	[Clostridium] colinum strain DSM6011 genome assembly, chromosome: 1
+AP031444	89153	[Clostridium] hylemonae	1506553	186803	4013902	k16-0097-B7	Homo sapiens	feces	True	[Clostridium] hylemonae k16-0097-B7 DNA, complete genome.
+CP094942	1522	[Clostridium] innocuum	1485	31979	4344781	VE303-07	Homo sapiens	feces	True	[Clostridium] innocuum strain VE303-07 chromosome, complete genome.
+EQ973344	84026	[Clostridium] methylpentosum		216572	1560487	DSM 5476			False	Clostridium methylpentosum DSM 5476 Scfld6 genomic scaffold, whole genome shotgun sequence.
+CP080442	29347	[Clostridium] scindens	1506553	186803	3941835	Q4	Homo sapiens	feces	True	[Clostridium] scindens strain Q4 chromosome, complete genome.
+CP113781	29347	[Clostridium] scindens	1506553	186803	3983052	VPI12708	Homo sapiens	feces	True	[Clostridium] scindens strain VPI12708 chromosome, complete genome.
+CP137821	29347	[Clostridium] scindens	1506553	186803	3222502	JCM10422 (TH-82)	Homo sapiens	feces	True	[Clostridium] scindens strain JCM10422 (TH-82).
+CP137823	29347	[Clostridium] scindens	1506553	186803	4020045	JCM10420 (M-18)	Homo sapiens	feces	True	[Clostridium] scindens strain JCM10420 (M-18).
+CP143946	1512	[Clostridium] symbiosum	2941495	186803	5322633	DFI.5.64	Homo sapiens	fecal sample	True	[Clostridium] symbiosum strain DFI.5.64 chromosome, complete genome.
+LR699015	39492	[Eubacterium] siraeum		216572	2943413			human gut	True	[Eubacterium] siraeum isolate MGYG-HGUT-02530 genome assembly, chromosome: 1
+CP102292	46228	[Ruminococcus] lactaris	2316020	186803	2733858	ATCC 29176	Homo sapiens		False	[Ruminococcus] lactaris ATCC 29176 chromosome, complete genome.
+OV789733	538949	uncultured Alistipes sp.	239759	171550	2621094			human gut	True	uncultured Alistipes sp. isolate min17_bin03 genome assembly, chromosome: 1
+OV788636	91750	uncultured Alphaproteobacteria bacterium			2025593			human gut	True	uncultured Alphaproteobacteria bacterium isolate min17_bin31 genome assembly, chromosome: 1
+OV788637	244328	uncultured Clostridia bacterium			1601728			human gut	True	uncultured Clostridia bacterium isolate min17_bin18 genome assembly, chromosome: 1
+GG754306	59620	uncultured Clostridium sp.	1485	31979	1243730		Homo sapiens	feces sample TS28	True	uncultured Clostridium sp. genomic scaffold TS28_scaffold00688, whole genome shotgun sequence.
+OV788639	220137	uncultured Mollicutes bacterium			1706270			human gut	True	uncultured Mollicutes bacterium isolate min17_bin64 genome assembly, chromosome: 1
